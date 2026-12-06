@@ -1,0 +1,451 @@
+system,direction,id,source,reference,hypothesis
+zero-shot,eng_Latn->bcl_North,s0002,The weather is nice today.,Kaginayon ning panahon ninto.,Mainam ang panahon ngayon.
+zero-shot,eng_Latn->bcl_North,s0007,It is a bit cool today.,Medyo presko nintuyan.,Ito ay medyo cool ngayon.
+zero-shot,eng_Latn->bcl_North,s0014,The sun is very strong.,Kaininit man ning ardaw.,Napakalakas ang araw.
+zero-shot,eng_Latn->bcl_North,s0015,The sun is out again.,Nagpakita man utro ang ardaw.,Bumaba na naman ang araw.
+zero-shot,eng_Latn->bcl_North,s0024,It rained all night.,Damrag ning uran.,Umulan ang buong gabi.
+zero-shot,eng_Latn->bcl_North,s0040,The air is fresh after the rain.,Kasinariwa ning hangin pakatapos ning uran.,Ang hangin ay fresh pagkatapos ng ulan.
+zero-shot,eng_Latn->bcl_North,s0044,There are puddles everywhere.,Ikan ning lupak maski sain.,May mga puddle sa lahat ng dako.
+zero-shot,eng_Latn->bcl_North,s0052,What a hot day!,Anong pagkaininit na ardaw!,Anong mainit na araw!
+zero-shot,eng_Latn->bcl_North,s0055,The weather changes so fast.,Kadinari mag ba'go ning panahon.,Mabilis na nagbabago ang panahon.
+zero-shot,eng_Latn->bcl_North,s0062,The heat is unbearable.,Mai na kaya yung init.,Ang init ay hindi maiiwan.
+zero-shot,eng_Latn->bcl_North,s0066,I can't sleep because of the heat.,Mai ako nangangaturog dahil sa init.,Hindi ako makatulog dahil sa init.
+zero-shot,eng_Latn->bcl_North,s0089,The weather is hard to predict this month.,Masakit hulaan ang panahon ngonyan na buran.,Mahirap mahanap ang panahon ngayong buwan.
+zero-shot,eng_Latn->bcl_North,s0094,What did the news say about the storm?,Ano yung taramon ning balita tungkol sa bagyo?,Ano ang sinabi ng balita tungkol sa bagyo?
+zero-shot,eng_Latn->bcl_North,s0095,What does the weather report say?,Ano yung taramon ning balita tungkol sa bagyo?,Ano ang sinasabi ng ulat ng panahon?
+zero-shot,eng_Latn->bcl_North,s0098,Will it be hot this week?,Maiinit daw ngonyan na semana?,Magiging mainit ba ang linggo na ito?
+zero-shot,eng_Latn->bcl_North,s0116,"Come inside, it is raining.",Magloog ka ta gauran.,"Pumunta sa loob, umuulan."
+zero-shot,eng_Latn->bcl_North,s0120,Can I borrow your raincoat?,Pwedi ako magsobri ning kapote?,Maaari ba akong kumuha ng iyong raincoat?
+zero-shot,eng_Latn->bcl_North,s0122,"It is hot, drink some cold water.","Mainit, mag iniom ka ning malipot na tubig.","Ang init, uminom ng malamig na tubig."
+zero-shot,eng_Latn->bcl_North,s0132,"Good afternoon, it is hot.","Mahay na hapon, mainiton.","Maayong hapon, mainit na."
+zero-shot,eng_Latn->bcl_North,s0133,"Good evening, it is windy.","Marhay na ga'bi, mahanginon.","Maligayang gabi, may hangin."
+zero-shot,eng_Latn->bcl_North,s0137,I got soaked.,Nalabo ako ning grabe.,Ako'y naliligo.
+zero-shot,eng_Latn->bcl_North,s0143,My skin is dry.,Dugang yung panit ko.,Ang aking balat ay tuyo.
+zero-shot,eng_Latn->bcl_North,s0144,My throat is sore.,Makurog yung harunan ko.,Ang aking leeg ay masakit.
+zero-shot,eng_Latn->bcl_North,s0147,The children caught a cold.,Nagka si'pon ang mga bata.,Ang mga bata ay naglamig.
+zero-shot,eng_Latn->bcl_North,s0148,The children love playing in the rain.,Kainumok ning mga bata magkarwag sa uran.,Mahilig maglaro ang mga bata sa ulan.
+zero-shot,eng_Latn->bcl_North,s0163,The rain makes me sleepy.,Nakapoypoy yung uran.,Nakakatulog ako dahil sa ulan.
+zero-shot,eng_Latn->bcl_North,s0165,I love the smell of the rain.,Naugma ako sa hangop ning uran.,Gustung-gusto ko ang amoy ng ulan.
+zero-shot,eng_Latn->bcl_North,s0177,The children are crying because of the thunder.,Gailiyak yung mga bata dahil sa linti.,Umiyak ang mga bata dahil sa tunog.
+zero-shot,eng_Latn->bcl_North,s0180,The mountain is covered in clouds.,Natabunan ning mga ulap yung bakurod.,Ang bundok ay natatakpan ng mga ulap.
+zero-shot,eng_Latn->bcl_North,s0188,I can see the rain approaching.,Nakikita ko na yung uran na papunta uya.,Makikita ko ang pag-ilapit ng ulan.
+zero-shot,eng_Latn->bcl_North,s0191,Let's run before the rain arrives.,Madaragan na kita nago pa mag uran.,Lumabas tayo bago dumating ang ulan.
+zero-shot,eng_Latn->bcl_North,s0193,The rain is cool.,Malipot ang uran.,Ang ulan ay cool.
+zero-shot,eng_Latn->bcl_North,s0200,The water is knee-deep.,Hanggang tuhod yung tubig.,Malalim ang tubig hanggang sa tuhod.
+zero-shot,eng_Latn->bcl_North,s0208,The trees are swaying.,Gahi;iro yung mga kahoy.,Ang mga punungkahoy ay naglulumo.
+zero-shot,eng_Latn->bcl_North,s0211,Hold your hat tightly because it's windy.,Kapotan mong turtor yung karo mo ta mahangin.,Tiningnan mo ang iyong pulutong dahil may hangin ito.
+zero-shot,eng_Latn->bcl_North,s0219,"The rooster crowed, but the sky is still dark.",Nag turaok na yung manok maski madurom pa.,"Nagsigaw ang manok, ngunit madilim pa rin ang kalangitan."
+zero-shot,eng_Latn->bcl_North,s0226,There is a thin fog over the sea this morning.,Ikan ning manipis na arupuop sa ibabaw ning dagat nintong aga.,May manipis na ulaw sa ibabaw ng dagat ngayong umaga.
+zero-shot,eng_Latn->bcl_North,s0230,Let's go to the market early before it gets hot.,Mapunta na kita sabakaran ba'go pa mag init.,Magpunta tayo sa merkado nang maaga bago maging mainit.
+zero-shot,eng_Latn->bcl_North,s0231,Let's hang the laundry early while the sun is out.,Isabray tana yung nilabhan hurawang mainit.,Ibitay natin ang laundry nang maaga habang sumikat ang araw.
+zero-shot,eng_Latn->bcl_North,s0236,"It was a clear morning, but now it is cloudy.","Maliwanag yung panahon ning aga, pero ngonyan marumrom na.","Isang malinaw na umaga, ngunit ngayon ay may mga ulap."
+zero-shot,eng_Latn->bcl_North,s0249,The sea gets rough in the afternoon.,Gataas yung alon sa dagat pag hapon.,Ang dagat ay nagiging mahigpit sa hapon.
+zero-shot,eng_Latn->bcl_North,s0257,It is too hot to sleep tonight.,Kaininit magkaturog nintong ga'bi.,Masyadong mainit upang matulog sa gabi.
+zero-shot,eng_Latn->bcl_North,s0259,There are no stars tonight because of the clouds.,Maing mga bituon nintong ga'bi dahil sa ulap.,Walang bituin ngayong gabi dahil sa mga ulap.
+zero-shot,eng_Latn->bcl_North,s0264,It rained while we were sleeping.,Ga uran habang gakaturog kita.,Umulan habang natutulog kami.
+zero-shot,eng_Latn->bcl_North,s0285,Wipe your feet before coming in.,Punasan yung paa' mo ba'go ka magloog.,Hugasan ang iyong mga paa bago pumasok.
+zero-shot,eng_Latn->bcl_North,s0287,Put your wet umbrella by the door.,Ibutang mo yung labong payong sa ikan purtahan.,Ibutang ang iyong nasasabog umbrella sa tabi ng pintuan.
+zero-shot,eng_Latn->bcl_North,s0294,The house is cool inside.,Malipot sa loog ning baray.,Ang bahay ay cool sa loob.
+zero-shot,eng_Latn->bcl_North,s0315,The copra is wet because of the rain.,Labo ang mga kopra dahil sa uran.,Ang copra ay busog dahil sa ulan.
+zero-shot,eng_Latn->bcl_North,s0320,The ice is expensive on hot days.,Mahar yung yelo pag mainit ang ardaw.,Ang yelo ay mahal sa mainit na araw.
+zero-shot,eng_Latn->bcl_North,s0325,Classes were not suspended despite the rain.,Mai tig suspende yung klse maski gauuran.,Ang mga klase ay hindi pinahintulutan sa kabila ng ulan.
+zero-shot,eng_Latn->bcl_North,s0328,The school yard is muddy.,Malupak yung palibot ning eskwelahan.,Ang bungsaran ng paaralan ay lubog.
+zero-shot,eng_Latn->bcl_North,s0329,The children can't play outside because of the rain.,Mai makakarwag yung mga bata sa luwa ta ga uran.,Hindi maaaring maglaro sa labas ang mga bata dahil sa ulan.
+zero-shot,eng_Latn->bcl_North,s0332,Don't let the children play in the sun at noon.,Mai pagpa karwagon yung mga bata sa ardaw pag udto.,Huwag hayaan ang mga bata na maglaro sa araw sa tanghali.
+zero-shot,eng_Latn->bcl_North,s0335,The baby is sweating because of the heat.,Yasing-otan yung bata dahil sa init.,Ang sanggol ay nagbabato dahil sa init.
+zero-shot,eng_Latn->bcl_North,s0336,The baby is cold.,Nalipot yung bata.,Ang sanggol ay malamig.
+zero-shot,eng_Latn->bcl_North,s0340,Let the children wear raincoats.,iIpa su'rot ning kapote yung mga bata.,Hayaan ang mga bata na magsuot ng raincoat.
+zero-shot,eng_Latn->bcl_North,s0352,It is too wet to harvest.,Kalinabo pa para mag ani.,Napakaliit na para sa pag-ani.
+zero-shot,eng_Latn->bcl_North,s0367,The weather is not good for fishing.,Bukong magayon yung panahon para mangisda.,Hindi maganda ang panahon para sa pangingisda.
+zero-shot,eng_Latn->bcl_North,s0395,Did you get home safely?,Nakaparibod ka bang ligtas?,Malusog ka bang umuwi?
+zero-shot,eng_Latn->bcl_North,s0409,It is hotter than yesterday.,Mas mainit ninto kaysa kaso hapon.,Mas mainit kaysa kahapon.
+zero-shot,eng_Latn->bcl_North,s0413,This is the hottest day of the year.,Hini ang pinaka mainit na ardaw nintong taon.,Ito ang pinakamainit na araw ng taon.
+zero-shot,eng_Latn->bcl_North,s0431,The heat this week is worse than last week.,Mas matindi yung init nintong seman kaysa kaso nakaaging semana.,Mas malambot ang init ngayong linggo kaysa noong nakaraang linggo.
+zero-shot,eng_Latn->bcl_North,s0434,The forecast says it will be sunny.,Taramo sa balitan magiging mainit daa.,Sinasabi ng prognose na magiging sunny.
+zero-shot,eng_Latn->bcl_North,s0435,The forecast says it will be cloudy.,Taramon sa balita magiging marumrom daa.,Sinasabi ng prognoses na mag-iiba ito.
+zero-shot,eng_Latn->bcl_North,s0437,The forecast was wrong.,Sara yung balita.,Mali ang hula.
+zero-shot,eng_Latn->bcl_North,s0442,The news said it will rain all week.,Taramon sa balita mauuran daa buong semana.,Sinabi ng balita na umuulan ang buong linggo.
+zero-shot,eng_Latn->bcl_North,s0449,Heavy rain is expected.,Yaasahang makusog na uran.,Inaasahan ang malakas na ulan.
+zero-shot,eng_Latn->bcl_North,s0451,The weather will get worse.,Magiging malala ang panahon.,Magiging mas masahol ang panahon.
+zero-shot,eng_Latn->bcl_North,s0453,The weather will be good until the weekend.,Magiging magayon ang panahon hanggang sa katapusan ning semana.,Magiging mabuti ang panahon hanggang sa katapusan ng linggo.
+zero-shot,eng_Latn->bcl_North,s0459,"Finally, the rain stopped!","Sa wakas, nag tunong na yung uran!","Sa wakas, tumigil ang ulan!"
+zero-shot,eng_Latn->bcl_North,s0462,It is so cool this morning!,Pagkaniripot nintong aga!,Napaka cool ngayong umaga!
+zero-shot,eng_Latn->bcl_North,s0468,It's so bright!,Pagkariniwanag!,Napakalat!
+zero-shot,eng_Latn->bcl_North,s0471,It's so humid!,Pagkainaringahot!,Napakaramdam ng kahalumigmig!
+zero-shot,eng_Latn->bcl_North,s0473,What lovely weather!,Anong nang pagkaginayon ning panahon!,Anong kamangha-manghang panahon!
+zero-shot,eng_Latn->bcl_North,s0478,I can't believe how much it rained.,Mai ako makapaniwara kung inano kadakor yung uran.,Hindi ako makapaniwala kung gaano kalaki ang ulan.
+zero-shot,eng_Latn->bcl_North,s0492,There is a light breeze.,Ikan ning maluyang hangin.,May liwanag na hangin.
+zero-shot,eng_Latn->bcl_North,s0495,The wind blew my hat away.,Tinarbo ning hangin yung akong karo'.,Binuksan ng hangin ang aking pulutong.
+zero-shot,eng_Latn->bcl_North,s0503,The wind is making it hard to walk.,"Kakinusog ning hangin, masakit maglakaw.",Ang hangin ay ginagawang mahirap maglakad.
+zero-shot,eng_Latn->bcl_North,s0507,The wind will bring the rain.,Yadara ning hangin yung uranon.,Dadalhin ng hangin ang ulan.
+zero-shot,eng_Latn->bcl_North,s0509,The wind is blowing from the north today.,Yatarbo yung hangin hari' sa norte nintong ardaw.,Ang hangin ay tumunog mula sa hilaga ngayon.
+zero-shot,eng_Latn->bcl_North,s0516,The heat is making the children cranky.,Nagiging mainit yung uro ning mga bata dahil sa init.,Ang init ay gumagawa ng mga bata na mabait.
+zero-shot,eng_Latn->bcl_North,s0538,The heat is worse than yesterday.,Mas mainit ninto kaysa kaso hapon.,Mas malambot ang init kaysa kahapon.
+zero-shot,eng_Latn->bcl_North,s0541,The sun is hiding behind the clouds again.,Gapatago na naman ang ardaw sa mga ulap.,Nagtatago na naman ang araw sa likod ng mga ulap.
+zero-shot,eng_Latn->bcl_North,s0542,The sun makes everything dry.,Gabos durugang sa ardaw.,Ginawa ng araw ang lahat ng bagay na tuyo.
+zero-shot,eng_Latn->bcl_North,s0544,It is chilly tonight.,Maripot nintong ga'bi.,Mainit ngayong gabi.
+zero-shot,eng_Latn->bcl_North,s0545,Wrap the baby in a blanket.,Ibalot mo yong aki sa kumot.,I-wrap ang sanggol sa isang blanket.
+zero-shot,eng_Latn->bcl_North,s0549,It is the coldest night this year.,Hini ang pinakamaripot na ga'bi sa nintong taon.,Ito ang pinakamainit na gabi ngayong taon.
+zero-shot,eng_Latn->bcl_North,s0551,The cold weather makes me sleepy.,Nangpopoypoy ang ripot ning panahon.,Ang malamig na panahon ay ginagawang natutulog ako.
+zero-shot,eng_Latn->bcl_North,s0555,It is only a passing rain.,Agi man san yung uran nato.,Ito ay isang lumipas na ulan lamang.
+zero-shot,eng_Latn->bcl_North,s0567,The rain makes the road muddy.,"Yung uran, yapalupak yung tinampo.",Ang ulan ay gumagawa ng dahon ang daan.
+zero-shot,eng_Latn->bcl_North,s0573,The rain came at the wrong time.,Nagabot yung uran ning wara sa oras.,Ang ulan ay dumating sa maling oras.
+zero-shot,eng_Latn->bcl_North,s0596,The clouds are coming closer.,Gaharani na yung mga ulap.,Ang mga ulap ay papalapit.
+zero-shot,eng_Latn->bcl_North,s0604,The sky changes color at sunset.,Nagba'go ning kulay yung langit paglubog ning ardaw.,Ang kalangitan ay nagbabago ng kulay sa sunset.
+zero-shot,eng_Latn->bcl_North,s0605,The sky is gray and the air is cool.,Maumrom buda maripot ang hangin.,Ang kalangitan ay kulay asul at ang hangin ay malamig.
+zero-shot,eng_Latn->bcl_North,s0615,It has been so cloudy lately.,Pagkainulap nintong mga nakaagi.,Napakalat ang panahon kamakailan-lamang.
+zero-shot,eng_Latn->bcl_North,s0634,The tricycle fare is higher when it rains.,Kaminahar ning pamasahe pag arog nintong gauran.,Ang presyo ng tricycle ay mas mataas kapag umuulan.
+zero-shot,eng_Latn->bcl_North,s0643,The children walked to school under the hot sun.,Nagpa eskwelahan yung mga akin maski kaininit.,Naglakad ang mga bata papunta sa paaralan sa ilalim ng mainit na araw.
+zero-shot,eng_Latn->bcl_North,s0649,The teacher turned on the electric fan.,Tig buksan ning maestra yung electric fan.,Pinapatingin ng guro ang electric fan.
+zero-shot,eng_Latn->bcl_North,s0651,It is a good day to go to the beach.,Magayon na ardaw para maagpunta sa beach.,Magandang araw na pumunta sa baybayin.
+zero-shot,eng_Latn->bcl_North,s0668,We dried the fish in the sun.,Binurad namo yung sira sa ardaw.,Natutuyo namin ang isda sa araw.
+zero-shot,eng_Latn->bcl_North,s0669,We dried the copra in the sun.,Binurad namo yung kopra sa ardaw.,Natutuyo namin ang copra sa araw.
+zero-shot,eng_Latn->bcl_North,s0694,I collected the rainwater from the roof.,Nangolekta ako ning ttubig uran hari sa bubong.,Nagtipon ako ng tubig ng ulan mula sa bubong.
+zero-shot,eng_Latn->bcl_North,s0697,I took the clothes down because the clouds are coming.,Pinunpon ko yung mga bado ta paabot na yung mga ulap.,Inilabas ko ang damit dahil dumarating ang mga ulap.
+zero-shot,eng_Latn->bcl_North,s0701,I hung the clothes inside the house because of the rain.,Sa loog baray ko sinabray yunb mga bado dahil sa uran.,Inibit ko ang damit sa loob ng bahay dahil sa ulan.
+zero-shot,eng_Latn->bcl_North,s0709,I always carry an umbrella in my bag.,Pirme akong igwang payong sa bag.,Palagi kong nagdala ng isang payong sa aking bag.
+zero-shot,eng_Latn->bcl_North,s0732,Please wait inside until the rain stops.,maghurat lang sa loog hanggang sa huraw.,Mangyaring maghintay sa loob hanggang tumigil ang ulan.
+zero-shot,eng_Latn->bcl_North,s0740,My mother took in the clothes before the rain came.,Niloog na ni mama yung mga bado bago mag uran.,Ina ko ang kumuha ng damit bago dumating ang ulan.
+zero-shot,eng_Latn->bcl_North,s0745,My mother is afraid of thunder.,Takot si mama sa linti.,Natatakot ang aking ina sa tunog.
+zero-shot,eng_Latn->bcl_North,s0746,My father is checking the sky.,Ya-check ni papa yung langit.,Sinusuri ng aking ama ang kalangitan.
+zero-shot,eng_Latn->bcl_North,s0748,My father went fishing early this morning.,Namanwit si papa ning agang-aga.,Ang aking ama ay nagpunta sa pangingisda nang maaga ngayong umaga.
+zero-shot,eng_Latn->bcl_North,s0752,My father says the weather will be good tomorrow.,Taramon ni papa magayon daa yung panahon saaga.,Sinabi ng aking ama na ang panahon ay magiging mabuti bukas.
+zero-shot,eng_Latn->bcl_North,s0763,My sister got caught in the rain on her way home.,Naabotan ning uran yung tugang ko paparibod.,Ang aking kapatid na babae ay nahuli sa ulan sa kanyang paglalakbay sa bahay.
+zero-shot,eng_Latn->bcl_North,s0769,My brother got sunburned at the beach.,Naasuro yung panit ning tugang ko sa baybayon.,Ang aking kapatid ay nasunog sa araw sa baybayin.
+zero-shot,eng_Latn->bcl_North,s0770,My brother is helping me cover the roof.,Tinuwangan ako ning kuya ko sa pagsabray ning nilabhan.,Tinutulungan ako ng aking kapatid na lalaki na puntahan ang bubong.
+zero-shot,eng_Latn->bcl_North,s0780,The driver is waiting for the rain to stop.,Gahurat yung drayber na amg huraw yung uran.,Naghihintay ang driver na tumigil ang ulan.
+zero-shot,eng_Latn->bcl_North,s0782,The fisherman said the sea is calm today.,Taramon ning parasil kalmado yung dagat ngonyan.,Sinabi ng mangingisda na kalmado ang dagat ngayon.
+zero-shot,eng_Latn->bcl_North,s0783,The fisherman said the wind is too strong.,Taramon ning parasila makusog daa ang hangin.,Sinabi ng mangingisda na masyadong malakas ang hangin.
+zero-shot,eng_Latn->bcl_North,s0786,The old woman is selling fish in the rain.,Gatnda ning sira yung gurang na babaye sa urran.,Ang matandang babae ay nagbebenta ng isda sa ulan.
+zero-shot,eng_Latn->bcl_North,s0793,The baby is sleeping because of the sound of the rain.,Gakaturog yung obo dahil sa tunog ning uran.,Natutulog ang sanggol dahil sa tunog ng ulan.
+zero-shot,eng_Latn->bcl_North,s0815,It rained for two hours this afternoon.,Duwang oras ning uran ngonyan na hapon.,Nagulan ng dalawang oras ngayong hapon.
+zero-shot,eng_Latn->bcl_North,s0822,It rained very hard for a short time.,Makusog yong uran pero kadigi sana.,Napakalakas ang ulan sa loob ng maikling panahon.
+zero-shot,eng_Latn->bcl_North,s0826,It has not rained for a long time.,Awat nang mai ga uran.,Matagal nang hindi umulan.
+zero-shot,eng_Latn->bcl_North,s0864,"It is cloudy, so it is not too hot.",Maulap kaya buko masyadong mainit.,"May mga ulap, kaya hindi masyadong mainit."
+zero-shot,eng_Latn->bcl_North,s0869,It is sunny in the morning and cloudy in the afternoon.,Mainit saaga tapos maulap sa hapon,Sunny sa umaga at cloudy sa hapon.
+zero-shot,eng_Latn->bcl_North,s0870,It is rainy and windy.,Gauuran buda mahangin.,May ulan at hangin.
+zero-shot,eng_Latn->bcl_North,s0871,It is rainy and cool.,Gauuran buda malipot.,Bumulan at malamig.
+zero-shot,eng_Latn->bcl_North,s0882,"It was cloudy in the morning, then the sun came out.",Maulap pagkaaga tapos nagluwa yung ardaw.,"Ang umaga ay may mga ulap, at pagkatapos ay lumabas ang araw."
+zero-shot,eng_Latn->bcl_North,s0896,It will probably be hot tomorrow.,Malamang mainiton saaga.,Marahil ay magiging mainit bukas.
+zero-shot,eng_Latn->bcl_North,s0903,It might be hot tomorrow.,Baad mainit saaga.,Baka maging mainit bukas.
+zero-shot,eng_Latn->bcl_North,s0913,It feels hotter than yesterday.,Mas mainit ninto kaysa kaso hapon.,Mas mainit ito kaysa kahapon.
+zero-shot,eng_Latn->bcl_North,s0926,I can see lightning in the distance.,Nakikita ko yung kilat maski harayo.,Makikita ko ang kilat sa layo.
+zero-shot,eng_Latn->bcl_North,s0931,I can see a rainbow after the rain.,Nakikita ko yung rainbow pagkatapos ning uran.,Makikita ko ang isang rainbow pagkatapos ng ulan.
+zero-shot,eng_Latn->bcl_North,s0935,I saw the clouds gathering.,Nakakita gatiripon na ulap.,Nakita ko ang mga ulap na nagtipon.
+zero-shot,eng_Latn->bcl_North,s0936,I saw the sun come out after the rain.,Nakita ko yung ardaw nagluwas pagtapos ning uran.,Nakita kong lumabas ang araw pagkatapos ng ulan.
+zero-shot,eng_Latn->bcl_North,s0946,I woke up sweating because it was so hot.,Nagmata akong ma sing-ot ta kaininit.,Nagising ako na nag-aalis dahil sobrang init.
+zero-shot,eng_Latn->bcl_North,s0947,I went out even though it was raining.,Nagluwas ako maski ga uuran.,Pumunta ako kahit umuulan.
+zero-shot,eng_Latn->bcl_North,s0953,I stayed under a tree until the rain stopped.,Nagtunong muna ako sa ilarom ning kahoy hanggang magtunong ang uran.,Nanatili ako sa ilalim ng isang puno hanggang sa tumigil ang ulan.
+zero-shot,eng_Latn->bcl_North,s0965,I like rainy days because it is cool.,Gusto ko yung mauranon ta malipot.,Gustung-gusto ko ang mga araw ng ulan dahil cool ito.
+zero-shot,eng_Latn->bcl_North,s0980,I need to buy an umbrella.,Kaipo kong magbakar ning payong.,Kailangan kong bumili ng isang umbrella.
+zero-shot,eng_Latn->bcl_North,s1002,The typhoon is getting closer.,Gaharani na yung bagyo.,Ang bagyo ay dumarating nang malapit.
+zero-shot,eng_Latn->bcl_North,s1007,The storm signal has been lifted.,Tinanggar na yung signal.,Ang signal ng bagyo ay inalis.
+zero-shot,eng_Latn->bcl_North,s1017,We put sandbags in front of the door.,Naglaag kami ning sako na ikan baybay sa atubang ning purtahan.,Naglalagay kami ng mga sandbag sa harap ng pinto.
+zero-shot,eng_Latn->bcl_North,s1029,The phone signal is gone.,Nawara yung signal ning cellphone.,Ang signal ng telepono ay nawala.
+zero-shot,eng_Latn->bcl_North,s1032,A coconut tree fell on the house.,Natumba yung niyog sa ibabaw ning baray.,Isang puno ng coconut ang bumaba sa bahay.
+zero-shot,eng_Latn->bcl_North,s1041,We are afraid of landslides.,Takot kami sa tilis.,Natatakot tayo sa mga landslide.
+zero-shot,eng_Latn->bcl_North,s1046,The school is being used as an evacuation center.,Ginamit na evacuation center yung eskwelahan.,Ang paaralan ay ginagamit bilang isang evacuation center.
+zero-shot,eng_Latn->bcl_North,s1050,We received rice and canned goods.,Nakatanggap kami ning bagas buda de-lata.,Nakatanggap kami ng arroz at mga inumin.
+zero-shot,eng_Latn->bcl_North,s1066,We prayed during the storm.,Nagdasar kami habang gabagyo.,Nagdasal kami sa panahon ng bagyo.
+zero-shot,eng_Latn->bcl_North,s1087,The rainy season is late this year.,Murhi yung tag-uran nintong taon.,Ang panahon ng ulan ay huli ngayong taon.
+zero-shot,eng_Latn->bcl_North,s1090,The weather used to be easier to predict.,Dati mas madali hulaon yung panahon.,Ang panahon ay dati ay mas madaling hulaan.
+zero-shot,eng_Latn->bcl_North,s1093,March is when the heat begins.,Pag Marso gapoon yung init.,Sa Marso ay nagsisimula ang init.
+zero-shot,eng_Latn->bcl_North,s1097,Ginger tea is good when it is cold.,Mad-ayad yung salabat pag malipot.,Ang ginger tea ay mabuti kapag malamig.
+zero-shot,eng_Latn->bcl_North,s1100,I want to eat fried fish with hot rice.,Gusto kong magkaon ning prito na sira buda mainit na humay.,Gusto kong kumain ng fried fish na may mainit na rice.
+zero-shot,eng_Latn->bcl_North,s1105,I want cold buko juice.,Gusto ko ning maripot na buko juice.,Gusto ko ang malamig na juice ng buko.
+zero-shot,eng_Latn->bcl_North,s1106,Let's eat grilled fish by the sea.,Makaon kita ning inihaw na sira sa dagat.,Kumain tayo ng nag-grill na isda sa tabi ng dagat.
+zero-shot,eng_Latn->bcl_North,s1110,The vegetables were washed away by the flood.,Tinangay ning baha yung mga gulay.,Ang mga gulay ay nahugasan ng baha.
+zero-shot,eng_Latn->bcl_North,s1111,Let's cook laing in the rain.,Maluto kita ning laing sa uran.,Magluto tayo ng laing sa ulan.
+zero-shot,eng_Latn->bcl_North,s1123,My nose is blocked because of the cold.,Barado yung dungo ko dahil sa si'pon.,Ang aking ilong ay na-block dahil sa malamig.
+zero-shot,eng_Latn->bcl_North,s1132,Wear a mask because of the dust.,Mag mask ka dahil sa ati.,Magsuot ng maskara dahil sa abug.
+zero-shot,eng_Latn->bcl_North,s1137,I almost fainted in the sun.,Haros mahimatay ako sa ardaw.,Halos nawala ako sa araw.
+zero-shot,eng_Latn->bcl_North,s1140,Put lotion on your skin so it won't dry.,maglaag ka ning lotion sa panit mo ngani mai madugang.,Ilagay ang lotion sa iyong balat upang hindi ito magsisikat.
+zero-shot,eng_Latn->bcl_North,s1141,My feet are wet and cold.,Labo buda maripot yung paa ko.,Ang aking mga paa ay busog at malamig.
+zero-shot,eng_Latn->bcl_North,s1147,Sweep the fallen leaves in the yard.,Sighidan mo yung mga natakdag na dahon sa surungan.,I-swipe ang bumaba na mga dahon sa hardin.
+zero-shot,eng_Latn->bcl_North,s1156,Water is dripping from the ceiling.,Gatuluro yung tubig hari sa kisame.,Ang tubig ay tumitikim mula sa bubong.
+zero-shot,eng_Latn->bcl_North,s1168,The water supply was cut because of the storm.,Pinutor yung tubig dahil sa bagyo.,Natigil ang suplay ng tubig dahil sa bagyo.
+zero-shot,eng_Latn->bcl_North,s1189,The ferry to Tabaco is delayed.,Delay yung barko pa Tabaco.,Ang ferry patungo sa Tabaco ay naka-delay.
+zero-shot,eng_Latn->bcl_North,s1202,The construction workers stopped because of the rain.,Nagtunong yung mga trabahador dahil sa uran.,Tumigil ang mga manggagawa sa konstruksyon dahil sa ulan.
+zero-shot,eng_Latn->bcl_North,s1204,We took a break under the tree.,Nagpahingaro kami sa ilarom ning kahoy.,Nagpahinga kami sa ilalim ng puno.
+zero-shot,eng_Latn->bcl_North,s1211,It is nice and cool inside the van.,Magayon buda malipot sa loog ning van.,Mabait at malamig sa loob ng van.
+zero-shot,eng_Latn->bcl_North,s1212,"The sea is rough, so the boats stayed ashore.",Maalon yung dagat kaya nasa baybayon sana yung mga bangka.,"Ang dagat ay mahigpit, kaya ang mga bangka ay nanatili sa lupa."
+zero-shot,eng_Latn->bcl_North,s1213,The sea is flat like a mirror.,Pantay yung dagat arog ning salming.,Ang dagat ay flat tulad ng isang salamin.
+zero-shot,eng_Latn->bcl_North,s1216,The tide is low.,Hababa yung tubig ning dagat.,Ang baha ay mababa.
+zero-shot,eng_Latn->bcl_North,s1227,The sea smells strong before the storm.,Matapang yung hangop ning dagat bago mag bagyo.,Ang dagat ay may malakas na amoy bago ang bagyo.
+zero-shot,eng_Latn->bcl_North,s1228,The seagulls are flying inland.,Gapalayog sa lupa yung mga gamgam ning dagat.,Ang mga seagull ay lumipad sa loob ng lupain.
+zero-shot,eng_Latn->bcl_North,s1233,It is dangerous at sea during a storm.,Delikado sa dagat pag gabagyo.,Mapanganib ito sa dagat sa panahon ng bagyo.
+zero-shot,eng_Latn->bcl_North,s1239,We went to swim as soon as the rain stopped.,Nagkarigos kami pagtunong ning uran.,Pumunta kaming lumangoy sa sandaling tumigil ang ulan.
+zero-shot,eng_Latn->bcl_North,s1243,The abaca fiber cannot be dried because of the rain.,Mai napapadugang yung bandara dahil sa uran.,Ang fiber ng abaca ay hindi maaaring mahuhusay dahil sa ulan.
+zero-shot,eng_Latn->bcl_North,s1249,The price of abaca went up after the typhoon.,NAgtaas yung presyo ning abaka pagkatapos ning bagyo.,Ang presyo ng abaca ay tumataas pagkatapos ng bagyo.
+zero-shot,eng_Latn->bcl_North,s1254,The soil is dry and cracked.,Dugang buda ikan ning lamat yung lupa.,Ang lupa ay tuyo at nag-crack.
+zero-shot,eng_Latn->bcl_North,s1273,The rice grains got wet.,Nalabo yung mga paroy.,Ang mga binhi ng arroz ay nahuhusay.
+zero-shot,eng_Latn->bcl_North,s1287,The waterfall is strong after the rain.,Makusog yung falls pagkatapos ning uran.,Napakalakas ang waterfall pagkatapos ng ulan.
+zero-shot,eng_Latn->bcl_North,s1292,How is the weather in Manila?,Inano yung panahon sa Manila?,Paano ang panahon sa Manila?
+zero-shot,eng_Latn->bcl_North,s1294,Is it cold over there?,Maripot daw diyan?,Malamig ba doon?
+zero-shot,eng_Latn->bcl_North,s1307,Why is it so dark?,Ngata ta kadinurom?,Bakit kadiliman?
+zero-shot,eng_Latn->bcl_North,s1308,Why is the sea so rough?,Ngata ta kainalon ning dagat?,Bakit ang dagat ay matinding mahigpit?
+zero-shot,eng_Latn->bcl_North,s1315,Do you need a ride in the rain?,Kaipo mo ning sakayan sa uran?,Kailangan mo ng isang biyahe sa ulan?
+zero-shot,eng_Latn->bcl_North,s1316,Can you pick me up? It's raining.,Pwede mo ako sunduon? Gauuran.,Maaari mo akong dalhin?
+zero-shot,eng_Latn->bcl_North,s1317,Can you bring me an umbrella?,Pwede mo ako darhan ning payong?,Maaari mo bang magdala sa akin ng isang umbrella?
+zero-shot,eng_Latn->bcl_North,s1319,Are you still at work? It is flooded outside.,Asa trabaho ka pa? Yabaha sa luwas.,Nagtatrabaho ka pa ba?
+zero-shot,eng_Latn->bcl_North,s1323,How did your house survive the wind?,Painano nakaligtas yung baray nindo sa hangin?,Paano nakaligtas ang iyong bahay sa hangin?
+zero-shot,eng_Latn->bcl_North,s1329,See you tomorrow if the weather is good.,Mahirilingan kita saaga pag magayon yung panahon.,Makikita tayo bukas kung maganda ang panahon.
+zero-shot,eng_Latn->bcl_North,s1334,I feel strong in the cool morning.,Makusog ako pag maripot yung aga.,Napakalakas ako sa malamig na umaga.
+zero-shot,eng_Latn->bcl_North,s1337,I am excited because the weather is cool.,Naugma ako ta malipot yung panahon.,Natuwa ako dahil cool ang panahon.
+zero-shot,eng_Latn->bcl_North,s1340,I am grateful for the rain.,Gapapasalamat ako sa uran.,Nagpapasalamat ako sa ulan.
+zero-shot,eng_Latn->bcl_North,s1349,"In my opinion, the rainy season is better than summer.",Sa hiling ko mas maayad yung tag-uran kaysa tag-init.,"Sa aking opinyon, ang panahon ng ulan ay mas mahusay kaysa sa tag-init."
+zero-shot,eng_Latn->bcl_North,s1361,My father is listening to the weather report on the radio.,Gadungog si papa ning balita ning panahon sa radyo.,Nakikinig ang aking ama sa ulat ng panahon sa radyo.
+zero-shot,eng_Latn->bcl_North,s1368,My brother is fixing the fence after the wind.,Yaayos ning kuya ko yung kudar pagkatapos ning hangin.,Ang aking kapatid ay nag-aayos ng alad pagkatapos ng hangin.
+zero-shot,eng_Latn->bcl_North,s1377,The whole barangay helped each other.,Nagtarabangan yung bilog na barangay.,Ang buong barangay ay nakakatulong sa isa't isa.
+zero-shot,eng_Latn->bcl_North,s1379,The barangay announced that classes are suspended.,Nag anunsyo yung barangay na suspendido yung klase.,Inihayag ng barangay na ang mga klase ay nasuspinde.
+zero-shot,eng_Latn->bcl_North,s1386,The typhoon has winds of one hundred kilometers per hour.,Ang bagyo ikan ning kusog na sandaang kilometro kada oras.,Ang bagyo ay may mga hangin ng isang daan na kilometro sa isang oras.
+zero-shot,eng_Latn->bcl_North,s1392,The rain started at five in the morning.,Nagsugna yung uran ning alas singko ning aga.,Nagsimula ang ulan sa 5:00 ng umaga.
+zero-shot,eng_Latn->bcl_North,s1395,The wind will be strongest at dawn.,Pinaka makusog yung hangin pag madaling-aga.,Ang hangin ay magiging pinakamalakas sa umaga.
+zero-shot,eng_Latn->bcl_North,s1405,The fiesta might be rained out.,Baad mauranon yung fiesta.,Baka umuulan ang fiesta.
+zero-shot,eng_Latn->bcl_North,s1406,The procession was rained on.,Naurunan yung prusisyon.,Nag-ulan ang prosesiyon.
+zero-shot,eng_Latn->bcl_North,s1416,The Santacruzan went on despite the drizzle.,Ginanap yung Santacruzan maski gatagisti.,Nagpatuloy ang Santacruzan sa kabila ng ulan.
+zero-shot,eng_Latn->bcl_North,s1420,We sang songs while waiting for the rain to stop.,Nagkanta kami habang gahurat na magtunong yung uran.,Nagkanta kami ng mga kanta habang naghihintay na tumigil ang ulan.
+zero-shot,eng_Latn->bcl_North,s1436,Keep your phone charged.,Pirme mong i-charge yung cellphone.,Panatilihin ang iyong telepono charged.
+zero-shot,eng_Latn->bcl_North,s1443,Don't go near the river when it is raining.,Mai maglani sa sarog pag gauuran.,Huwag pumunta malapit sa ilog kapag umuulan.
+zero-shot,eng_Latn->bcl_North,s1446,Don't forget to take your medicine.,Mai lingawan na mag inom ning bulong.,Huwag kalimutan na kumuha ng iyong gamot.
+zero-shot,eng_Latn->bcl_North,s1457,Help the old people and children first.,Tabanganan ning inot yung mga gurang buda mga bata.,Tulungan muna ang mga matatanda at bata.
+zero-shot,eng_Latn->bcl_North,s1463,"If it is cold, I will wear a jacket.","Pag malipot, magsu'rot ako ning jacket.","Kung malamig, magsuot ako ng jacket."
+zero-shot,eng_Latn->bcl_North,s1464,"If you are cold, come near the fire.","Pag nalipot ka, maglani ka sa karayo.","Kung ikaw ay malamig, humarap ka sa apoy."
+zero-shot,eng_Latn->bcl_North,s1469,"As long as it is not raining, we can go.","Basta mai gauuran, pwede kita mapunta.","Hangga't hindi umuulan, puwede tayong pumunta."
+zero-shot,eng_Latn->bcl_North,s1472,"Even if it is windy, the fishermen will go out.","Maski mahangin, maluwas yung mga paradagat.","Kahit na may hangin, lalabas ang mga mangingisda."
+zero-shot,eng_Latn->bcl_North,s1473,"Even if the roof leaks, we are still happy.","Maski gaturo yung bubong, naugma pa kita.","Kahit na tumagos ang bubong, masaya pa rin tayo."
+zero-shot,eng_Latn->bcl_North,s1478,"Before the typhoon, the sea was calm.","Bago yung bagyo, kalmado yung dagat.","Bago ang bagyo, kalmado ang dagat."
+zero-shot,eng_Latn->bcl_North,s1479,"During the typhoon, we stayed at home.","Habang gabagyo, uya sana kami sa baray.","Sa panahon ng bagyo, nanirahan kami sa bahay."
+zero-shot,eng_Latn->bcl_North,s1483,It is as hot as an oven.,Mainit arog ning oven.,Ito'y mainit na parang oven.
+zero-shot,eng_Latn->bcl_North,s1487,"It is just right, not hot and not cold.","Tama sana, buko mainit buda buko malipot.","Tama lang, hindi mainit at hindi malamig."
+zero-shot,eng_Latn->bcl_North,s1488,It is very quiet after the storm.,Pagkatinahimik pagkatapos ning bagyo.,Napakatahimik ito pagkatapos ng bagyo.
+zero-shot,eng_Latn->bcl_North,s1491,"It is a lovely evening, the air is cool.","Magayon na ga'bi, malipot yung hangin.","Magandang gabi ito, malamig ang hangin."
+zero-shot,eng_Latn->bcl_North,s1493,It is a gloomy afternoon.,Marumrom na hapon.,Ito'y isang masamang hapon.
+zero-shot,eng_Latn->bcl_North,s1494,It is a bright and sunny afternoon.,Maliwanag buda maardaw na hapon.,Isang maliwanag at sunog na hapon.
+zero-shot,eng_Latn->bcl_North,s1496,It was a calm and clear night.,Kalmado buda maliwanag na ga'bi.,Isang malamig at malinaw na gabi ito.
+zero-shot,eng_Latn->bcl_North,s1499,"Whatever the weather, we will be together.","Maski ano pa man na panahon, mairibahan sana kita.","Anuman ang panahon, magkakasama tayo."
+zero-shot,eng_Latn->bcl_South,s0002,The weather is nice today.,Magayon ang panahon ngonyan.,Mainam ang panahon ngayon.
+zero-shot,eng_Latn->bcl_South,s0007,It is a bit cool today.,Medyo malipot ngonyan.,Ito ay medyo cool ngayon.
+zero-shot,eng_Latn->bcl_South,s0014,The sun is very strong.,Kaininit ning ardaw.,Napakalakas ang araw.
+zero-shot,eng_Latn->bcl_South,s0015,The sun is out again.,Nagluwas na utro ang aldaw.,Bumaba na naman ang araw.
+zero-shot,eng_Latn->bcl_South,s0024,It rained all night.,Nag uulan buong banggi.,Umulan ang buong gabi.
+zero-shot,eng_Latn->bcl_South,s0040,The air is fresh after the rain.,Sariwa ang hangin pagkatapos ning ulan.,Ang hangin ay fresh pagkatapos ng ulan.
+zero-shot,eng_Latn->bcl_South,s0044,There are puddles everywhere.,Ikan ning mga lupak lupak maski sain.,May mga puddle sa lahat ng dako.
+zero-shot,eng_Latn->bcl_South,s0052,What a hot day!,Anong pagkaininit na aldaw to!,Anong mainit na araw!
+zero-shot,eng_Latn->bcl_South,s0055,The weather changes so fast.,Kabinilis magbag-o ning panahon.,Mabilis na nagbabago ang panahon.
+zero-shot,eng_Latn->bcl_South,s0062,The heat is unbearable.,Mai kayang tioson ang init.,Ang init ay hindi maiiwan.
+zero-shot,eng_Latn->bcl_South,s0066,I can't sleep because of the heat.,Mai ako maka katulog dahil sa init.,Hindi ako makatulog dahil sa init.
+zero-shot,eng_Latn->bcl_South,s0089,The weather is hard to predict this month.,Masakit hulaan ang panahon ngonyan na bulan.,Mahirap mahanap ang panahon ngayong buwan.
+zero-shot,eng_Latn->bcl_South,s0094,What did the news say about the storm?,Ano ang talamon ning balita tungkol sa bagyo?,Ano ang sinabi ng balita tungkol sa bagyo?
+zero-shot,eng_Latn->bcl_South,s0095,What does the weather report say?,Anong ang talamon ning balita sa panahon?,Ano ang sinasabi ng ulat ng panahon?
+zero-shot,eng_Latn->bcl_South,s0098,Will it be hot this week?,Maiinit daw yan ngonyan na semana?,Magiging mainit ba ang linggo na ito?
+zero-shot,eng_Latn->bcl_South,s0116,"Come inside, it is raining.",Magloog ka ta ga ulan.,"Pumunta sa loob, umuulan."
+zero-shot,eng_Latn->bcl_South,s0120,Can I borrow your raincoat?,Pwede akong magsobri ning kapote?,Maaari ba akong kumuha ng iyong raincoat?
+zero-shot,eng_Latn->bcl_South,s0122,"It is hot, drink some cold water.","Mainit, mag inom ka ning malipot na tubig.","Ang init, uminom ng malamig na tubig."
+zero-shot,eng_Latn->bcl_South,s0132,"Good afternoon, it is hot.","Marhay na hapon, mainiton.","Maayong hapon, mainit na."
+zero-shot,eng_Latn->bcl_South,s0133,"Good evening, it is windy.","Marhay na banggi, mahanginon.","Maligayang gabi, may hangin."
+zero-shot,eng_Latn->bcl_South,s0137,I got soaked.,Nalabo ako ning grabe.,Ako'y naliligo.
+zero-shot,eng_Latn->bcl_South,s0143,My skin is dry.,Dugang ang panit ko.,Ang aking balat ay tuyo.
+zero-shot,eng_Latn->bcl_South,s0144,My throat is sore.,Makulog ang halunan ko.,Ang aking leeg ay masakit.
+zero-shot,eng_Latn->bcl_South,s0147,The children caught a cold.,Nagka sip-on ang mga bata.,Ang mga bata ay naglamig.
+zero-shot,eng_Latn->bcl_South,s0148,The children love playing in the rain.,Kainumok ning mga bata magkawat sa ulan.,Mahilig maglaro ang mga bata sa ulan.
+zero-shot,eng_Latn->bcl_South,s0163,The rain makes me sleepy.,Nakapa poypoy ang ulan.,Nakakatulog ako dahil sa ulan.
+zero-shot,eng_Latn->bcl_South,s0165,I love the smell of the rain.,Naumok ako sa hangop ning ulan.,Gustung-gusto ko ang amoy ng ulan.
+zero-shot,eng_Latn->bcl_South,s0177,The children are crying because of the thunder.,Gahilibi ang mga bata dahil sa linti.,Umiyak ang mga bata dahil sa tunog.
+zero-shot,eng_Latn->bcl_South,s0180,The mountain is covered in clouds.,Natambunan ning mga ulap ang bakulod.,Ang bundok ay natatakpan ng mga ulap.
+zero-shot,eng_Latn->bcl_South,s0188,I can see the rain approaching.,Nahihiling ko na ang ulan na papunta uya.,Makikita ko ang pag-ilapit ng ulan.
+zero-shot,eng_Latn->bcl_South,s0191,Let's run before the rain arrives.,Mabuag na kita bago pa mag ulan.,Lumabas tayo bago dumating ang ulan.
+zero-shot,eng_Latn->bcl_South,s0193,The rain is cool.,Malipot ang ulan.,Ang ulan ay cool.
+zero-shot,eng_Latn->bcl_South,s0200,The water is knee-deep.,Hanggang tuhod ang tubig.,Malalim ang tubig hanggang sa tuhod.
+zero-shot,eng_Latn->bcl_South,s0208,The trees are swaying.,Gahiliro ang mga kahoy.,Ang mga punungkahoy ay naglulumo.
+zero-shot,eng_Latn->bcl_South,s0211,Hold your hat tightly because it's windy.,Kapotan mong tultol ang kalo mo ta mahangin.,Tiningnan mo ang iyong pulutong dahil may hangin ito.
+zero-shot,eng_Latn->bcl_South,s0219,"The rooster crowed, but the sky is still dark.",Nag tulaok na ang manok maski madulom pa.,"Nagsigaw ang manok, ngunit madilim pa rin ang kalangitan."
+zero-shot,eng_Latn->bcl_South,s0226,There is a thin fog over the sea this morning.,Ikan ning manipis na alupoop sa ibabaw ning dagat ngonyan na aga.,May manipis na ulaw sa ibabaw ng dagat ngayong umaga.
+zero-shot,eng_Latn->bcl_South,s0230,Let's go to the market early before it gets hot.,Mapunta na kita sa bakalan bago pa mag init.,Magpunta tayo sa merkado nang maaga bago maging mainit.
+zero-shot,eng_Latn->bcl_South,s0231,Let's hang the laundry early while the sun is out.,Isabalay ta na ang nilbhan habang mainit.,Ibitay natin ang laundry nang maaga habang sumikat ang araw.
+zero-shot,eng_Latn->bcl_South,s0236,"It was a clear morning, but now it is cloudy.","Maliwanag ang panahon ning aga, pero ngonyan malumlom na.","Isang malinaw na umaga, ngunit ngayon ay may mga ulap."
+zero-shot,eng_Latn->bcl_South,s0249,The sea gets rough in the afternoon.,Gataas ang lungo sa dagat pag hapon.,Ang dagat ay nagiging mahigpit sa hapon.
+zero-shot,eng_Latn->bcl_South,s0257,It is too hot to sleep tonight.,Kaininit magtulog ngonyan na banggi.,Masyadong mainit upang matulog sa gabi.
+zero-shot,eng_Latn->bcl_South,s0259,There are no stars tonight because of the clouds.,Maing mga bituon ngonyan na banggi dahil sa ulap.,Walang bituin ngayong gabi dahil sa mga ulap.
+zero-shot,eng_Latn->bcl_South,s0264,It rained while we were sleeping.,Ga ulan habang gakatulog kita.,Umulan habang natutulog kami.
+zero-shot,eng_Latn->bcl_South,s0285,Wipe your feet before coming in.,Punasan ang bitis mo bago ka magloog.,Hugasan ang iyong mga paa bago pumasok.
+zero-shot,eng_Latn->bcl_South,s0287,Put your wet umbrella by the door.,Ilaag mo ang labong payong sa ikan purtahan.,Ibutang ang iyong nasasabog umbrella sa tabi ng pintuan.
+zero-shot,eng_Latn->bcl_South,s0294,The house is cool inside.,Malipot sa loog ning balay.,Ang bahay ay cool sa loob.
+zero-shot,eng_Latn->bcl_South,s0315,The copra is wet because of the rain.,Labo ang mga kopra dahil sa ulan.,Ang copra ay busog dahil sa ulan.
+zero-shot,eng_Latn->bcl_South,s0320,The ice is expensive on hot days.,Mahal ang yelo pag mainit ang aldaw.,Ang yelo ay mahal sa mainit na araw.
+zero-shot,eng_Latn->bcl_South,s0325,Classes were not suspended despite the rain.,Mai tig suspinde ang klase maski ga uulan.,Ang mga klase ay hindi pinahintulutan sa kabila ng ulan.
+zero-shot,eng_Latn->bcl_South,s0328,The school yard is muddy.,Malapok ang palibot ning eskwelahan.,Ang bungsaran ng paaralan ay lubog.
+zero-shot,eng_Latn->bcl_South,s0329,The children can't play outside because of the rain.,Mai makakawat ang mga bata sa luwas ta ga ulan.,Hindi maaaring maglaro sa labas ang mga bata dahil sa ulan.
+zero-shot,eng_Latn->bcl_South,s0332,Don't let the children play in the sun at noon.,Mai pagpa kawaton ang mga bata sa aldaw pag udto.,Huwag hayaan ang mga bata na maglaro sa araw sa tanghali.
+zero-shot,eng_Latn->bcl_South,s0335,The baby is sweating because of the heat.,Yasing-otan ang obo dahil sa init.,Ang sanggol ay nagbabato dahil sa init.
+zero-shot,eng_Latn->bcl_South,s0336,The baby is cold.,Nalipot ang obo.,Ang sanggol ay malamig.
+zero-shot,eng_Latn->bcl_South,s0340,Let the children wear raincoats.,Ipa sul-ot ning kapote ang mga bata.,Hayaan ang mga bata na magsuot ng raincoat.
+zero-shot,eng_Latn->bcl_South,s0352,It is too wet to harvest.,Kalinabo pa para mag ani.,Napakaliit na para sa pag-ani.
+zero-shot,eng_Latn->bcl_South,s0367,The weather is not good for fishing.,Kalain ang panahon para magbuso.,Hindi maganda ang panahon para sa pangingisda.
+zero-shot,eng_Latn->bcl_South,s0395,Did you get home safely?,Nakaparibod ka bang ligtas?,Malusog ka bang umuwi?
+zero-shot,eng_Latn->bcl_South,s0409,It is hotter than yesterday.,Mas mainit kaysa kaso hapon.,Mas mainit kaysa kahapon.
+zero-shot,eng_Latn->bcl_South,s0413,This is the hottest day of the year.,Huni ang pinaka mainit na aldaw ngonyan na taon.,Ito ang pinakamainit na araw ng taon.
+zero-shot,eng_Latn->bcl_South,s0431,The heat this week is worse than last week.,Mas mainit ang init ngonyan na semana kaysa kaso nakaaging semana.,Mas malambot ang init ngayong linggo kaysa noong nakaraang linggo.
+zero-shot,eng_Latn->bcl_South,s0434,The forecast says it will be sunny.,Sabi sa balita magiging mainit daa.,Sinasabi ng prognose na magiging sunny.
+zero-shot,eng_Latn->bcl_South,s0435,The forecast says it will be cloudy.,Sabi sa balita magiging malumlon daa.,Sinasabi ng prognoses na mag-iiba ito.
+zero-shot,eng_Latn->bcl_South,s0437,The forecast was wrong.,Mali ang balita.,Mali ang hula.
+zero-shot,eng_Latn->bcl_South,s0442,The news said it will rain all week.,Sabi sa balita ma uulan daa buong semana.,Sinabi ng balita na umuulan ang buong linggo.
+zero-shot,eng_Latn->bcl_South,s0449,Heavy rain is expected.,Yaasahan na magkakaikan ning makusog na pag ulan.,Inaasahan ang malakas na ulan.
+zero-shot,eng_Latn->bcl_South,s0451,The weather will get worse.,Makalain na ang panahon.,Magiging mas masahol ang panahon.
+zero-shot,eng_Latn->bcl_South,s0453,The weather will be good until the weekend.,Magiging maayad ang panahon hanggang sa katapusan ning semana.,Magiging mabuti ang panahon hanggang sa katapusan ng linggo.
+zero-shot,eng_Latn->bcl_South,s0459,"Finally, the rain stopped!","Mayad man, naghulaw mana ang ulan!","Sa wakas, tumigil ang ulan!"
+zero-shot,eng_Latn->bcl_South,s0462,It is so cool this morning!,Maliputon ngonyan na aga!,Napaka cool ngayong umaga!
+zero-shot,eng_Latn->bcl_South,s0468,It's so bright!,Kaniliwanag!,Napakalat!
+zero-shot,eng_Latn->bcl_South,s0471,It's so humid!,Kainaringahot!,Napakaramdam ng kahalumigmig!
+zero-shot,eng_Latn->bcl_South,s0473,What lovely weather!,Grabeng kaginayon ning panahon!,Anong kamangha-manghang panahon!
+zero-shot,eng_Latn->bcl_South,s0478,I can't believe how much it rained.,Mai ako makapanubod kung inano kadakol ang ulan.,Hindi ako makapaniwala kung gaano kalaki ang ulan.
+zero-shot,eng_Latn->bcl_South,s0492,There is a light breeze.,Ikan ning maluway na simoy ning hangin.,May liwanag na hangin.
+zero-shot,eng_Latn->bcl_South,s0495,The wind blew my hat away.,Tiglayog ning hangin ang kalo ko.,Binuksan ng hangin ang aking pulutong.
+zero-shot,eng_Latn->bcl_South,s0503,The wind is making it hard to walk.,Masakit mag lakaw dahil sa hangin.,Ang hangin ay ginagawang mahirap maglakad.
+zero-shot,eng_Latn->bcl_South,s0507,The wind will bring the rain.,Dadalhon ning hangin ang ulan.,Dadalhin ng hangin ang ulan.
+zero-shot,eng_Latn->bcl_South,s0509,The wind is blowing from the north today.,Amihan ang hangin ngonyan na aldaw.,Ang hangin ay tumunog mula sa hilaga ngayon.
+zero-shot,eng_Latn->bcl_South,s0516,The heat is making the children cranky.,Na uuringot ang bata dahil sa init.,Ang init ay gumagawa ng mga bata na mabait.
+zero-shot,eng_Latn->bcl_South,s0538,The heat is worse than yesterday.,Mas malala ang init kaysa kaso hapon.,Mas malambot ang init kaysa kahapon.
+zero-shot,eng_Latn->bcl_South,s0541,The sun is hiding behind the clouds again.,Gatago utro ang aldaw sa likod ning mga ulap.,Nagtatago na naman ang araw sa likod ng mga ulap.
+zero-shot,eng_Latn->bcl_South,s0542,The sun makes everything dry.,Yapadugang ning aldaw ang gabos na gamit.,Ginawa ng araw ang lahat ng bagay na tuyo.
+zero-shot,eng_Latn->bcl_South,s0544,It is chilly tonight.,Malipoton ngonyan na banggi.,Mainit ngayong gabi.
+zero-shot,eng_Latn->bcl_South,s0545,Wrap the baby in a blanket.,Putoson ang obo ning tamong.,I-wrap ang sanggol sa isang blanket.
+zero-shot,eng_Latn->bcl_South,s0549,It is the coldest night this year.,Huni ang pinaka malipot na banggi ngonyan na taon.,Ito ang pinakamainit na gabi ngayong taon.
+zero-shot,eng_Latn->bcl_South,s0551,The cold weather makes me sleepy.,Yapoypoyan ako sa malipot na panahon.,Ang malamig na panahon ay ginagawang natutulog ako.
+zero-shot,eng_Latn->bcl_South,s0555,It is only a passing rain.,Agi man sana yan na ulan.,Ito ay isang lumipas na ulan lamang.
+zero-shot,eng_Latn->bcl_South,s0567,The rain makes the road muddy.,Yapalapok ning ulan ang tinampo.,Ang ulan ay gumagawa ng dahon ang daan.
+zero-shot,eng_Latn->bcl_South,s0573,The rain came at the wrong time.,Nag bot ang ulan sa salang oras.,Ang ulan ay dumating sa maling oras.
+zero-shot,eng_Latn->bcl_South,s0596,The clouds are coming closer.,Gapalani ang mga ulap.,Ang mga ulap ay papalapit.
+zero-shot,eng_Latn->bcl_South,s0604,The sky changes color at sunset.,Gabag-o ang kulay ning langit pag galubog ang aldaw.,Ang kalangitan ay nagbabago ng kulay sa sunset.
+zero-shot,eng_Latn->bcl_South,s0605,The sky is gray and the air is cool.,Malulmom ang langit buda malipot ang hangin.,Ang kalangitan ay kulay asul at ang hangin ay malamig.
+zero-shot,eng_Latn->bcl_South,s0615,It has been so cloudy lately.,Maulap nintong mga nakaagi.,Napakalat ang panahon kamakailan-lamang.
+zero-shot,eng_Latn->bcl_South,s0634,The tricycle fare is higher when it rains.,Ang pamasahe sa tricycle ay halngkaw pag ga ulan.,Ang presyo ng tricycle ay mas mataas kapag umuulan.
+zero-shot,eng_Latn->bcl_South,s0643,The children walked to school under the hot sun.,Naglakaw ang mga bata papunta sa eskwelahan sa ilalom ning mainit na aldaw.,Naglakad ang mga bata papunta sa paaralan sa ilalim ng mainit na araw.
+zero-shot,eng_Latn->bcl_South,s0649,The teacher turned on the electric fan.,Tig buksan ning maestra ang bentilador.,Pinapatingin ng guro ang electric fan.
+zero-shot,eng_Latn->bcl_South,s0651,It is a good day to go to the beach.,Magayon ang panahpn para magpunta sa dagat.,Magandang araw na pumunta sa baybayin.
+zero-shot,eng_Latn->bcl_South,s0668,We dried the fish in the sun.,Pinadugang namo ang sila sa aldaw.,Natutuyo namin ang isda sa araw.
+zero-shot,eng_Latn->bcl_South,s0669,We dried the copra in the sun.,Pinadugang namo ang kopra sa aldaw.,Natutuyo namin ang copra sa araw.
+zero-shot,eng_Latn->bcl_South,s0694,I collected the rainwater from the roof.,Nangolekta ako ning tubig ulan hari sa atop.,Nagtipon ako ng tubig ng ulan mula sa bubong.
+zero-shot,eng_Latn->bcl_South,s0697,I took the clothes down because the clouds are coming.,Pinunpon ko ang mga bado ta paabot na ang mga ulap.,Inilabas ko ang damit dahil dumarating ang mga ulap.
+zero-shot,eng_Latn->bcl_South,s0701,I hung the clothes inside the house because of the rain.,Sa loog balay ko sinablay ang mga bado dahil sa ulan.,Inibit ko ang damit sa loob ng bahay dahil sa ulan.
+zero-shot,eng_Latn->bcl_South,s0709,I always carry an umbrella in my bag.,Pirmi akong ikan payong sa bag.,Palagi kong nagdala ng isang payong sa aking bag.
+zero-shot,eng_Latn->bcl_South,s0732,Please wait inside until the rain stops.,Mghulat lang sa loog hanggang sa mag hulaw.,Mangyaring maghintay sa loob hanggang tumigil ang ulan.
+zero-shot,eng_Latn->bcl_South,s0740,My mother took in the clothes before the rain came.,Linoog na ni mama ang mga bado bago mag-ulan.,Ina ko ang kumuha ng damit bago dumating ang ulan.
+zero-shot,eng_Latn->bcl_South,s0745,My mother is afraid of thunder.,Takot si mama sa linti.,Natatakot ang aking ina sa tunog.
+zero-shot,eng_Latn->bcl_South,s0746,My father is checking the sky.,Ya-check ni papa ang langit.,Sinusuri ng aking ama ang kalangitan.
+zero-shot,eng_Latn->bcl_South,s0748,My father went fishing early this morning.,Namanwit si papa ning agang-aga.,Ang aking ama ay nagpunta sa pangingisda nang maaga ngayong umaga.
+zero-shot,eng_Latn->bcl_South,s0752,My father says the weather will be good tomorrow.,Sabi ni papa magayon daa ang panahon sa aga.,Sinabi ng aking ama na ang panahon ay magiging mabuti bukas.
+zero-shot,eng_Latn->bcl_South,s0763,My sister got caught in the rain on her way home.,Naabutan ning ulan ang tugang ko paparibod.,Ang aking kapatid na babae ay nahuli sa ulan sa kanyang paglalakbay sa bahay.
+zero-shot,eng_Latn->bcl_South,s0769,My brother got sunburned at the beach.,Nasulo ang panit ning tugang ko sa baybayon.,Ang aking kapatid ay nasunog sa araw sa baybayin.
+zero-shot,eng_Latn->bcl_South,s0770,My brother is helping me cover the roof.,Tinuwangan ako ning kuya ko sa pagsablay ning nilabhan.,Tinutulungan ako ng aking kapatid na lalaki na puntahan ang bubong.
+zero-shot,eng_Latn->bcl_South,s0780,The driver is waiting for the rain to stop.,Gahulat ang drayber na maghulaw ang ulan.,Naghihintay ang driver na tumigil ang ulan.
+zero-shot,eng_Latn->bcl_South,s0782,The fisherman said the sea is calm today.,Sabi ning parasila kalmado ang dagat ngonyan.,Sinabi ng mangingisda na kalmado ang dagat ngayon.
+zero-shot,eng_Latn->bcl_South,s0783,The fisherman said the wind is too strong.,Sabi ning parasila makusog daa ang hangin.,Sinabi ng mangingisda na masyadong malakas ang hangin.
+zero-shot,eng_Latn->bcl_South,s0786,The old woman is selling fish in the rain.,Gatinda ning sila ang gurang na babaye sa ulan.,Ang matandang babae ay nagbebenta ng isda sa ulan.
+zero-shot,eng_Latn->bcl_South,s0793,The baby is sleeping because of the sound of the rain.,Gakatulog ang obo dahil sa tunog ning ulan.,Natutulog ang sanggol dahil sa tunog ng ulan.
+zero-shot,eng_Latn->bcl_South,s0815,It rained for two hours this afternoon.,Duwang oras nag ulan ngonyan na hapon.,Nagulan ng dalawang oras ngayong hapon.
+zero-shot,eng_Latn->bcl_South,s0822,It rained very hard for a short time.,Makusog ang ulan pero diitan sana.,Napakalakas ang ulan sa loob ng maikling panahon.
+zero-shot,eng_Latn->bcl_South,s0826,It has not rained for a long time.,Awat nang mai ga ulan.,Matagal nang hindi umulan.
+zero-shot,eng_Latn->bcl_South,s0864,"It is cloudy, so it is not too hot.","Ma ulap, kaya buko masyadong mainit.","May mga ulap, kaya hindi masyadong mainit."
+zero-shot,eng_Latn->bcl_South,s0869,It is sunny in the morning and cloudy in the afternoon.,Mainit saaga tapos ma ulap sa hapon.,Sunny sa umaga at cloudy sa hapon.
+zero-shot,eng_Latn->bcl_South,s0870,It is rainy and windy.,Maulan buda mahangin.,May ulan at hangin.
+zero-shot,eng_Latn->bcl_South,s0871,It is rainy and cool.,Maulan buda malipot.,Bumulan at malamig.
+zero-shot,eng_Latn->bcl_South,s0882,"It was cloudy in the morning, then the sun came out.","Maulap subagong aga, tapos nagluwas ang aldaw.","Ang umaga ay may mga ulap, at pagkatapos ay lumabas ang araw."
+zero-shot,eng_Latn->bcl_South,s0896,It will probably be hot tomorrow.,Malamang mainit yan saaga.,Marahil ay magiging mainit bukas.
+zero-shot,eng_Latn->bcl_South,s0903,It might be hot tomorrow.,Baad mainit saaga.,Baka maging mainit bukas.
+zero-shot,eng_Latn->bcl_South,s0913,It feels hotter than yesterday.,Mas mainit ngonyan kaysa kaso hapon.,Mas mainit ito kaysa kahapon.
+zero-shot,eng_Latn->bcl_South,s0926,I can see lightning in the distance.,Nahihling ko ang kikilat maski halayo.,Makikita ko ang kilat sa layo.
+zero-shot,eng_Latn->bcl_South,s0931,I can see a rainbow after the rain.,Nahiling ko yung rainbow pagkatapos ning ulan.,Makikita ko ang isang rainbow pagkatapos ng ulan.
+zero-shot,eng_Latn->bcl_South,s0935,I saw the clouds gathering.,Nahiling ko ang mga ulap na gadilipon.,Nakita ko ang mga ulap na nagtipon.
+zero-shot,eng_Latn->bcl_South,s0936,I saw the sun come out after the rain.,Nahiling ko ang aldaw na nag luwas pakatapos mag ulan.,Nakita kong lumabas ang araw pagkatapos ng ulan.
+zero-shot,eng_Latn->bcl_South,s0946,I woke up sweating because it was so hot.,Nagmata akong masing-ot ta mainit.,Nagising ako na nag-aalis dahil sobrang init.
+zero-shot,eng_Latn->bcl_South,s0947,I went out even though it was raining.,Nagluwas ako maski gaulan.,Pumunta ako kahit umuulan.
+zero-shot,eng_Latn->bcl_South,s0953,I stayed under a tree until the rain stopped.,Nag tunong muna ako sa ilalom ning kahoy hanggang magtunong ang ulan.,Nanatili ako sa ilalim ng isang puno hanggang sa tumigil ang ulan.
+zero-shot,eng_Latn->bcl_South,s0965,I like rainy days because it is cool.,Gusto ko and maulanon ta malipot.,Gustung-gusto ko ang mga araw ng ulan dahil cool ito.
+zero-shot,eng_Latn->bcl_South,s0980,I need to buy an umbrella.,Kaipo ko mag bakal ning payong.,Kailangan kong bumili ng isang umbrella.
+zero-shot,eng_Latn->bcl_South,s1002,The typhoon is getting closer.,Gapalani na ang bagyo.,Ang bagyo ay dumarating nang malapit.
+zero-shot,eng_Latn->bcl_South,s1007,The storm signal has been lifted.,Tinanggal na ang signal.,Ang signal ng bagyo ay inalis.
+zero-shot,eng_Latn->bcl_South,s1017,We put sandbags in front of the door.,Naglaag kami ning sako na ikan baybay sa atubangan ning purtahan.,Naglalagay kami ng mga sandbag sa harap ng pinto.
+zero-shot,eng_Latn->bcl_South,s1029,The phone signal is gone.,Nawala ang signal ning cellphone.,Ang signal ng telepono ay nawala.
+zero-shot,eng_Latn->bcl_South,s1032,A coconut tree fell on the house.,Natumba ang lobi sa ibabaw ning balay.,Isang puno ng coconut ang bumaba sa bahay.
+zero-shot,eng_Latn->bcl_South,s1041,We are afraid of landslides.,Takot kami sa tilis.,Natatakot tayo sa mga landslide.
+zero-shot,eng_Latn->bcl_South,s1046,The school is being used as an evacuation center.,Ginamit na evacuation center ang eskwelahan.,Ang paaralan ay ginagamit bilang isang evacuation center.
+zero-shot,eng_Latn->bcl_South,s1050,We received rice and canned goods.,Nakatanggap kami ning bagas buda de-lata.,Nakatanggap kami ng arroz at mga inumin.
+zero-shot,eng_Latn->bcl_South,s1066,We prayed during the storm.,Nagdasal kami habang gabagyo.,Nagdasal kami sa panahon ng bagyo.
+zero-shot,eng_Latn->bcl_South,s1087,The rainy season is late this year.,Murhi ang tag-ulan ngonyan na taon.,Ang panahon ng ulan ay huli ngayong taon.
+zero-shot,eng_Latn->bcl_South,s1090,The weather used to be easier to predict.,Dati mas madali hulaon ang panahon.,Ang panahon ay dati ay mas madaling hulaan.
+zero-shot,eng_Latn->bcl_South,s1093,March is when the heat begins.,Pag Marsogapoon ang init.,Sa Marso ay nagsisimula ang init.
+zero-shot,eng_Latn->bcl_South,s1097,Ginger tea is good when it is cold.,Maayad ang salabat pag malipot.,Ang ginger tea ay mabuti kapag malamig.
+zero-shot,eng_Latn->bcl_South,s1100,I want to eat fried fish with hot rice.,Gusto kong magkaon ning prito na sila buda mainit na maluto.,Gusto kong kumain ng fried fish na may mainit na rice.
+zero-shot,eng_Latn->bcl_South,s1105,I want cold buko juice.,Gusto ko ning malipot na buko juice.,Gusto ko ang malamig na juice ng buko.
+zero-shot,eng_Latn->bcl_South,s1106,Let's eat grilled fish by the sea.,Makaon kita ning inihaw na sila sa dagat.,Kumain tayo ng nag-grill na isda sa tabi ng dagat.
+zero-shot,eng_Latn->bcl_South,s1110,The vegetables were washed away by the flood.,Tinangay ning baha ang mga gulay.,Ang mga gulay ay nahugasan ng baha.
+zero-shot,eng_Latn->bcl_South,s1111,Let's cook laing in the rain.,Maluto kita ning laing sa ulan.,Magluto tayo ng laing sa ulan.
+zero-shot,eng_Latn->bcl_South,s1123,My nose is blocked because of the cold.,Barado ang dungo ko dahil sa sip-on.,Ang aking ilong ay na-block dahil sa malamig.
+zero-shot,eng_Latn->bcl_South,s1132,Wear a mask because of the dust.,Mag mask ka dahil sa tap-og.,Magsuot ng maskara dahil sa abug.
+zero-shot,eng_Latn->bcl_South,s1137,I almost fainted in the sun.,Haros mahimatay ako sa aldaw.,Halos nawala ako sa araw.
+zero-shot,eng_Latn->bcl_South,s1140,Put lotion on your skin so it won't dry.,Maglaag ka ning lotion sa panit mo ngani mai madugang.,Ilagay ang lotion sa iyong balat upang hindi ito magsisikat.
+zero-shot,eng_Latn->bcl_South,s1141,My feet are wet and cold.,Labo buda malipot ang bitis ko.,Ang aking mga paa ay busog at malamig.
+zero-shot,eng_Latn->bcl_South,s1147,Sweep the fallen leaves in the yard.,Sighidan mo ang mga nataka na dahon sa sulongan.,I-swipe ang bumaba na mga dahon sa hardin.
+zero-shot,eng_Latn->bcl_South,s1156,Water is dripping from the ceiling.,Gatulo ang tubig hari sa kisame.,Ang tubig ay tumitikim mula sa bubong.
+zero-shot,eng_Latn->bcl_South,s1168,The water supply was cut because of the storm.,Pinutol ang tubig dahil sa bagyo.,Natigil ang suplay ng tubig dahil sa bagyo.
+zero-shot,eng_Latn->bcl_South,s1189,The ferry to Tabaco is delayed.,Late ang barko pa Tabaco.,Ang ferry patungo sa Tabaco ay naka-delay.
+zero-shot,eng_Latn->bcl_South,s1202,The construction workers stopped because of the rain.,Nagtunong ang mga trabahador dahil sa ulan.,Tumigil ang mga manggagawa sa konstruksyon dahil sa ulan.
+zero-shot,eng_Latn->bcl_South,s1204,We took a break under the tree.,Nagpahingalo kami sa ilalom ning kahoy.,Nagpahinga kami sa ilalim ng puno.
+zero-shot,eng_Latn->bcl_South,s1211,It is nice and cool inside the van.,Magayon buda malipot sa loog ning van.,Mabait at malamig sa loob ng van.
+zero-shot,eng_Latn->bcl_South,s1212,"The sea is rough, so the boats stayed ashore.",Malungso ang dagat kaya nagtunong sa baybayon ang mga bangka.,"Ang dagat ay mahigpit, kaya ang mga bangka ay nanatili sa lupa."
+zero-shot,eng_Latn->bcl_South,s1213,The sea is flat like a mirror.,Patag ang dagat alog ning salming.,Ang dagat ay flat tulad ng isang salamin.
+zero-shot,eng_Latn->bcl_South,s1216,The tide is low.,Hababa ang tubig ning dagat.,Ang baha ay mababa.
+zero-shot,eng_Latn->bcl_South,s1227,The sea smells strong before the storm.,Matapang ang hangop ning dagat bago mag bagyo.,Ang dagat ay may malakas na amoy bago ang bagyo.
+zero-shot,eng_Latn->bcl_South,s1228,The seagulls are flying inland.,Gapalayog sa lupa ang mga gamgam ning dagat.,Ang mga seagull ay lumipad sa loob ng lupain.
+zero-shot,eng_Latn->bcl_South,s1233,It is dangerous at sea during a storm.,Delikado sa dagat pag gabagyo.,Mapanganib ito sa dagat sa panahon ng bagyo.
+zero-shot,eng_Latn->bcl_South,s1239,We went to swim as soon as the rain stopped.,Nagkarigos kami pagkahulaw ning ulan.,Pumunta kaming lumangoy sa sandaling tumigil ang ulan.
+zero-shot,eng_Latn->bcl_South,s1243,The abaca fiber cannot be dried because of the rain.,Mai napApadugang ang bandala dahil sa ulan.,Ang fiber ng abaca ay hindi maaaring mahuhusay dahil sa ulan.
+zero-shot,eng_Latn->bcl_South,s1249,The price of abaca went up after the typhoon.,Nagtaas ang presyo ning abaka pagkatapos ning bagyo.,Ang presyo ng abaca ay tumataas pagkatapos ng bagyo.
+zero-shot,eng_Latn->bcl_South,s1254,The soil is dry and cracked.,Dugang buda ikan ning butak ang dugi.,Ang lupa ay tuyo at nag-crack.
+zero-shot,eng_Latn->bcl_South,s1273,The rice grains got wet.,Nalabo ang mga paroy.,Ang mga binhi ng arroz ay nahuhusay.
+zero-shot,eng_Latn->bcl_South,s1287,The waterfall is strong after the rain.,Makusog ang falls pagkatapos ning ulan.,Napakalakas ang waterfall pagkatapos ng ulan.
+zero-shot,eng_Latn->bcl_South,s1292,How is the weather in Manila?,Inano ang panahon sa Manila?,Paano ang panahon sa Manila?
+zero-shot,eng_Latn->bcl_South,s1294,Is it cold over there?,Malipot daw diyan?,Malamig ba doon?
+zero-shot,eng_Latn->bcl_South,s1307,Why is it so dark?,Ngata ta kadinulom?,Bakit kadiliman?
+zero-shot,eng_Latn->bcl_South,s1308,Why is the sea so rough?,Ngata ta malungso ning dagat?,Bakit ang dagat ay matinding mahigpit?
+zero-shot,eng_Latn->bcl_South,s1315,Do you need a ride in the rain?,Kaipo mo ning sakayan sa ulan?,Kailangan mo ng isang biyahe sa ulan?
+zero-shot,eng_Latn->bcl_South,s1316,Can you pick me up? It's raining.,Pwede mo ako sunduon? Gaulan.,Maaari mo akong dalhin?
+zero-shot,eng_Latn->bcl_South,s1317,Can you bring me an umbrella?,Pwede mo ako dalhan ning payong?,Maaari mo bang magdala sa akin ng isang umbrella?
+zero-shot,eng_Latn->bcl_South,s1319,Are you still at work? It is flooded outside.,Asa trabaho ka pa? Yabaha sa luwas.,Nagtatrabaho ka pa ba?
+zero-shot,eng_Latn->bcl_South,s1323,How did your house survive the wind?,Painano nakaligtas ang balay ninyo sa hangin?,Paano nakaligtas ang iyong bahay sa hangin?
+zero-shot,eng_Latn->bcl_South,s1329,See you tomorrow if the weather is good.,Mahilingan kita saaga pag magayon ang panahon.,Makikita tayo bukas kung maganda ang panahon.
+zero-shot,eng_Latn->bcl_South,s1334,I feel strong in the cool morning.,Makusog ako pag malipot ang aga.,Napakalakas ako sa malamig na umaga.
+zero-shot,eng_Latn->bcl_South,s1337,I am excited because the weather is cool.,Naumok ako ta malipot ang panahon.,Natuwa ako dahil cool ang panahon.
+zero-shot,eng_Latn->bcl_South,s1340,I am grateful for the rain.,Gapasalamat ako sa ulan.,Nagpapasalamat ako sa ulan.
+zero-shot,eng_Latn->bcl_South,s1349,"In my opinion, the rainy season is better than summer.",Sa hiling ko mas maayos ang tag-ulan kaysa tag-init.,"Sa aking opinyon, ang panahon ng ulan ay mas mahusay kaysa sa tag-init."
+zero-shot,eng_Latn->bcl_South,s1361,My father is listening to the weather report on the radio.,Gainyog si papa ning balita ning panahon sa radyo.,Nakikinig ang aking ama sa ulat ng panahon sa radyo.
+zero-shot,eng_Latn->bcl_South,s1368,My brother is fixing the fence after the wind.,Yaayos ning kuya ko ang kudal pagkatapos ning hangin.,Ang aking kapatid ay nag-aayos ng alad pagkatapos ng hangin.
+zero-shot,eng_Latn->bcl_South,s1377,The whole barangay helped each other.,Nagtalabangan ang bilog na barangay.,Ang buong barangay ay nakakatulong sa isa't isa.
+zero-shot,eng_Latn->bcl_South,s1379,The barangay announced that classes are suspended.,Nag anunsyo ang barangay na suspendido ang klase.,Inihayag ng barangay na ang mga klase ay nasuspinde.
+zero-shot,eng_Latn->bcl_South,s1386,The typhoon has winds of one hundred kilometers per hour.,Ang bagyo ikan ning kusog na sandaang kilometro kada oras.,Ang bagyo ay may mga hangin ng isang daan na kilometro sa isang oras.
+zero-shot,eng_Latn->bcl_South,s1392,The rain started at five in the morning.,Nagpoon ang ulan ning alas singko ning aga.,Nagsimula ang ulan sa 5:00 ng umaga.
+zero-shot,eng_Latn->bcl_South,s1395,The wind will be strongest at dawn.,Pinaka makusog ang hangin pag madaling-aga.,Ang hangin ay magiging pinakamalakas sa umaga.
+zero-shot,eng_Latn->bcl_South,s1405,The fiesta might be rained out.,Baad maulanan ang fiesta.,Baka umuulan ang fiesta.
+zero-shot,eng_Latn->bcl_South,s1406,The procession was rained on.,Naulanan ang prusisyon.,Nag-ulan ang prosesiyon.
+zero-shot,eng_Latn->bcl_South,s1416,The Santacruzan went on despite the drizzle.,Ginanap ang Santacruzan maski gatagisti.,Nagpatuloy ang Santacruzan sa kabila ng ulan.
+zero-shot,eng_Latn->bcl_South,s1420,We sang songs while waiting for the rain to stop.,Nagkanta kami habang gahulat na maghulaw ang ulan.,Nagkanta kami ng mga kanta habang naghihintay na tumigil ang ulan.
+zero-shot,eng_Latn->bcl_South,s1436,Keep your phone charged.,Pirming i-charge ang cellphone mo.,Panatilihin ang iyong telepono charged.
+zero-shot,eng_Latn->bcl_South,s1443,Don't go near the river when it is raining.,Mai maglapit sa sapa pag gaulan.,Huwag pumunta malapit sa ilog kapag umuulan.
+zero-shot,eng_Latn->bcl_South,s1446,Don't forget to take your medicine.,Mai malingaw mag inom ning bulong.,Huwag kalimutan na kumuha ng iyong gamot.
+zero-shot,eng_Latn->bcl_South,s1457,Help the old people and children first.,Tabangan inot ang mga gurang buda mga bata.,Tulungan muna ang mga matatanda at bata.
+zero-shot,eng_Latn->bcl_South,s1463,"If it is cold, I will wear a jacket.","Pag malipot, magsul-ot ako ning jacket.","Kung malamig, magsuot ako ng jacket."
+zero-shot,eng_Latn->bcl_South,s1464,"If you are cold, come near the fire.","Pag nalipot ka, maglani ka sa kalayo.","Kung ikaw ay malamig, humarap ka sa apoy."
+zero-shot,eng_Latn->bcl_South,s1469,"As long as it is not raining, we can go.","Basta mai gaulan, pwede kita mapunta.","Hangga't hindi umuulan, puwede tayong pumunta."
+zero-shot,eng_Latn->bcl_South,s1472,"Even if it is windy, the fishermen will go out.","Maski mahangin, maluwas ang mga parasila.","Kahit na may hangin, lalabas ang mga mangingisda."
+zero-shot,eng_Latn->bcl_South,s1473,"Even if the roof leaks, we are still happy.","Maski gatulo ang atop, naumok pa kita.","Kahit na tumagos ang bubong, masaya pa rin tayo."
+zero-shot,eng_Latn->bcl_South,s1478,"Before the typhoon, the sea was calm.","Bago ang bagyo, kalmado ang dagat.","Bago ang bagyo, kalmado ang dagat."
+zero-shot,eng_Latn->bcl_South,s1479,"During the typhoon, we stayed at home.","Habang gabagyo, nagtunong sana kami sa balay.","Sa panahon ng bagyo, nanirahan kami sa bahay."
+zero-shot,eng_Latn->bcl_South,s1483,It is as hot as an oven.,Mainit alog ning oven.,Ito'y mainit na parang oven.
+zero-shot,eng_Latn->bcl_South,s1487,"It is just right, not hot and not cold.","Tama sana, buko mainit buda buko malipot.","Tama lang, hindi mainit at hindi malamig."
+zero-shot,eng_Latn->bcl_South,s1488,It is very quiet after the storm.,Katinahimik pagkatapos ning bagyo.,Napakatahimik ito pagkatapos ng bagyo.
+zero-shot,eng_Latn->bcl_South,s1491,"It is a lovely evening, the air is cool.","Magayon na banggi, malipot ang hangin.","Magandang gabi ito, malamig ang hangin."
+zero-shot,eng_Latn->bcl_South,s1493,It is a gloomy afternoon.,Malumlom na hapon.,Ito'y isang masamang hapon.
+zero-shot,eng_Latn->bcl_South,s1494,It is a bright and sunny afternoon.,Maliwanag buda mainit na hapon.,Isang maliwanag at sunog na hapon.
+zero-shot,eng_Latn->bcl_South,s1496,It was a calm and clear night.,Kalmado buda maliwanag na banggi.,Isang malamig at malinaw na gabi ito.
+zero-shot,eng_Latn->bcl_South,s1499,"Whatever the weather, we will be together.","Maski ano pa man na panahon, magkailibahan sana kita.","Anuman ang panahon, magkakasama tayo."

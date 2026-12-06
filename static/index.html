@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BikolTranslate</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230A1F44'/%3E%3Cpath d='M18 20h28v20H30l-8 7v-7h-4z' fill='none' stroke='%2378C6F0' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0A1F44;
+      --navy-soft: #17355f;
+      --accent: #6bbde8;
+      --accent-strong: #1687c7;
+      --gold: #c8a96a;
+      --bg: #f7f9fc;
+      --surface: rgba(255,255,255,.82);
+      --surface-solid: #ffffff;
+      --surface-muted: #eef3f8;
+      --text: #102a4c;
+      --text-muted: #617189;
+      --line: rgba(10,31,68,.10);
+      --line-strong: rgba(10,31,68,.16);
+      --amber: #b88620;
+      --danger: #b44b4b;
+      --shadow: 0 18px 50px rgba(10,31,68,.08), 0 3px 12px rgba(10,31,68,.05);
+      --ease: cubic-bezier(.16,1,.3,1);
+    }
+    [data-theme="dark"] {
+      --navy: #ffffff;
+      --navy-soft: #eaf5ff;
+      --accent: #8fcdf4;
+      --accent-strong: #b7dcf5;
+      --gold: #d2ba82;
+      --bg: #174a73;
+      --surface: rgba(237,247,252,.11);
+      --surface-solid: #205983;
+      --surface-muted: #2a668f;
+      --text: #ffffff;
+      --text-muted: #d9eaf7;
+      --line: rgba(255,255,255,.18);
+      --line-strong: rgba(255,255,255,.30);
+      --shadow: 0 18px 50px rgba(4,32,58,.26), 0 3px 12px rgba(4,32,58,.16);
+    }
+    * { box-sizing: border-box; }
+    html { min-height: 100%; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      overflow-x: hidden;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 12% 8%, rgba(107,189,232,.07), transparent 22rem),
+        linear-gradient(145deg, var(--bg), var(--bg));
+      font-family: "Inter", "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      transition: background-color .25s ease, color .25s ease;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      opacity: .025;
+      background-image: radial-gradient(var(--text) .55px, transparent .55px);
+      background-size: 5px 5px;
+    }
+    ::selection { background: rgba(107,189,232,.35); }
+    * { scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
+    *::-webkit-scrollbar { width: 8px; height: 8px; }
+    *::-webkit-scrollbar-thumb { background: var(--line-strong); border-radius: 8px; }
+    :focus-visible { outline: 3px solid rgba(107,189,232,.55); outline-offset: 3px; }
+    button, select, textarea, input { font: inherit; }
+    button { cursor: pointer; }
+    .page { position: relative; min-height: 100vh; overflow: hidden; }
+    .top-waves, .bottom-waves {
+      position: absolute;
+      z-index: 0;
+      width: calc(100% + 160px);
+      pointer-events: none;
+      opacity: .38;
+      filter: none;
+    }
+    .top-waves {
+      top: -46px;
+      left: -80px;
+      height: 190px;
+      --wave-invert: -1;
+      transform-origin: center;
+    }
+    .bottom-waves {
+      bottom: -58px;
+      left: -80px;
+      height: 210px;
+      --wave-invert: 1;
+    }
+    .wave {
+      animation: drift 8s ease-in-out infinite alternate;
+      will-change: transform;
+    }
+    .wave.bottom {
+      animation-duration: 11s;
+      animation-direction: alternate-reverse;
+    }
+    .top-waves path:nth-of-type(2),
+    .bottom-waves path:nth-of-type(2) {
+      animation: wave-layer 6s ease-in-out infinite alternate;
+      transform-origin: center;
+      transform-box: fill-box;
+    }
+    .top-waves path:nth-of-type(3),
+    .bottom-waves path:nth-of-type(3) {
+      animation: wave-layer-reverse 9s ease-in-out infinite alternate;
+      transform-origin: center;
+      transform-box: fill-box;
+    }
+    @keyframes drift {
+      0% { transform: scaleY(var(--wave-invert, 1)) translateX(-4%) translateY(0) skewX(-1deg); }
+      50% { transform: scaleY(var(--wave-invert, 1)) translateX(0) translateY(8px) skewX(0); }
+      100% { transform: scaleY(var(--wave-invert, 1)) translateX(4%) translateY(-3px) skewX(1deg); }
+    }
+    @keyframes wave-layer {
+      from { transform: translateX(-18px) translateY(3px) scaleY(.98); }
+      to { transform: translateX(22px) translateY(-5px) scaleY(1.02); }
+    }
+    @keyframes wave-layer-reverse {
+      from { transform: translateX(20px) translateY(-4px) scaleY(1.02); }
+      to { transform: translateX(-16px) translateY(5px) scaleY(.98); }
+    }
+    .app {
+      position: relative;
+      z-index: 1;
+      width: min(1100px, calc(100% - 32px));
+      min-height: 100vh;
+      margin: 0 auto;
+      padding: 40px 0 32px;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 32px;
+      animation: fade-up .55s var(--ease) both;
+    }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .brand-mark {
+      width: 56px;
+      height: 56px;
+      flex: 0 0 auto;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(10,31,68,.10);
+      transform-style: preserve-3d;
+      animation: logo-flip 9s ease-in-out infinite;
+      transition: transform .45s cubic-bezier(.16,1,.3,1);
+      will-change: transform;
+    }
+    .brand-mark:hover {
+      animation-play-state: paused;
+      transform: perspective(300px) rotateY(180deg);
+    }
+    @keyframes logo-flip {
+      0%, 72%, 100% { transform: perspective(300px) rotateY(0deg); }
+      82%, 92% { transform: perspective(300px) rotateY(180deg); }
+    }
+    .brand-name {
+      font-family: "Fraunces", Georgia, serif;
+      color: transparent;
+      background: linear-gradient(90deg, #ffffff 0%, #c6eaff 28%, #70bfe9 58%, #ffffff 82%, #c6eaff 100%);
+      background-size: 220% 100%;
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-size: 32px;
+      line-height: 1;
+      letter-spacing: -1px;
+      font-weight: 700;
+      filter: drop-shadow(0 3px 8px rgba(0,43,82,.24));
+      animation: wordmark-gradient 5s ease-in-out infinite alternate;
+    }
+    @keyframes wordmark-gradient {
+      from { background-position: 0% 50%; }
+      to { background-position: 100% 50%; }
+    }
+    .theme-toggle {
+      width: 44px;
+      height: 44px;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: var(--navy);
+      background: var(--surface);
+      box-shadow: 0 6px 16px rgba(10,31,68,.06);
+      backdrop-filter: blur(12px);
+      transition: transform .2s var(--ease), background .2s ease;
+    }
+    .theme-toggle:hover { transform: translateY(-2px); background: var(--surface-solid); }
+    .theme-toggle svg { width: 20px; height: 20px; }
+    .language-bar {
+      position: relative;
+      z-index: 30;
+      display: grid;
+      grid-template-columns: minmax(0,1fr) 48px minmax(0,1fr);
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+      animation: fade-up .55s .08s var(--ease) both;
+    }
+    .language-shell { position: relative; z-index: 30; }
+    .language-pill {
+      width: 100%;
+      min-height: 76px;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 10px 14px 10px 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--text);
+      background: var(--surface);
+      box-shadow: 0 8px 24px rgba(10,31,68,.05);
+      backdrop-filter: blur(16px);
+      text-align: left;
+      transition: border .2s ease, box-shadow .2s ease, transform .2s var(--ease);
+    }
+    .language-pill:hover, .language-pill[aria-expanded="true"] {
+      border-color: rgba(107,189,232,.55);
+      box-shadow: 0 10px 28px rgba(10,31,68,.08);
+    }
+    .language-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      flex: 0 0 auto;
+      color: var(--navy);
+      background: var(--surface-muted);
+    }
+    .language-icon svg { width: 20px; height: 20px; }
+    .language-copy { min-width: 0; flex: 1; }
+    .language-direction { display: block; color: var(--text-muted); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; }
+    .language-name { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 16px; font-weight: 700; }
+    .language-subtitle { display: block; color: var(--text-muted); font-size: 12px; line-height: 1.3; }
+    .chevron { width: 18px; height: 18px; color: var(--text-muted); transition: transform .2s var(--ease); }
+    .language-pill[aria-expanded="true"] .chevron { transform: rotate(180deg); }
+    .language-menu {
+      position: absolute;
+      z-index: 20;
+      top: calc(100% + 8px);
+      left: 0;
+      width: 100%;
+      min-width: 280px;
+      max-height: 280px;
+      overflow-y: auto;
+      display: none;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 8px;
+      background: var(--surface-solid);
+      box-shadow: 0 18px 50px rgba(10,31,68,.18), 0 3px 12px rgba(10,31,68,.10);
+      opacity: 1;
+    }
+    .language-shell:last-of-type .language-menu {
+      right: 0;
+      left: auto;
+    }
+    .language-menu.open { display: block; animation: menu-in .18s var(--ease) both; }
+    @keyframes menu-in { from { opacity: 0; transform: translateY(-6px) scale(.98); } }
+    .language-search {
+      width: 100%;
+      height: 44px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 0 12px;
+      margin-bottom: 6px;
+      color: var(--text);
+      background: var(--surface-muted);
+      outline: none;
+    }
+    .language-option {
+      width: 100%;
+      min-height: 52px;
+      border: 0;
+      border-radius: 12px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      color: var(--text);
+      background: transparent;
+      text-align: left;
+    }
+    .language-option:hover, .language-option.selected { background: var(--surface-muted); }
+    .language-option strong { font-size: 14px; }
+    .language-option span { color: var(--text-muted); font-size: 12px; }
+    .swap-button {
+      width: 48px;
+      height: 48px;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: var(--navy);
+      background: var(--surface-solid);
+      box-shadow: 0 8px 18px rgba(10,31,68,.07);
+      transition: transform .35s var(--ease), border .2s ease;
+    }
+    .swap-button:hover { transform: rotate(180deg); border-color: var(--accent); }
+    .swap-button svg { width: 20px; height: 20px; }
+    .translator-grid {
+      display: grid;
+      grid-template-columns: repeat(2,minmax(0,1fr));
+      gap: 16px;
+      animation: fade-up .55s .16s var(--ease) both;
+    }
+    .panel {
+      height: 300px;
+      border: 1px solid var(--line);
+      border-top-color: rgba(255,255,255,.72);
+      border-radius: 22px;
+      overflow: hidden;
+      background: var(--surface);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(18px);
+      transition: border .2s ease, box-shadow .2s ease, transform .2s var(--ease);
+    }
+    .panel:focus-within, .panel.active { border-color: rgba(107,189,232,.38); box-shadow: var(--shadow), 0 0 28px rgba(107,189,232,.08); }
+    .panel-header {
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 16px 0 20px;
+      border-bottom: 1px solid var(--line);
+    }
+    .panel-title { display: flex; align-items: center; gap: 10px; }
+    .target-label {
+      margin-left: 6px;
+      border-left: 1px solid var(--line);
+      padding-left: 10px;
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .panel-title svg { width: 20px; height: 20px; color: var(--navy-soft); }
+    .panel-title h2 { margin: 0; font-size: 14px; font-weight: 700; letter-spacing: -.2px; }
+    .panel-tools { display: flex; align-items: center; gap: 4px; }
+    .icon-button {
+      width: 44px;
+      height: 44px;
+      border: 0;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: var(--navy-soft);
+      background: transparent;
+      transition: background .18s ease, color .18s ease, transform .18s var(--ease);
+    }
+    .icon-button svg { width: 20px; height: 20px; }
+    .icon-button:hover:not(:disabled) { background: var(--surface-muted); color: var(--accent-strong); transform: translateY(-1px); }
+    .icon-button:disabled { opacity: .35; cursor: default; }
+    .panel-body { position: relative; height: 236px; }
+    #input, #output {
+      width: 100%;
+      height: 236px;
+      border: 0;
+      outline: 0;
+      resize: none;
+      background: transparent;
+      color: var(--text);
+      padding: 18px 20px 48px;
+      font-size: 18px;
+      line-height: 1.55;
+    }
+    #input:focus { box-shadow: inset 0 -2px 0 rgba(107,189,232,.55); }
+    #input::placeholder { color: var(--text-muted); opacity: .72; }
+    #output { overflow-y: auto; white-space: pre-wrap; }
+    #output.placeholder-text { color: var(--text-muted); opacity: .72; }
+    .panel-meta {
+      position: absolute;
+      left: 20px;
+      right: 12px;
+      bottom: 8px;
+      height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: var(--text-muted);
+      font-size: 12px;
+      pointer-events: none;
+    }
+    .panel-meta button { pointer-events: auto; }
+    #count { transition: color .2s ease; }
+    #count.near { color: var(--amber); }
+    #count.limit { color: var(--danger); }
+    #stats { margin-left: auto; margin-right: 6px; }
+    .report-button {
+      border: 0;
+      padding: 6px 8px;
+      color: var(--text-muted);
+      background: transparent;
+      font-size: 12px;
+    }
+    .report-button:hover:not(:disabled) { color: var(--accent-strong); }
+    .report-button:disabled { display: none; }
+    .action-row { display: flex; justify-content: center; margin-top: 24px; animation: fade-up .55s .24s var(--ease) both; }
+    .translate-button {
+      min-width: 248px;
+      height: 56px;
+      border: 1px solid rgba(255,255,255,.18);
+      border-radius: 28px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      color: #fff;
+      background: linear-gradient(135deg, #1687c7, #0b5e9c);
+      box-shadow: 0 12px 28px rgba(22,135,199,.20), inset 0 1px 0 rgba(255,255,255,.25);
+      font-weight: 800;
+      transition: transform .18s var(--ease), box-shadow .18s ease, filter .18s ease;
+    }
+    .translate-button:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 16px 34px rgba(22,135,199,.26), inset 0 1px 0 rgba(255,255,255,.25); }
+    .translate-button:active:not(:disabled) { transform: translateY(1px) scale(.985); }
+    .translate-button:disabled { filter: saturate(.7); opacity: .72; cursor: wait; }
+    .translate-button svg { width: 20px; height: 20px; }
+    #alert { max-width: 1100px; margin: 0 auto 16px; border: 1px solid rgba(180,75,75,.16); border-radius: 14px; }
+    .loading-result { display: flex; flex-direction: column; gap: 10px; padding-top: 4px; }
+    .skeleton { height: 14px; border-radius: 7px; background: linear-gradient(90deg,var(--surface-muted),var(--surface-solid),var(--surface-muted)); background-size: 200% 100%; animation: shimmer 1.2s infinite; }
+    .skeleton.wide { width: 82%; } .skeleton.short { width: 48%; }
+    @keyframes shimmer { to { background-position: -200% 0; } }
+    @keyframes fade-up { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    .modal-content { border: 1px solid var(--line); border-radius: 20px; background: var(--surface-solid); color: var(--text); }
+    .modal-header, .modal-footer { border-color: var(--line); }
+    .modal-body input, .modal-body textarea { color: var(--text); background: var(--surface-muted); border-color: var(--line); }
+    .toast { border: 1px solid var(--line); border-radius: 12px; background: var(--surface-solid); color: var(--text); }
+    @media (max-width: 760px) {
+      .app { width: min(100% - 24px,1100px); padding-top: 20px; }
+      .header { margin-bottom: 20px; }
+      .brand-mark { width: 48px; height: 48px; border-radius: 14px; }
+      .brand-name { font-size: 26px; }
+      .language-bar { grid-template-columns: 1fr 44px 1fr; gap: 6px; margin-bottom: 16px; }
+      .language-pill { min-height: 68px; padding: 8px; border-radius: 18px; }
+      .language-icon { display: none; }
+      .language-direction { font-size: 10px; }
+      .language-name { font-size: 13px; }
+      .language-subtitle { display: none; }
+      .swap-button { width: 44px; height: 44px; }
+      .language-menu {
+        min-width: min(280px, calc(100vw - 24px));
+        max-height: 240px;
+      }
+      .language-shell:last-of-type .language-menu {
+        width: min(280px, calc(100vw - 24px));
+      }
+      .translator-grid { grid-template-columns: 1fr; gap: 12px; }
+      .panel { height: 246px; }
+      .panel-body, #input, #output { height: 182px; }
+      #input, #output { padding: 14px 16px 44px; font-size: 16px; }
+      .panel-header { height: 64px; padding-left: 16px; }
+      .panel-meta { left: 16px; }
+      .action-row { margin-top: 16px; }
+      .translate-button { width: 100%; }
+      .top-waves { height: 100px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body data-theme="dark">
+  <div class="page">
+    <svg class="top-waves wave" viewBox="0 0 1343 150" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="topWaveGradient" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#75c8f2" stop-opacity=".38"/>
+          <stop offset=".48" stop-color="#3fa1dc" stop-opacity=".82"/>
+          <stop offset="1" stop-color="#9ddcf7" stop-opacity=".48"/>
+        </linearGradient>
+      </defs>
+      <path d="M0 70c160 53 277 92 469 27 222-75 388 74 874 20v33H0Z" fill="url(#topWaveGradient)" />
+      <path d="M0 92c180-28 332 66 510 20 218-56 392 51 833-5v43H0Z" fill="#2f91c9" opacity=".36" />
+      <path d="M0 105c188-45 282 78 497 30 230-52 405 43 846-21v36H0Z" fill="#d1effa" opacity=".42" />
+      <path d="M0 124c172-31 310 52 486 12 230-52 410 39 857-18v32H0Z" fill="#15588d" opacity=".18" />
+    </svg>
+    <svg class="bottom-waves wave bottom" viewBox="0 0 1343 150" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="bottomWaveGradient" x1="0" y1="1" x2="1" y2="0">
+          <stop offset="0" stop-color="#1f73ad" stop-opacity=".88"/>
+          <stop offset=".52" stop-color="#64b5df" stop-opacity=".62"/>
+          <stop offset="1" stop-color="#a1daf5" stop-opacity=".34"/>
+        </linearGradient>
+      </defs>
+      <path d="M0 70c160 53 277 92 469 27 222-75 388 74 874 20v33H0Z" fill="url(#bottomWaveGradient)" />
+      <path d="M0 92c180-28 332 66 510 20 218-56 392 51 833-5v43H0Z" fill="#82c6e8" opacity=".34" />
+      <path d="M0 105c188-45 282 78 497 30 230-52 405 43 846-21v36H0Z" fill="#1a5f96" opacity=".48" />
+      <path d="M0 124c172-31 310 52 486 12 230-52 410 39 857-18v32H0Z" fill="#c3e8f7" opacity=".22" />
+    </svg>
+
+    <main class="app">
+      <header class="header">
+        <div class="brand">
+          <img class="brand-mark" src="/static/Glossy Blue Wave B Logo.png" alt="BikolTranslate logo">
+          <div>
+            <div class="brand-name">BikolTranslate</div>
+          </div>
+        </div>
+      </header>
+
+      <div id="alert" class="alert alert-danger d-none" role="alert"></div>
+
+      <section class="language-bar" aria-label="Language selection">
+        <div class="language-shell">
+          <button id="srcButton" class="language-pill" type="button" aria-haspopup="listbox" aria-expanded="false">
+            <span class="language-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg></span>
+            <span class="language-copy"><span class="language-direction">From</span><span id="srcName" class="language-name">Northern Bikol (Viga)</span><span id="srcSubtitle" class="language-subtitle">Viga, Catanduanes</span></span>
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m7 10 5 5 5-5"/></svg>
+          </button>
+          <div id="srcMenu" class="language-menu" role="listbox" aria-label="Source language">
+            <div id="srcOptions"></div>
+          </div>
+        </div>
+        <button id="swap" class="swap-button" type="button" aria-label="Swap languages" title="Swap languages">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h11l-3-3M17 17H6l3 3"/></svg>
+        </button>
+        <div class="language-shell">
+          <button id="tgtButton" class="language-pill" type="button" aria-haspopup="listbox" aria-expanded="false">
+            <span class="language-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg></span>
+            <span class="language-copy"><span class="language-direction">To</span><span id="tgtName" class="language-name">English</span><span id="tgtSubtitle" class="language-subtitle">Global language</span></span>
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m7 10 5 5 5-5"/></svg>
+          </button>
+          <div id="tgtMenu" class="language-menu" role="listbox" aria-label="Target language">
+            <div id="tgtOptions"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="translator-grid" aria-label="Translation workspace">
+        <article id="inputPanel" class="panel">
+          <header class="panel-header">
+            <div class="panel-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/><path d="M8 9h8M8 13h5"/></svg>
+              <h2>Input text</h2>
+            </div>
+            <span id="count">0 / 1000</span>
+          </header>
+          <div class="panel-body">
+            <textarea id="input" maxlength="1000" placeholder="Enter a word or phrase..." aria-label="Source text"></textarea>
+            <div class="panel-meta"><span id="inputHint">Press Ctrl + Enter to translate</span></div>
+          </div>
+        </article>
+
+        <article id="resultPanel" class="panel">
+          <header class="panel-header">
+            <div class="panel-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2v3M14 22l4-9 4 9M16 18h4"/></svg>
+              <h2>Translation</h2>
+              <span id="targetLabel" class="target-label"></span>
+            </div>
+            <div class="panel-tools">
+              <button id="copyTranslation" class="icon-button" type="button" aria-label="Copy translation" title="Copy translation" disabled>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg>
+              </button>
+            </div>
+          </header>
+          <div class="panel-body">
+            <div id="output" class="placeholder-text" aria-live="polite">Your translation will appear here.</div>
+            <div class="panel-meta"><button id="report" class="report-button" type="button" disabled>Report inaccurate translation</button><span id="stats"></span></div>
+          </div>
+        </article>
+      </section>
+
+      <div class="action-row">
+        <button id="translate" class="translate-button" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4zM22 2 11 13"/></svg>
+          <span id="translateLabel">Translate</span>
+        </button>
+      </div>
+
+    </main>
+  </div>
+
+  <div class="modal fade" id="reportModal" tabindex="-1" aria-labelledby="reportTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+      <div class="modal-header"><h2 class="modal-title fs-5" id="reportTitle">Report inaccurate translation</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+      <div class="modal-body">
+        <label for="correction" class="form-label">Correct translation</label>
+        <textarea id="correction" class="form-control" rows="3"></textarea>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-light" data-bs-dismiss="modal">Cancel</button>
+        <button id="sendReport" type="button" class="btn btn-primary">Send report</button>
+      </div>
+    </div></div>
+  </div>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="toast" class="toast" role="status" aria-live="polite"><div class="toast-body" id="toastBody"></div></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+  const $ = id => document.getElementById(id);
+  let last = null, controller = null, srcLang = "bcl_North", tgtLang = "eng_Latn", languages = [];
+  const showToast = msg => { $('toastBody').textContent = msg; bootstrap.Toast.getOrCreateInstance($('toast'), {delay: 2600}).show(); };
+  const showError = msg => { $('alert').textContent = msg; $('alert').classList.toggle('d-none', !msg); };
+  const languageDetails = {
+    eng_Latn: {name:"English", subtitle:"Global language"},
+    bcl_North: {name:"Northern Bikol (Viga)", subtitle:"Viga, Catanduanes"},
+    bcl_South: {name:"Southern Bikol (Baras)", subtitle:"Baras, Catanduanes"}
+  };
+
+  async function copyText(text) {
+    try { await navigator.clipboard.writeText(text); }
+    catch {
+      const field = document.createElement("textarea");
+      field.value = text; document.body.appendChild(field); field.select();
+      document.execCommand("copy"); field.remove();
+    }
+    showToast("Copied to clipboard");
+  }
+
+  function updateCount() {
+    const count = $('input').value.length;
+    $('count').textContent = `${count} / 1000`;
+    $('count').className = count >= 900 ? "limit" : count >= 750 ? "near" : "";
+  }
+  function resetOutput(text = "Your translation will appear here.") {
+    $('output').textContent = text;
+    $('output').className = "placeholder-text";
+    $('stats').textContent = "";
+    $('report').disabled = true;
+    $('copyTranslation').disabled = true;
+    last = null;
+  }
+  function setLoading() {
+    $('output').className = "";
+    $('output').innerHTML = '<div class="loading-result"><div class="skeleton wide"></div><div class="skeleton"></div><div class="skeleton short"></div></div>';
+    $('copyTranslation').disabled = true;
+  }
+  function revealText(text) {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      $('output').textContent = text; return;
+    }
+    $('output').textContent = "";
+    let i = 0;
+    const step = () => {
+      $('output').textContent = text.slice(0, ++i);
+      if (i < text.length) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+
+  async function translate() {
+    const text = $('input').value.trim();
+    if (controller) controller.abort();
+    if (!text) { resetOutput(); showError(""); return; }
+    if (srcLang === tgtLang) { resetOutput("Choose two different languages."); showError("Choose two different languages."); return; }
+    controller = new AbortController();
+    $('translate').disabled = true;
+    $('translateLabel').textContent = "Translating...";
+    $('stats').textContent = "";
+    $('inputPanel').classList.remove("active"); $('resultPanel').classList.add("active");
+    setLoading();
+    try {
+      const res = await fetch("/api/v1/translate", {
+        method:"POST", headers:{"Content-Type":"application/json"}, signal:controller.signal,
+        body:JSON.stringify({source_text:text, source_lang:srcLang, target_lang:tgtLang})
+      });
+      const data = await res.json();
+      if (!res.ok || data.status !== "success") throw new Error(data.message || "Translation failed.");
+      showError("");
+      if (data.translation_available === false) {
+        resetOutput("No translation found");
+        $('stats').textContent = "This word or phrase is not available in the dataset.";
+        $('report').disabled = true;
+        return;
+      }
+      last = {source_text:text, source_lang:srcLang, target_lang:tgtLang, model_output:data.translated_text, confidence_score:data.confidence_score};
+      $('output').className = "";
+      revealText(data.translated_text);
+      $('stats').textContent = `${Math.round(data.confidence_score*100)}% · ${data.inference_latency_ms} ms`;
+      $('report').disabled = false;
+      $('copyTranslation').disabled = false;
+    } catch(e) {
+      if (e.name === "AbortError") return;
+      resetOutput("Translation unavailable.");
+      showError(e.message || "Could not reach the translation service.");
+    } finally {
+      $('translate').disabled = false;
+      $('translateLabel').textContent = "Translate";
+      $('resultPanel').classList.remove("active");
+      controller = null;
+    }
+  }
+
+  function closeMenus(except) {
+    for (const side of ["src","tgt"]) {
+      if (side !== except) {
+        $(`${side}Menu`).classList.remove("open");
+        $(`${side}Button`).setAttribute("aria-expanded","false");
+      }
+    }
+  }
+  function toggleMenu(side) {
+    const menu = $(`${side}Menu`);
+    const open = !menu.classList.contains("open");
+    closeMenus(side);
+    menu.classList.toggle("open", open);
+    $(`${side}Button`).setAttribute("aria-expanded",open ? "true":"false");
+    if (open) renderOptions(side,"");
+  }
+  function renderOptions(side, query) {
+    const container = $(`${side}Options`);
+    container.innerHTML = "";
+    const current = side === "src" ? srcLang : tgtLang;
+    languages.filter(item => {
+      const detail = languageDetails[item.code] || {name:item.name, subtitle:""};
+      return `${detail.name} ${detail.subtitle}`.toLowerCase().includes(query.toLowerCase());
+    }).forEach(item => {
+      const detail = languageDetails[item.code] || {name:item.name, subtitle:""};
+      const button = document.createElement("button");
+      button.type = "button"; button.className = "language-option" + (item.code === current ? " selected":"");
+      button.setAttribute("role","option"); button.setAttribute("aria-selected",item.code === current ? "true":"false");
+      button.innerHTML = `<strong>${detail.name}</strong><span>${detail.subtitle}</span>`;
+      button.onclick = () => selectLanguage(side,item.code);
+      container.appendChild(button);
+    });
+  }
+  function selectLanguage(side, code) {
+    if (side === "src") srcLang = code; else tgtLang = code;
+    const detail = languageDetails[code];
+    $(`${side}Name`).textContent = detail.name;
+    $(`${side}Subtitle`).textContent = detail.subtitle;
+    closeMenus();
+    if (side === "tgt") $('targetLabel').textContent = detail.name;
+    if ($('input').value.trim()) translate();
+  }
+  function setTheme(theme) {
+    document.documentElement.dataset.theme = theme;
+    localStorage.setItem("bikolTheme", theme);
+    if ($('themeToggle')) $('themeToggle').setAttribute("aria-label", theme === "dark" ? "Switch to light mode":"Switch to dark mode");
+  }
+
+  async function init() {
+    setTheme("dark");
+    const res = await fetch("/api/v1/languages");
+    const data = await res.json(); languages = data.languages;
+    $('targetLabel').textContent = languageDetails[tgtLang].name;
+    renderOptions("src",""); renderOptions("tgt","");
+  }
+
+  $('srcButton').onclick = () => toggleMenu("src");
+  $('tgtButton').onclick = () => toggleMenu("tgt");
+  document.addEventListener("click", e => { if (!e.target.closest(".language-shell")) closeMenus(); });
+  $('swap').onclick = () => {
+    const oldSrc = srcLang; srcLang = tgtLang; tgtLang = oldSrc;
+    const src = languageDetails[srcLang], tgt = languageDetails[tgtLang];
+    $('srcName').textContent = src.name; $('srcSubtitle').textContent = src.subtitle;
+    $('tgtName').textContent = tgt.name; $('tgtSubtitle').textContent = tgt.subtitle;
+    $('targetLabel').textContent = tgt.name;
+    const completedTranslation = last && last.model_output;
+    if (completedTranslation) {
+      $('input').value = completedTranslation;
+      updateCount();
+      translate();
+    } else if ($('input').value.trim()) {
+      translate();
+    }
+  };
+  $('input').addEventListener("input", () => {
+    updateCount();
+    if (!$('input').value.trim()) { if(controller) controller.abort(); resetOutput(); showError(""); }
+  });
+  $('translate').onclick = translate;
+  $('copyTranslation').onclick = () => {
+    if (last) copyText(last.model_output);
+  };
+  $('input').addEventListener("keydown", e => { if (e.ctrlKey && e.key === "Enter") translate(); });
+  $('report').onclick = () => {
+    if (!last) return;
+    $('correction').value = "";
+    bootstrap.Modal.getOrCreateInstance($('reportModal')).show();
+  };
+  $('sendReport').onclick = async () => {
+    try {
+      const correction = $('correction').value.trim();
+      const res = await fetch("/api/v1/feedback",{method:"POST",headers:{"Content-Type":"application/json"},
+        body:JSON.stringify({...last,suggested_correction:correction || null,comment:null})});
+      if (!res.ok) throw new Error();
+      if (correction) {
+        last.model_output = correction;
+        $('output').textContent = correction;
+        $('stats').textContent = "Saved correction";
+      }
+      bootstrap.Modal.getInstance($('reportModal')).hide();
+      showToast(correction ? "Correction saved and applied." : "Thanks, your report was saved.");
+    } catch { showToast("Could not save the report. Try again."); }
+  };
+  init().catch(() => showError("Could not load languages from the server."));
+  </script>
+</body>
+</html>

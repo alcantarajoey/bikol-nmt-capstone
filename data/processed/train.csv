@@ -1,0 +1,1051 @@
+id,english,viga,southern
+s0001,How is the weather today?,Ano daw ang panahon nintuyan?,Inano ang panahon ngonyan?
+s0003,The weather is bad today.,Kalain ning panahon ninto.,Kalain ang panahon ngonyan.
+s0004,It is very hot today.,Kaininit man ning grabe ninto.,Kaininit ngonyan na aldaw.
+s0006,It is hot and humid.,Kaininit buda kahinamog.,Mainit buda maaringahot.
+s0009,It looks like the rain will not stop.,Baga mai matunong ang uranon.,Baging mai mahulaw ang ulan.
+s0010,The sky is getting dark.,Ang durom ning langit.,Gadulom na ang langit.
+s0011,The sky is clear.,Ang linaw ning langit.,Maliwanag ang langit.
+s0012,There are no clouds today.,Maing ulap nintuyan.,Maing ulap ngonyan.
+s0013,The clouds are heavy.,Ang gubat ning ulap.,Mahib-og ang ulap.
+s0016,It is so bright outside.,Kaniliwanag sa luwas.,Maliwanagon sa luwas.
+s0018,It is drizzling.,Gauran-uran.,Ga tagisti.
+s0019,It is raining hard.,Kakinusog ning uran.,Pagkakinusog ning ulan.
+s0021,The rain is light.,Maluya lng ang uran.,Maluya man sana ang ulan.
+s0022,The rain just stopped.,Nagtunong man sana ang uran.,Naghulaw na ang ulan.
+s0023,The rain started suddenly.,Nag uran sana ning bigla.,Biglang nagbuhos ang ulan.
+s0025,It has been raining since morning.,Ga-uran padin sugna nung aga.,Subagong aga pa ning uulan.
+s0026,It rained a little.,Nag-uran ning maluya.,Nag ulan ning diit.
+s0027,Is it going to rain?,Mauran na ba?,Ma ulan ba?
+s0028,Will it rain later?,Mauran ba mamaya?,Ma ulan daw yan aban aban?
+s0029,It might rain this afternoon.,Baga mauran nintong hapon.,Baad mag ulan aban-aban na hapon?
+s0030,I think it will rain soon.,Baga mauran aban-aban.,Sa hiling ko ma ulan yan.
+s0032,I hope the sun comes out.,Sana magluwas na ang ardaw.,Magluwas na lamang ang aldaw.
+s0033,I hope the rain stops soon.,Sana magtunong na ang uran aban-aban.,Maghulaw na lamang ang ulan.
+s0034,I felt a drop of rain.,Namati ko ang tagnak ning uran.,Ikan akong namating tulo ning ulan.
+s0035,It is thundering.,Ga rilinti.,Ga lilinti.
+s0036,There was lightning.,Nagkilat na.,Ga kikilat.
+s0037,The thunder was loud.,Kakinusog na ning lagubnob.,Makusogon ang linti.
+s0038,The lightning is very close.,Kahinarani ning kilat.,Kahinalani ning kilat.
+s0039,The air is damp.,Labo-labo ang hangin.,Labo-labo ang hangin.
+s0041,The ground is wet.,Labo ang labu'.,Labo ang labu.
+s0042,The ground is dry.,Dugang ang labu'.,Dugang ang labu.
+s0043,The road is wet.,Labo ang tinampo.,Labo ang kalsada.
+s0045,The grass is wet with dew.,Labo ang lagpa ning tun-og.,Labo ang awot sa tun-og.
+s0046,The evening breeze is cool.,Presko ang hangin pag ga'bi.,Malipot ang hangin pag banggi.
+s0047,It is a good day for drying clothes.,Magayon ang ardaw para magpadugang ning bado.,Magayon ang aldaw ngonyan para magpa dugang ning bado.
+s0048,It is a bad day for drying clothes.,Kalain ang ardaw para magpadugang ning bado.,Kalain ang aldaw ngonyan para magpa dugang ning bado.
+s0050,Let's dry the fish while the sun is out.,Mana ta ipadugang ang isda urawang galuwas pa ang ardaw.,Ibulad ta ang mga sila habang mainit.
+s0053,What a cool morning!,Anong kaniripot na aga!,Ang lipot na aga to!
+s0054,What a heavy rain!,Anong pagkakinusog ning uran!,Anong pagka inulan na to!
+s0056,The weather is unpredictable.,Mai mahulaan na panahon.,Mai nasabutan ang panahon.
+s0058,It is getting cloudy.,Nagiging maulap na.,Gaka dulom na.
+s0059,It is getting windy.,Nagiging mahangin na.,Ga halangin na.
+s0060,It is getting cooler.,Nagiging presko na.,Ga lipot na.
+s0061,It is getting hotter.,Nagiging mas mainit na.,Ga init na.
+s0063,It is too hot to go out.,Subrang init para mag luwas.,Kaininit para magluwas.
+s0064,It is raining too hard to swim.,Gauuran kasinakit para mag langoy.,Kainulan para maglangoy.
+s0067,I am sweating a lot.,Ya sing-otan ako ning grabe.,Ya sing-otan ako ning grabe.
+s0068,I am cold.,Nanlilipot ako.,Nalipot ako.
+s0069,Put on a jacket.,Magsur-ot ka ning jacket.,Mag sul-ot ka ning jacket.
+s0070,Bring an umbrella.,Magdara ka ning payong.,Magdara ka ning payong.
+s0071,Wear a raincoat.,Magsur-ot ka ning kapote.,Mag sul-ot ka ning kapote.
+s0072,Don't forget your hat.,Mai pag limotan yung saimong karo.,Mai pag lingawan ang imong kalo.
+s0073,Let's stay in the shade.,Sa malimpoy sana kita.,Uya muna kita sa malimpoy.
+s0075,Let's go home before it rains.,Maparibod na kita bago mag uran.,Maparibod na kita bago pa mag ulan.
+s0076,The rain is a welcome relief.,Mayad ta nag uran na pagkatapos ning grabeng init.,Mayad ta nag ulan na pagkatapos ning grabeng init.
+s0077,We need the rain for the crops.,Kaipohan nato ning uran para sa mga tinamnan.,Kaipohan ta ang ulan para sa mga tinanom.
+s0078,We need rain.,Kaipohan ta ning uran.,Kaipo ta ang ulan.
+s0081,It has been raining for days.,Pilang ardaw nang gauuran.,Pilang aldaw nang ga ulan.
+s0083,The weather was fine until the afternoon.,Magayon ang panahon mag hapon.,Magayon ang panahon hanggang hapon.
+s0084,The weather is good enough for a walk.,Magayon yung panahon magbur-batlay.,Magayon ang panahon para mag lakaw-lakaw.
+s0085,The weather turned bad all of a sudden.,Biglang nagkarain ang panahon.,Biglang kuminalain ang panahan.
+s0087,The weather is better than yesterday.,Mas maayad yung panahon ngonyan kaysa kaso hapon.,Mas maayad ang panahon ngonyan kaysa kaso hapon.
+s0088,The weather is the same every day.,Parareho ang panahon ur-ardaw.,Palareho ang panahon ulo-aldaw.
+s0090,The weather is not too hot and not too cold.,Bukong masyadong mainit buda buko man na masyadong maripot ang panahon.,Bukong masyadong mainit buda buko man na masyadong malipot ang panahon.
+s0092,Did you hear the forecast?,Nainyog mo ang balita?,Nadungog mo ang balita?
+s0093,What did the radio say about the weather?,Ano yung taramon ning radyo tungkol sa panahon?,Ano ang talamon ning radyo tungkol sa panahon?
+s0096,Is it going to be sunny tomorrow?,Mainit daw saaga?,Mainit daw saaga?
+s0097,Do you think it will rain tomorrow?,Sa hiling mo mauran daw saaga?,Sa hiling mo ma ulan daw saaga?
+s0099,Is the sea calm?,Kalmado ba yung dagat?,Kalmado daw ang dagat?
+s0100,Are the fishermen going out today?,Malawod daw yung mga paradagat ngonyan?,Malawod daw ang mga pala buso ngonyan?
+s0101,Did the fishermen go out this morning?,Naglawod daw yung mga paradagat kaso ba'gong aga?,Naglawod daw ang mga pala buso subagong aga?
+s0102,Is the road passable?,Naagihan daw yung tinampo?,Naagihan daw ang tinampo?
+s0103,Can I still go to the market?,Mapunta pa ba ako sa bakaran?,Mapunta pa ba ako sa bakalan?
+s0107,Did the rain get into your house?,Niloog ning uran yung inyong baray?,Niloog ning ulan ang inyong balay?
+s0108,Did your roof leak?,Gaturo yung inyong bubong?,Gatulo ang inyong atop?
+s0109,Was there a flood in your area?,Ikan ba ning baha tampi sainyo?,Ya baha ang inyong lugar?
+s0110,How was the storm at your place?,Inano man yung baha sainyong lugar?,Inano man ang bagyo sainyong lugar?
+s0111,Are you okay after the storm?,Ayos ka man pagkatapos ning bagyo?,Ayos ka man pagkatapos ning bagyo?
+s0113,Did the wind damage your house?,Nagka uruyag ba ning hangin yung inyong baray?,Nagka uluyag ning hangin ang inyong balay?
+s0114,How did your farm survive the storm?,Papa'no naka ligtas yung bukid niyo sa bagyo?,Painano nakaligtas ang bukid niyo sa bagyo?
+s0115,Let's check on our neighbors.,Kumustahon ta man yung atong kapitbahay?,Kumustahon ta man ang atong kapitbahay.
+s0117,Come to our house until the rain stops.,Magloog ka mu'na dito sa baray hanggang mag huraw.,Magloog ka muna dito sa balay hanggang mag hulaw.
+s0123,"Have some hot soup, it is cold.",Mag inom ka ning mainit na sabaw ta malipot.,Inom ka ning mainit na sabaw ta malipot.
+s0124,"Stay indoors, it is dangerous.",Uya ka sana sa loog ta delikado.,Uya ka sana sa loog ta delikado.
+s0125,Be careful on your way home.,Maghuway ka pagparibod.,Magluway ka pagparibod.
+s0127,Take care in the rain.,Mag ingat ka sa uran.,Mag ingat ka sa ulan.
+s0128,Please take shelter.,Magpa silong ka mu'na.,Magpa silong ka muna.
+s0129,I will wait for the rain to stop.,Huraton ko mu'nang mag huraw ang ulan.,Huraton ko munang mag hulaw ang ulan.
+s0130,Stay with us tonight.,Dito ka mu'na ngonyan na ga'bi.,Dito ka muna ngonyan na banggi.
+s0131,"Good morning, it is a nice day.","Marhay na aga, magayon yung ardaw.","Marhay na aga, magayon ang aldaw."
+s0134,I feel sick because of the cold weather.,Baga ako hahagnawon sa lipot ning panahon.,Bagi ako hihilingon sa lipot ning panahon.
+s0135,I caught a cold because of the rain.,Sini'pon ako dahil sa uran.,Sinip-on ako dahil sa ulan.
+s0136,I got wet in the rain.,Nalabo ako sa uran.,Nalabo ako sa ulan.
+s0138,I am drenched.,Kanilabo ko.,Kanilabo ko.
+s0139,I am all wet.,Labo-labo ko.,Labo-labo ako.
+s0145,I have a cough because of the cold weather.,Nagka ikan ako ning ubo dahil sa lipot ning panahon.,Nagka ikan ako ning ubo dahil sa lipot ning panahon.
+s0146,I have a fever.,Ikan akong kurog payo.,Ikan akong kulog payo.
+s0149,The children are playing in the flood.,Gakarwag ang mga bata sa baha.,Gakawat ang mga bata sa baha.
+s0151,Don't play in the flood.,Mai magkarwag sa baha.,Mai magkawat sa baha.
+s0153,Change your clothes.,Magsangli ka ning bado.,Magsangli ka ning bado.
+s0154,Take a warm bath.,Magkarigos ka ning maligamgam.,Magkarigos ka ning maligamgam
+s0155,Drink something warm.,Mag inom ka ning maligamgam.,Mag inom ka ning maligamgam.
+s0157,Stay in the shade.,Uya ka mu'na sa malimpoy.,Uya ka muna sa malimpoy.
+s0158,Stay out of the sun at noon.,Mag iwas ka sa init pag udto.,Mag iwas ka sa init pag udto.
+s0159,"Rest, it is too hot.",Magpahingaro ka muna ta kaininit.,Magpahingalo ka muna ta pagkaininit.
+s0160,It is too hot to work.,Kaininit para magtrabaho.,Kaininit para magtrabaho.
+s0161,It is hard to get out of bed on a cool morning.,masakit magbuhat sa higdaan pag malipot ang higdaan.,Masakit magbuhat sa higdaan pag malipot ang aga.
+s0162,The cold weather makes my joints hurt.,Gakururog yung akong sulok-sulokan pag malipot yung panahon.,Gakululog ang akong sulok-sulokan pag malipot ang panahon.
+s0164,I love the sound of the rain.,Naugma ako sa tunog ning uran.,Naumok ako sa tunog ning ulan.
+s0167,I hate the heat.,Dili ko yung init.,Habo ko ang init.
+s0168,I hate the humidity.,Dili ko ning maaringahot.,Habo ko ning maaringahot.
+s0170,I am scared of the storm.,Takot ako sa bagyo.,Takot ako sa bagyo.
+s0171,I am worried about the typhoon.,Nagamo ako sa bagyo.,Nagagamo ako sa bagyo.
+s0172,I am worried about my family.,Nagamo ako sa akong pamilya.,Nagagamo ako sa akong pamilya.
+s0173,I am worried about our house.,Nagamo ako sa baray nato.,Nagagamo ako ako sa atong balay.
+s0174,I am worried about the crops.,Nagamo ako sa mga tinamnan.,Nagagamo ako sa mga tinanom.
+s0175,I am nervous.,Yakabahan ako.,Yakabahan ako.
+s0176,The wind scares the children.,Natakot yung mga bata sa hangin.,Natatakot ang mga bata sa hangin.
+s0178,Let's pray for safety.,Magdasar kita para sa kaligtasan.,Magdasal kita para sa kaligtasan.
+s0179,I am relieved.,Nakahangos ako ning maayad.,Nakaginhawa ako ning maayos.
+s0181,You can see the storm clouds from here.,Nakikita' mo dito yung mga ulap ning bagyo.,Nahihiling mo dito ang mga ulap ning bagyo.
+s0182,The clouds are moving fast.,Kabinilis mag hiro ning mga ulap.,Kabinilis maghiro ning mga ulap.
+s0183,It is raining on the mountain.,Ga uuran na sa bakurod.,Ga uulan na sa bakulod.
+s0184,It is raining on the other side of the island.,Ga uuran na sa kaibong na isla.,Ga uulan na sa kaibong na isla.
+s0185,It is sunny here but raining there.,Ga iint uya pero ga uuran diyan.,Ga iinit uya pero ga uulan diyan.
+s0186,The rain is coming from the sea.,Hari sa dagat yyung uran.,Hari sa dagat yung ulan.
+s0187,The rain is coming this way.,Harani na dito yung uran.,Harani na dito ang ulan.
+s0189,The rain is getting heavier.,Gakusog ang uran.,Gakusog na ulan.
+s0190,The rain is getting lighter.,Galuya ang uran.,Galuya na ang ulan.
+s0192,The rain is warm.,Maligamgam yung uran.,Maligamgam ang ulan.
+s0194,The rain is loud on the roof.,Malibok ang ang uran sa bubong.,Malibok ang ulan sa atop.
+s0196,The roof is leaking in the kitchen.,Gatuluro yung bubong ning kusina.,Gatululo ang atop ning kusina.
+s0197,Put a pail under the leak.,Saludan ning balde so turo.,Saludan ning balde yung tulo.
+s0198,The yard is flooded.,Yabaha yung surungan.,Yabaha ang sulongan.
+s0199,The street is flooded.,Yabaho yung kalsada.,Yabahan ang kalsada.
+s0201,The water is waist-deep.,Hanggang habaya yung tubig.,Hanggang habayan ang tubig.
+s0204,The floodwater is gone.,Ang baha wara na.,Ang baha wala na.
+s0205,The mud is everywhere.,Maski sain yung lupak.,Maski sain ang lapok.
+s0207,The wind makes the windows rattle.,Garagubnob yung mga bintana dahil sa hangin.,Gabagubo ang mga bintana dahil sa hangin.
+s0209,The coconut trees are bending.,Gabarawog yung mga niyog.,Gabalawog ang mga lobi.
+s0210,The leaves are flying everywhere.,Galarayog yung mga dagon maski sain.,Galalayog ang mga dahon maski sain.
+s0213,"Good morning, did you sleep well despite the rain?","Marhay na aga, nakakaturog ka ning matanos maski mauran?","Marhay na aga, nakakatulog ka nin maayos maski maulan?"
+s0215,The sun came up late today.,Murhi na nagluwas yung ardaw ngonyan.,Murhi na nagluwas ang aldaw ngonyan.
+s0216,The sunrise was beautiful this morning.,Kaginayon ning sikat ning ardaw nintong aga.,Kaginayon ning sikat ning aldaw ngonyan na aga.
+s0217,I woke up to the sound of rain.,Nagimata ako sa tunog ning uran.,Nagimata ako sa tunong ning ulan.
+s0218,I woke up to the sound of the wind.,Nagimata ako sa tunog ning hangin.,Nagimata ako sa tunong ning hangin.
+s0220,It is still dark because of the clouds.,Madurom pa syempre ta ikan pa ning mga ulap.,Madulom pa syempre ta ikan pa ning mga ulap.
+s0222,It is nice and cool in the morning.,Magayon buda malipot pag aga.,Magayon buda malipot pag aga.
+s0227,You can't see the mountain this morning.,Mai mo makikita' ang bakurod pag aga.,Mai mo mahihiling ang bakulod pag aga.
+s0228,It is already hot even early in the morning.,Mainiton na maski kainamay pa.,Mainiton na maski kainagap pa.
+s0229,The sun is already strong at eight in the morning.,Mainiton na yung ardaw ning alas otso ning aga.,Mainiton na ang aldaw ning alas otso ning aga.
+s0232,Do you think the sun will stay out today?,Sa hiling mo maluwas ang ardaw ngonyan?,Sa hiling mo maluwas ang aldaw ngonyan?
+s0233,The sky is red this morning.,Pula yung langit Kaba'gong aga.,Pula ang langit subagong aga.
+s0234,A red sky in the morning means rain.,Pag pula ang langit ning aga ibig sabihon mauran.,Pag pula ang langit ning aga ibig sabihon maulan.
+s0235,The sky was orange at sunrise.,Kulay orange yung langit pagluwas ning ardaw.,Kulay orange ang langit pagluwas ning aldaw.
+s0237,I'll fetch water before the sun gets hot.,Makuha na ko ning tubig ba'go pa mag init yung ardaw.,Makuha na ako ning tubig bago pa mag init ang aldaw.
+s0239,The children went to school in the rain.,Nagpa eskwelahan yung mga bata maski mauran.,Nagpa eskwelahan ang mga bati maski maulan.
+s0240,The children took umbrellas to school.,Nardara ning payong yung bata sa eskwelahan.,Nagdala ning payong ang bata sa eskwelahan.
+s0241,Did you bring an umbrella to school?,Nagdara ka ning payong sa eskwelahan?,Nagdala ka ning payong sa eskwelahan?
+s0242,It is too hot at noon.,Mainitod pag udto.,Mainiton pag udto.
+s0243,The sun is directly overhead.,Ika tiriki na yung ardaw.,Ika tiriki na ang aldaw.
+s0244,It is unbearable at noon.,Mai kayang tioson yung init kapag udto na.,Mai kayang tioson ang init kapag udto na.
+s0245,It always rains in the afternoon.,Perming ga uran kada hapon.,Perming ga ulan kada hapon.
+s0246,It usually rains at around three o'clock.,Perming ga uran pag bandang alas tres ning hapon.,Madalas na ga ulan pag bandang alas tres ning hapon.
+s0248,The wind picks up in the afternoon.,Gakusog yung hangin pag hapon.,Gakusog ang hangin pag hapon.
+s0250,It gets cooler in the late afternoon.,Garipot kada hapot.,Galipot kada hapon.
+s0251,It is a little cooler at sunset.,Medyo garipot na ning kadigi pag galubog an yung ardaw.,Medyo galipot na ning diit pag galubog nanang aldaw.
+s0252,The sunset is orange tonight.,Kulay orange yung pag lubog ning ardaw nintong ga'bi.,Kulay orange ang pag lubog ning aldaw ngonyan na banggi.
+s0253,The sunset is hidden by the clouds.,Natatambunan ning mga ulap yung pag lubog ning ardaw.,Natatambunan ning mga ulap ang pag lubog ning aldaw.
+s0254,The evening wind is cool.,Maripot yung hangin ning ga'bi.,Malipot ang hangin ning banggi.
+s0255,It is warm tonight.,Mainit nintong ga'bi.,Mainit ngonyan na banggi.
+s0256,It is a little cool tonight.,Medyo malipot nintong ga'bi.,Medyo malipot ngonyan na banggi.
+s0258,There are many stars tonight.,Kadinakor ning bituon nintong ga'bi.,Kadinakol ning bituon ngonyan na banggi.
+s0260,The moon is bright tonight.,Maliwanag yung buran nintong ga'bi.,Maliwanag ang bulan ngonyan na banggi.
+s0261,The moon is hidden by the clouds.,Nakatago yung buran sa ulap.,Nakatago ang bulan sa ulap.
+s0262,"It will rain tonight, I can feel it.","Mauran ngonyan na ga'bi, namamati ko.","Maulan ngonyan na banggi, namamati ko."
+s0265,The rain woke me up at midnight.,Nagimata ako sa uran ning hating ga'bi.,Nagimata ako sa ulan ning matangang banggi.
+s0266,The thunder kept me awake.,Mai ako nakakaturog dahil sa linti.,Mai ako nakakatulog dahil sa linti.
+s0267,The wind kept me awake last night.,Mai ako nakakaturog dahil sa hangin.,Mai ako nakakatulog dahil sa hangin.
+s0268,I couldn't sleep because of the noise of the rain.,Mai ako nangangaturog dahil sa libok ning uran.,Mai ako nangangatulog dahil sa libon ning ulan.
+s0271,The laundry is not dry yet.,Mai pa dugang yung nilabhan.,Mai pa dugang ang nilabhan.
+s0274,"Take in the laundry, it's going to rain.",Iloog mo yung nilabhan ta mauran.,Iloog mo ang nilabhan ta maulan.
+s0275,"Bring in the clothes, quick!","Iloog mo yung mga bado, dari!","Iloog mo ang mga bado, apura!"
+s0276,Hang the clothes under the roof.,Isabraw mo yung mga bado sa ilarom ning bubong,Isablay mo ang mga bado sa ilalom ning atop.
+s0278,The sun is good for drying clothes today.,Magayon yung ardaw para magpadugang ning mga bado ninto.,Magayon ang aldaw para magpadugang ning mga bado ngonyan.
+s0279,The clothes smell damp.,Hangop kulob yung mga bado.,Hangop kulob ang mga bado.
+s0280,The towels are still wet.,Labo pa siyemre yung mga tuwalya.,Labo pa syempre ang mga tuwalya.
+s0281,I can't wash clothes because it keeps raining.,Mai ko makalaba ning mga bado ta sigeng uuran.,Mai ako makalaba ning mga bado ta sigeng uulan.
+s0282,I will wash tomorrow if the sun is out.,Malaba ako sa saaga pag nag init.,Malaba ako saaga pag nag init.
+s0283,The floor is wet from the rain.,Labo yung sarog dahil sa uran.,Labo ang salog dahil sa ulan.
+s0284,The floor is slippery.,Mahanlas yung sarog.,Mahanlas ang salog.
+s0286,Leave your wet shoes outside.,Ihubon mo yung labong sapatos sal uwas.,Ihubon mo ang labong sapatos sa luwas.
+s0288,The rain came through the window.,Nagloog yung uran sa bintana.,Nagloog ang ulan sa bintana.
+s0290,"Open the window, it is hot inside.",Buksan yung bintana ta mainit sa loog.,"Buksan ang bintana, ta mainit sa loog."
+s0291,Open the door to let the breeze in.,Buksan yung purtahan nganing makaloog yung hangin.,Buksan ang purtahan nganing makaloog ang hangin.
+s0292,"Turn on the fan, it is hot.",Ipagana yung bentilador ta mainit.,Ipaandar ang bentilador ta mainit.
+s0293,The house is hot inside.,Mainit sa loog ning baray.,Mainit sa loog ning balay.
+s0295,The house is cold at night.,Malipot sa baray pag ga'bi.,Malipot sa balay pag banggi.
+s0296,The roof is hot at noon.,Mainit yung bubong pag udto.,Mainit ang atop pag udto.
+s0297,The rain on the roof is so loud.,Makusog yung tunong ning uran sa bubong.,Makusog ang tunog ning ulan sa atop.
+s0298,The kitchen is wet because of the leak.,Labo yung kusina dahil sa turo.,Labo ang kusino dahil sa tulo.
+s0299,The mat is soaked.,Labo ning grabe yung banig.,Labong husay ang banig.
+s0300,It is a good day for hot soup.,Maayad yung ardaw para sa mainit na sabaw.,Maayad ang aldaw para sa mainit na sabaw.
+s0301,Let's cook sinigang since it is cold.,Maluto kita ning sinigang ta malitpot.,Maluto kita nig sinigang ta malipot.
+s0302,"Let's have hot coffee, it is so cold.","Makape kita ning mainit, masyadong malipot.","Makape kita ning mainit, malipoton ning grabe."
+s0303,"Let's drink cold water, it is so hot.","Mainom kita ning malipot na tubig, mainiton.","Mainom kita malipot na tubig, mainiton."
+s0304,I want something cold to drink.,Gusto ko ning malipot na inumon.,Gusto ko ning malipot na inumon.
+s0306,"Let's have halo-halo, it is so hot.",Ma halo-halo kita ta mainit.,Ma halo-halo kita ta mainit.
+s0308,It is too wet to cook outside.,Kanilabo para magluto sa luwas.,Kanilabo para magluto sa luwas.
+s0309,We can't use the firewood because it is wet.,Mai ta magagamit yyung mga panggatong ta labo.,Mai ta magagamit ang pang gatong ta labo.
+s0310,The firewood is wet from the rain.,Nalabo yung mga panggatong dahil sa uran.,Nalabo ang mga panggatong dahil sa ulan.
+s0311,Let's dry the firewood in the sun.,Ibulad ta sa ardaw yung mga panggatong.,Ibulad ta sa aldaw ang mga panggatong
+s0312,The fish will dry quickly in this heat.,Madaring mag dugang yung mga sila sa init na to.,Apuradong mag dugang ang mga sila sa init na to.
+s0313,The fish won't dry in this weather.,Mai madugang ang sila sa laog nintong panahon.,Mai madugang ang sila sa alog tong panahon.
+s0314,The rice dried well under the sun.,Maayad ang pagka dugang ning mga bagas sa init.,Maayod ang pagka dugang ning mga bagas sa init.
+s0316,The food spoils fast in this heat.,Madaring mapa'nos yung mga pagkaon sa init na to.,Apuradong mapan-os ang mg pagkaon sa init na to.
+s0317,"Keep the food covered, it is hot.","Takpan yung mga pagkaon, mainit.","Takpolan ang mga pagkaon, mainit."
+s0321,Buko juice is the best on a hot day.,Buko juice ang pinak masiram pag mainit yung ardaw.,Buko juice ang pinaka masilam pag mainit ang aldaw.
+s0322,Fresh coconut water is good when it is hot.,Maayad ang preskong sabaw ning niyog pag mainit.,Maayad ang preskong sabaw ning lobi pag mainit.
+s0323,We had hot soup during the rain.,Nakaon kami ning mainit na sabaw kaso ga uran.,Nagkaon kami ning mainit na sabaw kaso ga ulan.
+s0326,The students are all wet.,Labo gabos na estudyante.,Labo gabos na estudyante.
+s0327,The school is flooded.,Yabaha na yung eskwelahan.,Yabaha na ang eskwelahan.
+s0330,The children are playing in the rain.,Gakararwag yung mga bata sa uran.,Gakalawat ang mga bata sa ulan.
+s0331,The children are playing under the sun.,Gakararwag yung mga bata sa ilarom ning ardaw.,Gakalawat ang mga bata sa ilalom ning aldaw.
+s0333,Dress the children warmly.,Su'rutan ning presko yung mga bata.,Sul-otan ning presko ang mga bata.
+s0337,The baby is afraid of the thunder.,Takot yung bata sa linti.,Takot ang obo sa linti.
+s0338,The kids are happy because there are no classes.,Naugma yung bata ta aming klase.,Naumok ang bata ta maing klase.
+s0341,"Let the children wear slippers, the road is muddy.",Ipa su'rot ning tsinelas yung mga bata ta maupak yung tinampo.,Ipa sul-ot ning tsinelas ang mga bata ta malapok ang tinampo.
+s0343,The children walked home in the flood.,Naglakaw sa baha paparibod yung mga bata.,Naglakaw sa baha papribod ang mga bata.
+s0344,The teacher said classes might be suspended.,Taramon ning maestra pwedi daang isuspende yung klase.,Sabi ning maestra pwede daang isuspende ang klase.
+s0345,I hope it will not rain because I need to go to the farm.,Sana mai mag uran ta kaipo kong magpunta sa tanuman.,Sana mai mag ulan ta kaipo kong magpunta sa tanuman.
+s0346,The farm is muddy.,Malupak yung tanuman.,Malapok ang tanuman.
+s0347,The farm needs the rain.,Kaipo ning tanuman ang uran.,Kaipo ning tanuman ang ulan.
+s0348,The abaca likes the rain.,Gusto ning abak yung uran.,Gusto ning abaka ang ulan.
+s0349,The coconut trees look healthy after the rain.,Malusog kitaon yung mga niyog pagkatapos ning uran.,Malusog hilingon ang mga lobi pagkatpos ning ulan.
+s0350,The vegetables are growing fast with all this rain.,Kadinari magtubo yung mga gulay sa uran na to.,Kadinali na magtubo ang mga gulay dahil sa ulan na to.
+s0351,The weeds grow fast when it rains.,Madaring magtarubo yung mga lagpa pag gauuran.,Apuradong nagtalubo ang mga awot pag ga uulan.
+s0353,It is too hot to work in the field.,Masyadong mainit para magtrabaho sa palayan.,Masyadong mainit para magtrabaho sa uma.
+s0354,We work early in the morning to avoid the heat.,Nag agap kami pagtrabaho nganing maiwasan yung init.,Nag agap kami pagtrabaho ngani na maiwasan ang init.
+s0355,We rest at noon when the sun is too hot.,Gapahingaro kami pag udto pag masyadong nang mainit yung ardaw.,Nagpahingalo kami pag udto pag masyado nang mainit ang aldaw.
+s0356,The carabao is resting under the tree.,Gapahingaro yung karbaw sa ilarom ning kahoy.,Gapahingalo ang karbaw sa ilalom ning kahoy.
+s0357,The chickens are hiding from the rain.,Nagpatago yung mga manok sa uran.,Nagpatago ang mga manok sa ulan.
+s0358,The pigs are enjoying the mud.,Kainugma ning mga orig sa lupak.,Kainumok ning mga orig sa lapok.
+s0359,The fishermen are waiting for the weather to clear.,Yung mga parasil gahalat na magliwansg ang panahon.,Ang mga parasila gahalat na maglinaw ang panahon.
+s0360,The fishermen can tell the weather by looking at the sky.,Alam ning mga parasila yung panahon sa paghiling sana sa langit.,Alam ning mga parasila ang panaho sa paghiling sana sa langit.
+s0361,My father can tell when the rain is coming.,Alam ni papa kung saarin mauran.,"Alam ni Papa kung saarin maulan,"
+s0362,Father says the wind is changing.,Taramon ni papa gaba'go yung hangin.,Sabi ni Papa gabago ang hangin.
+s0363,Father said not to go out to sea today.,Taramon ni papa mai muna magpa dagat ngonyan.,Sabi ni Papa mai muna magpa dagat ngonyan.
+s0365,Grandmother said it will rain because her knees hurt.,"Taramon ni lola mauran daa, ta gakurog yung kiyang tuhod.",Sabi ni Lola ma ulan ta gakulog daa ang kiyang tuhod.
+s0366,The weather is good for fishing.,Magayon yung panahon para mangisda.,Magayon ang panahon para magbuso.
+s0368,"The sky is clear, so the fishermen can go out.","Maliwanag yung langi kaya, Kaya maka luwas yung mga paradagat.",Malinaw ang langit kaya pwedeng magbuso ang mga parasila.
+s0370,The market is muddy.,Malupak yung bakaran.,Malapok ang saod.
+s0371,There are few buyers because of the rain.,Ikan ning kadiging parabakar dahil sa panahon.,Diit ang parabakal dahil sa ulan.
+s0372,Fewer vendors came because of the weather.,Kadiging paratinda yung nagpunta dahil sa panahon.,Kadiit ang nag abot na palatinda dahil sa panahon.
+s0373,The vendors are covering their goods.,Yatakpuran ning mga paratinda yung kilang paninda.,Yatakpulan ning mga palatinda ang sakilang paninda.
+s0374,The vendors are selling umbrellas.,Yung mga paratinda gapabakar ning payong.,Gapabakl ning mga payong ang mga palatinda.
+s0375,Umbrellas are sold out.,Ubos na yung mga payong.,Ubos na ang mga payong.
+s0376,Raincoats are expensive today.,Mahar na yung mga kapote ninto.,Mahal ang mga kapote ngonyan.
+s0378,Vegetables are expensive because of the rain.,Mahar na yung mga gulay dahil sa uran.,Mahal ang mga gulay dahil sa ulan.
+s0379,Ice is selling well today because of the heat.,Mabenta yung yelo ninto dahil sa init.,Mabenta ang yelo ngonyan ta mainit.
+s0380,Cold drinks are selling well.,Mabenta yung maripot na inumon.,Mabenta ang mga malilipot na inumon.
+s0381,I will go to the store before it rains.,Mapunta na ako sa tindahan ba'go mag uran.,Mapunta na ako sa tindahan bago pa mag ulan.
+s0383,I went to the market even though it was raining.,Nagpunta ako sa bakaran maski gauuran.,Nagpa saod na ako maski gaulan pa.
+s0384,Let's shelter in the store until the rain stops.,Mapasilong muna kita sa tindahan hanggang sa magtunong ang uran.,Mapasilong muna kita sa tindahan hanggang sa maghulaw ang ulan.
+s0385,Let's wait under the waiting shed.,Mahurat kita sa waiting shed.,Mahulat muna kita sa waiting shed.
+s0386,We waited for the rain to stop at the church.,Naghurat kami na mag tunong yung uran sa simbahan.,Naghulat kaming maghulaw ang ulan sa simbahan.
+s0387,The tricycle driver is wet.,Labo yung drayber ning traysikel.,Labo ang dryber ning tricycle.
+s0388,The driver put up a cover because of the rain.,Nabutang yung drayber ning takpor dahil sa uran.,Nagkabit ning takpol ang driver dahil sa ulan.
+s0389,Is it raining there?,Gauran diyan?,Ga ulan ba diyan?
+s0392,It is very windy here.,Pagkahinangin uya.,Kahinangin uya.
+s0393,It is hot here today.,Mainit uya ninto.,Mainit ngonyan uya.
+s0396,"I just got home, I'm all wet.","Kakaparibod ko pa sana, kanilabo ko.","Nakaparibod na ako, kanilabo ko."
+s0398,I'll be late because of the rain.,Mahuhuri dahil sa uran.,Male-late ako dahil sa ulan.
+s0399,I'm stuck because of the rain.,Na-stranded sko dahil sa uran.,Na-stranded ako dahil sa ulan.
+s0400,"Sorry, I can't come because of the rain.","Pasensiya na, mai ako makapunta dahil sa uran.","Pasensya, mai ako makapunta dahil sa ulan."
+s0401,Are you still coming despite the rain?,Maiba kapa ba maski gauran?,Mapunta ka pa maski ga ulan?
+s0402,Let's postpone because of the weather.,Itunong muna nato dahil sa panahon.,I-postpone ta muna dahil sa panahon.
+s0403,Let's reschedule if it rains.,I-eskedyul nato pag nag uran.,I-reschedule ta na sana pag nag ulan.
+s0404,Let's just go if it is sunny.,Madupunta kita pag mainiton.,Madagos kita kung mainit.
+s0405,Let me know if the weather is bad there.,Paisihon mo ako pag kalain yung panahon diyan.,Talman mo ako kung kalain ang panahon diyan.
+s0406,Thank you for the weather update.,Salamat sa pag update tungkol sa panahon.,Salamat sa update ning panahon.
+s0407,Send me a photo of the sky.,Sendan mo ako ning picture ning langit.,Picturan mo daw ang langit tapos i-send mo saako.
+s0408,Please check the weather first.,Hilingon mo muna yung panahon.,Paki-check muna ang panahon.
+s0411,It is windier than before.,Mas mahangin ninto kaysa sa dati.,Mas mahangin kaysa dati.
+s0412,It is rainier this year than last year.,Mas mauran nintong taon kaysa kaso nakaaging taon.,Mas maulan ngonyan na taon kaysa kaso sarong taon.
+s0414,This is the coolest morning of the year.,Hini ang pinaka maripot na aga nintong taon.,Huni ang pinka malipot na aga ngonyan na taon.
+s0415,It is not as hot as yesterday.,Bukong masyadong mainit kaysa kaso hapon.,Buko man kasing init niyong nakaaging semana.
+s0416,It is not as cold as last week.,Bukong masyadong maripot kaysa kaso nakaaging semana.,Buko man kasing lipot niyong nakaaging semana.
+s0417,It was hotter last year.,Mas mainit kaso nakaaging taon.,Mas mainit kaso nakaaging taon.
+s0419,It never used to be this hot.,Bukong arog ninto kainit dati.,Bukong alog to kainit dati.
+s0421,"When I was young, the weather was different.","Kaso bata pa ko, iba yung panahon.","Kaso bata pa ako,"
+s0422,"When I was a child, I played in the rain.","Kaso bata pa ako, gakarwag ako sa uran.","Kaso bata pa ako, gakawat ako sa ulan."
+s0423,I remember the big storm years ago.,Nagirumduman ko yung makusog na bagyo kaso nakaaging taon.,Nagilumduman ko ang makusog na bagyo kaso mga nakaaging taon.
+s0424,The weather here is better than in the city.,Mas magayon yung panahon uya kaysa sa syudad.,Mas magayon ang panahon uya kaysa sa syudad.
+s0425,The weather in the city is hotter than here.,Yung panahon sa syudad mas mainit kaysa uya.,Ang panahon sa syudad mas mainit kaysa uya.
+s0426,The weather here is cooler in the mountains.,Mas maripot yung panahon dito kaysa sa bakurod.,Mas malipot ang panahon dito kaysa sa bakulod.
+s0427,It is colder in the highlands.,Mas maripot sa bakurod.,Mas malipot sa bakulod.
+s0428,It is hotter in the town center.,Mas mainit sa sento ning banwa.,Mas mainit sa sentro ning banwa.
+s0429,The weather today is the same as yesterday.,Yung panahon ngonyan parero sana kaso hapon.,Ang panahon ngonyan pareho sana kaso hapon.
+s0430,The rain today is lighter than last night.,Mas maluya yung uran ngonyan kaysa sa kaga'bi.,Mas maluya ang ulan ngonyan kaysa kaso banggi.
+s0436,The forecast says there will be thunderstorms.,Taramon sa balita magkaka ikan ning mga magkilat buda pag linti.,Sabi sa balita magkaka ikan ning mga pagkila buda paglinti.
+s0441,The radio said it will be windy.,Taramon sa radyo magiging mahangin daa.,Sabi sa radyo magiging mahangin daa.
+s0443,There is a possibility of rain.,Ikan ning posibilidad na mag uran.,Ikan ning posibilidad ning ulan.
+s0444,There is a chance of thunderstorms in the afternoon.,Ikan nig tsansa na maglilinti nintong hapon.,Ikan ning tsansa na malilinta buda kikilat sa hapon.
+s0445,It is expected to clear up by evening.,Yaasahang maliwanag nintong ga'bi.,Yaasahan na maaliwalas na pagka-banggi.
+s0446,It is expected to rain until tomorrow.,Yaasahang maurang hanggang saaga.,Yaasahan na maulan hanggang saaga.
+s0448,Light rain is expected.,Yaasahang kadiging uran.,Yaasahan na magkakaikan ning maluyang pag ulan.
+s0450,The weather will improve soon.,Harani nang magiging maayad ang panahon.,Maayad na ang panahon mai maawat.
+s0452,It will be sunny the whole week.,Magiging mainit ang buong semana.,Magiging mainit buong semana.
+s0454,The weather will get cooler by evening.,Magiging mas maripot ang panahon sa ga'bi.,Magiging mas malipot ang panahon pagka-banggi.
+s0455,"The rain will stop by noon, they say.","Taramon nila, matunong yung uran pag abot ning udto.","Mahulaw na daa ang ulan pagka-udto, sabi nila."
+s0456,The weather will probably stay the same tomorrow.,Parehas yung magiging panahon saaga.,Yaasahan na pareho man sana ang magiging panahon saaga.
+s0460,"Thank goodness, the sun is out!","Salamat sa diyos, nag luwas na yung ardaw!","Salamat sa Diyos, nagluwas mana ang aldaw!"
+s0461,"Wow, it is so hot!","Inay, pagkaininit!","Grabe, pagka ininit!"
+s0463,Look at the sky!,Kitaon mo yung langit!,Hilingi ang langit!
+s0464,"Look, a rainbow!","Kitaon mo, rainbow!","Hilingi, ikan ning rainbow!"
+s0465,Look at those clouds!,Kitaon mo yung mga ulap!,Hilingi ang mga ulap!
+s0466,Listen to the thunder!,Dangugon mo yung linti!,Dungogi ang linti!
+s0467,Did you see the lightning?,Nakita' mo yung kilat?,Nahiling mo ang kilat?
+s0469,It's so dark!,Pagkadinurom!,Kadinulom!
+s0472,What nasty weather!,Ano nang pagkakinalain ning panahon!,Grabeng kakinalain ning pahaon!
+s0474,This weather is making me lazy.,Kangangaras yung panahon ninto.,Yapa bul-ad ako ning panahon.
+s0475,This weather is perfect.,Perpekto yung panahon ninto.,Perpekto ning panahon.
+s0476,This weather is terrible.,Katatakot yung panahon ninto.,Kakinalain ning panahon.
+s0477,I can't believe how hot it is.,Mai ako makapaniwara kung inano kainit ninto.,Mai ako makappanubod kung inano kainit.
+s0479,I'm tired of this rain.,Ngaro na ako sa uran nato.,Sawa na ako sa ulan na to.
+s0480,I'm tired of this heat.,Ngaro na ako sa init nato.,Sawa na ako sa init na to.
+s0481,I miss the sun.,Namimiss ko na yung ardaw.,Napung-aw na ako sa aldaw.
+s0482,I miss the rain.,Namimiss ko na yung uran.,Napung-aw na ako sa ulan.
+s0484,This weather is good for sleeping.,Magayon yung panahon ninto para magkatulog.,Magayon ang alog tong panahon para magkatulog.
+s0485,This rain is a blessing for the farmers.,Biyaya yung uran nato para sa mga paratanom.,Biyaya ang ulan na to para sa mga pala tanom.
+s0487,This weather is better than I thought.,Mas maayad yung panahon ninto kaysa sa naisip ko.,Mas maayad palan ang panahon kaysa sa naisip ko.
+s0488,The wind is picking up.,Gakusog na yung hangin.,Gakusog na ang hangin.
+s0491,There is no wind today.,Maing hangin nintong ardaw.,Maing hangin ngonyan.
+s0493,The breeze is refreshing.,Mapresko yung hangin.,Magayon ang simoy ning hangin pagkatapos ning init.
+s0494,The breeze feels good after the heat.,Magayon sa pagmati yung hangin pagkatapos ning init.,Nakapresko ang simoy ning hangin.
+s0496,The wind is blowing the dust.,Yatarbo ning hangin yung mga ati'.,Yatalbo ning hangin ang tap-og.
+s0497,The wind is blowing the rain inside.,Yatarbo ning hangin yung uran sa loog.,Yatalbo ning hangin ang ulan.
+s0498,The wind is blowing the leaves off the trees.,Yatarbo ning hangin yung mga dahon hari' sa puno.,Yatalbo ning hangin ang mga dahon sa mga kahoy.
+s0500,The wind is cold in the morning.,Malipot yung hangin pag aga.,Malipot ang hangin pag aga.
+s0501,The wind from the sea is salty.,Maasgad yung hangin hari' sa dagat.,Maasgad ang hangin na hari sa dagat.
+s0504,The wind is howling outside.,Ga urugong yung hangin sa luwas.,Ga ulugong ang hangin sa luwas.
+s0505,The wind is whistling through the window.,Gasiriwik yung hangin sa bintana.,Gataghoy ang hangin sa bintana.
+s0508,The wind is stronger than before.,Mas makusog yung hangin ninto kaysa kaso dati.,Makukusog ang hangin kaysa dati.
+s0512,The wind has been blowing all day.,Buong ardaw na mahangin.,Buoong aldaw nang ihip ang hangin.
+s0514,The heat is making everyone tired.,Nangpapagar ning kadakran yung init.,Yapagal ning init ang gabos.
+s0515,The heat is making me dizzy.,Nariribong ako sa init.,Yalibong ako ning init.
+s0517,The sun is scorching.,Nakasuro tong init ning ardaw.,Nangsusulo ang aldaw.
+s0518,The sun is burning my skin.,Nangsusuro ning panit tong ardaw.,Yasulo ning aldaw ang panit ko.
+s0519,The pavement is too hot to walk on barefoot.,Masyadong mainit yung semento para mag paa'.,Kaininit ning husay ang tinampo para lakawan ning naka bitis sana.
+s0520,The sand is too hot to walk on.,Masyadong mainit yung baybay para mag lakaw.,Kaininit ning baybay na mai na pati malakawan.
+s0521,The metal roof is blazing hot.,Gakarayo ang init ning bubong.,Gabaga apati sa init ang atop na yero.
+s0522,The iron roof makes the house hotter.,Ang yerong bubong masyadong gapainit ning baray.,Yapainit pa lalo ning atop na yero ang balay.
+s0523,It is so hot that the dogs are panting.,Yahingal yung ayam sa subrang init.,Kaininit na yahingal pati ang ayam.
+s0524,It is so hot that nobody is outside.,Sa subrang init mai ning gustong magluwas.,Kaininit na mai pating tawo sa luwas.
+s0525,It is so hot that I can't think.,Mai ako nakaisip ning subrang init.,Kaininit na mai pati ako nakaisip.
+s0526,It feels like an oven in the house.,Baging oven ang pagmati sa baray.,Bagi asa oven ang pagmati sa loog balay.
+s0527,"There is no breeze, and it is very hot.","Mai ning hangin, kaya subrang init.","Mai ning hangin, tapos grabe ang init."
+s0528,It is hot even in the shade.,Mainit man syempre maski nasa marimpoy.,Mainit maski na asa malimpoy.
+s0529,It is hot even at night.,Mainit man syempre maski ga'bi.,Mainit man syempre maski banggi.
+s0530,We need some shade.,Kaipo ta ning marimpoy.,Kaipo ta ning limpoy.
+s0531,We need a cold drink.,Kaipo ta ning maripot na tubig.,Kaipo ta ang malipot na inumon.
+s0532,We need to cool off.,Kaipo ta magparipot.,Kaipo tang magpalipot.
+s0533,Let's sit under the tree.,Matukaw kita sa ilarom ning puno.,Matukaw kita sa ilalom ning kahoy.
+s0534,Let's stay in the shade until the sun goes down.,Dito muna kita sa marimpoy hanggang mag lubog ang ardaw.,Magtunong muna kita sa limpoy hanggang mag lubog ang aldaw.
+s0535,Water is the only thing that helps.,Tubig ang lang ang makatabang saato.,Tubig sana ang nakatuwang.
+s0537,"Fan yourself, it will help.","Magpahangin ka, makatabang yan.","Paypayan mo ang sadili mo, makatuwang yan."
+s0540,The sun feels hotter today.,Kaininit ning ardaw ninto.,Mas mainit sa pagmati ang aldaw ngonyan na aldaw.
+s0547,The wet and cold weather is hard on the old people.,Masakit sa mga gurang yung maripot na panahon.,masakit para sa mga gurang ang maulan buda malipot na panahon.
+s0548,Let's drink something hot.,Mailinom kita ning mainit.,Mainom kita ning mainit.
+s0550,The cold air is coming from the mountain.,Hari sa bakurod yung maripot na hangin.,Hari ang malipot na hangin sa bakulod.
+s0552,The cold morning makes it hard to get up.,Masakit magbuhat pag maripot ang aga.,"Dahil sa malipot na aga, masakit ang magbuhat."
+s0553,The cold wind makes my skin dry.,Nagiging dugang ang akong panit sa ripot ning hangin.,Nadudugang ning malipot na ulan ang panit ko.
+s0554,It is just a light shower.,Maluyang tagisti man sana to.,Tagisti sana ang ulan.
+s0556,"It is a long, steady rain.",Harawig buda dagos-dagos hining uran.,Haliwigon buda dulo-direstsong ulan.
+s0557,The rain is coming down in sheets.,Gaburos yung uran.,Makusog na gabuhos ang ulan.
+s0558,The rain is coming down hard.,Makusog yung buros ning uran.,Makusog ang pagbuhos ning ulan.
+s0559,The rain is falling gently.,Maluya yung tagnak ning uran.,Luway-luway na gabuhos ang ulan.
+s0560,The rain is slowing down.,Galuya na yung uran.,Galuya na ang ulan.
+s0562,The rain is on and off.,Patunong- tunog yung uran.,Pabugso-bugso ang ulan.
+s0563,The rain was short but heavy.,Kadigi sana yung inuran pero makusog.,Diitan sana ang ulan pero makusogon.
+s0564,The rain stopped for a moment.,Saglit na nagtunong yung uran.,Naghulaw man diitan ang ulan.
+s0565,The rain is not stopping.,Mai gatunong yung uran.,Mai ga hulaw ang ulan.
+s0566,The raindrops are big.,Dagkura yung tagnak ning uran.,Kadakula ning tulo ning ulan.
+s0568,The rain makes the air cool.,"yung uran, yaparipot yung hangin.",Yapalipot ning ulan ang hangin.
+s0569,The rain washed the dust away.,Dinara ning uran yung mga ati.,Hinali ning ulan ang mga tap-og
+s0571,The rain filled the well.,Napuno ning uran yung balon.,Pinuno ning ulan ang balon.
+s0572,The rain is good for sleeping.,Magayon yung uran sa pagkaturog.,Magayon ang ulan pangpa katulog.
+s0576,The rain will probably continue until night.,Malamang mapadagos pa ang uran hanggang ga'bi.,Malamang mapdagos ang ulan hanggang sa banggi.
+s0577,The rain is cold on my skin.,Malipot sa akong panit yung uran.,Malipot ang ulan sa panit ko.
+s0578,The rain came without warning.,Biglang nag abot yung uran ning basang.,Biglang nag abot ang ulan.
+s0579,The rain is finally slowing down.,Nagluway mana sa wakas ang uran.,Mayd galuya na ang ulan.
+s0580,The rain keeps coming and going.,Paburobiltada ang uran.,Pabira-birada ang ulan.
+s0582,The sky is blue.,Kulay blue ag langit.,Blue ang langit.
+s0583,The sky is gray.,Madurom ang langit.,Kulay abo ang langit.
+s0584,The sky is full of stars.,Puno ning bituon ang langit.,Puno ning mga bituon ang langit.
+s0585,The sky is dark in the east.,Madurom yung langit sa silangan.,Madulom ang langit sa silangan.
+s0586,The sky is bright in the west.,Mariwanag yung langit sa subsuban.,Maliwanag ang langit sa subsoban.
+s0589,The sky looks angry.,Bagang nauyam yung langit.,Baging nauyam ang langit.
+s0590,The sky turned black suddenly.,Biglang nangiritom yung langit.,Biglang nagdulom ang langit.
+s0591,The clouds are white and fluffy.,Puti buda mayumhok yung langit.,Puti buda mahib-og ang mga ulap.
+s0592,The clouds are dark and heavy.,Maduron buda magub'at yung langit.,Madulom ang ulap buda magub-at.
+s0593,The clouds are low.,Hababa yung mga ulap.,Hababa ang mga ulap.
+s0594,The clouds are blocking the sun.,Yatambunan ning mga ulap yung ardaw.,Yalimbuhan ning mga ulap ang aldaw.
+s0595,The clouds are moving away.,Gahalarayo na yung mga ulap.,Gapahalayo ang mga ulap.
+s0597,The clouds are gathering over the mountain.,Gatiripon yung mga ulap sa ibabaw bakurod.,Gailipon ang mga ulap sa ibabaw ning bakulod.
+s0598,The clouds are gathering over the sea.,Gatiripon yung mga ulap sa ibabaw dagat.,Gailipon ang mga ulap sa ibabaw ning dagat.
+s0599,The clouds are breaking up.,Gbururagan yung mga ulap.,Gaburagan ang mga ulap.
+s0600,There is a patch of blue sky.,Ikan ning parte sa langit na kulay asul.,Ikan ning sarong pidaso ning blue na langit.
+s0601,There is a big storm cloud over there.,ikan ning dakurang ulap ning bagyo doon.,Ikan ning dakulang ulap ning bagyo doon.
+s0602,The sky is clear and the sun is bright.,Maaliwalas yug langit buda maliwanag yung ardaw.,Malinaw ang langit buda maliwanag ang aldaw.
+s0603,The sky is cloudy but it is not raining.,Maulap pero mai man mauran.,Ma ulapon ang langit per mai man ga ulan.
+s0606,The sky has no clouds this afternoon.,Maing ulap ang langit nintong hapon.,Maing ulap ang langit ngonyan na hapon.
+s0607,"Nice weather today, isn't it?","Magayon yung panahon ninto, di ba?","Magayon ang panahon ngonyan, ano?"
+s0608,"Hot today, isn't it?","Kaininit ninto, di ba?","Mainit ngonyan, ano?"
+s0609,"It's raining again, isn't it?","Mauran na naman utro, di ba?","Ga uulan na naman, ano?"
+s0610,"Rainy day, huh?","Mauran na ardaw, ano'?","Maulan ang aldaw, ano?"
+s0612,What a windy day.,Anong pagkahinangin na ardaw.,Grabeng hangin ngonyan na aldaw.
+s0613,It has been so hot lately.,Kaininit nintong mga nakaagi.,Mainiton nintong mga nakaagi.
+s0614,It has been so rainy lately.,Pagkainuran nintong mga nakaagi.,Maulanon nintong mga nakaagi.
+s0616,The weather has been strange lately.,Kakaiba yyung panahon nintong mga nakaagi.,Medyo iba ang panahon nintong mga nakaagi.
+s0619,Did you hear the thunder last night?,Nainyog mo yung linti kaso nakaaging banggi?,Nadungog mo ang linti kaso banggi?
+s0620,Did you see the clouds this morning?,Nahiling mo yung mga ulap nintong aga?,Nahiling mo ang mga ulap kaso aga?
+s0621,Did you get wet in the rain?,Nalabo ka ning uran?,Nalabo ka ning ulan?
+s0622,Did you get caught in the rain?,Naabotan ka ning uran?,Nalabo ka ning ulan?
+s0623,Do you like this kind of weather?,Gusto mo ang arog nintong panahon?,Gusto mo ba ang alog tong panahon?
+s0625,I don't like this kind of weather.,Dili ko yung alog nintong panahon.,Habo ko ang alog tong panahon.
+s0626,It is a good day to go to the market.,Magayon na ardaw para magpunta sa bakaran.,Magayon ang panahon para magpunta sa saod.
+s0627,It is hot at the market this afternoon.,Pagkaininit para magpunta sa bakaran.,Mainit sa saod ngonyan na hapon.
+s0628,The market is crowded even though it is raining.,Kadinakor ning tawo maski gauuran,Kadinakol ning tawo sa saod maski na maulanon.
+s0629,"Let's go to the market early, before the sun gets too hot.","Mapunta kita ning bakaran ning amay, ba'go mag init ning husay.",Mapunta na kita ning agap sa saod bago pa mag init ning husay ang aldaw.
+s0631,The vendors are selling fish under the umbrellas.,Ga tinda ning sir yung tindera sa ilarom ning payong.,Ang mga paratinda gatinda ning sila sa ilalom ning mg payong.
+s0632,I brought an umbrella to the market.,Nagdara ako ning payong sa bakaran.,Nagbakal ako ning payong sa saod.
+s0633,The road to the market is muddy after the rain.,Ang kalsada sa bakara malapol pagkatapos ning uran.,Ang tinampo papunta sa saod ay malapok pagkatpos ning ulan.
+s0635,It is hard to find a tricycle when it is raining.,Kasinakit mag hanap ning traysikel pag gauuran.,Masakit makahanap ning tricycle pag ga ulan.
+s0637,I waited for a tricycle in the rain.,Naghurat ako ning traysikel sa uran.,Naghulat ako ning tricycle sa ulan.
+s0638,We went to church even though it was raining.,Nagpunta kami sa simbahan maski gauran.,Nagpunta kami sa simbahan maski ga ulan.
+s0639,We went to church early because of the heat.,Nagpunta kami sa simbahan ning amay ta mainit.,Agap kaming nagpunta sa simbahan ta mainit.
+s0640,Everyone at church is fanning themselves.,Gabos na asa simbahan ga paypay.,Gabos na asa simbahan namaypay.
+s0641,It was so hot during Mass today.,Kaininit habang ga misa.,Mainit habng ga misa subago.
+s0642,The church is cool inside.,Maripot sa loog ning simbahan.,Malipot sa loog ning simbahan.
+s0644,The children ran home to get out of the rain.,Nagdalaragan yung ma aki paparibod ta para makaiwas sa uran.,Nagbuag paparibod ang mga bata ngani maiwasan ang ulan.
+s0645,The children wore raincoats to school.,Nagsu'rot ning kapote yung mga bata papuntang eskwelahan.,Nag sul-ot ning kapote ang mga bata pa eskwelahan.
+s0646,The students are waiting for the rain to stop before going home.,Gahurat yung mga bata na magtunog ang uran ba'go maparibod.,Yahurat ning mga estudayante na maghulaw ang ulan bago maparibod sa balay.
+s0650,The students brought umbrellas today.,Nadalara ning payong yung bata nint.,Nagdala ang mga estudyante ning payong ngonyan.
+s0653,The beach is empty because of the rain.,Daing taho sa beach dahil sa uran.,Mai ning tawo sa dagat dahil sa ulan.
+s0654,It is too cloudy for a trip to the beach.,Pagkainulap para magpunta sa beach.,Masyadong madulom ang ulap para magpunta sa dagat.
+s0655,We swam at the beach before the rain came.,Maglangoy na sa beach ba'go pa mag uran.,Nagkarigos kami sa dagat bago mag abot ang ulan.
+s0656,The sea is calm this morning.,Kalmado yung dapat nintong aga.,Kalmado ang dagat ngonyan na aga.
+s0657,The sea is rough this afternoon.,Malungso yung dagat nintong hapon.,Malungso ang dagat ngonyan na hapon.
+s0658,The sea is calm after the rain.,Kalmado yung dagt pagktapos ning uran.,Kalmado ang dagat pagkatapos ning ulan.
+s0659,The waves are big because of the strong wind.,Kadinakura ning lungso dahil sa kakinusog na hangin.,Dalagkula ang mga lunso dahil sa makusog na hangin.
+s0660,The water is warm from the sun.,Mainit ang tubig dahil sa ardaw.,Mainit ang tubig hari sa aldaw.
+s0661,The fishermen left early because the weather was good.,Amay naghari yung mga parasila ta magayon yung panahon.,Agap na naghari ang mga parsila ta magayon ang panahon.
+s0662,The fishermen are resting at home because of the strong wind.,Gapahingaro yung mga parasila sa baray ta makusog ang hangin.,Gapahingalo ang mga parasila sa kilang balay ta makusog ang hangin.
+s0663,The fishermen came back early because of the dark clouds.,Nag-amay paribod yung mga parasila ta gakadurom ang ulap.,Agap na nag abot ang mga parsila dahil sa madulon na ulap.
+s0664,The fishermen are drying their nets in the sun.,Yapa dugang ning mga parasil yung lambat.,Yapadugang ning mga parasila ang sakilang hikot sa aldaw.
+s0665,The boats are on the shore because of the rough sea.,Nasa baybayon yung mga bangka ta maalon yung dagat.,Asa baybayon ang mga bangka ta makusog ang lungso ning dagat.
+s0666,The fish is expensive today because the fishermen did not go out.,Kaminahar ning sira ninto dahil mai nagpadagat yung mga parasila.,Mahal ang sila ngonyan ta mai nagbuso ang mga parasila.
+s0667,There is plenty of fish today because the sea was calm.,Kadinakur ning sila ninto dahil kalmado ang dagat.,Kadinakol ning sila ngonyan ta kalmado ang dagat.
+s0670,We dried the abaca fiber in the sun.,Binurad ko yung bandara sa ardaw.,Pinadugang namo ang bandla sa aldaw.
+s0671,It is a good day to dry the abaca fiber.,Magayon yung ardaw sa pagburad ning bandara.,Magayon ang aldaw para magpa dugang ning bandala.
+s0672,It is a good day to dry copra.,Magayon yung ardaw sa pagburad ning kopra.,Magayon ang aldaw para magpa dugang ning kopra.
+s0673,"The copra got wet, so we need to dry it again.","Labo yung kopra, kaya kaipo iburad utro.",Nalabo ang kopra kaya kaipong ipa dugang ta utro.
+s0674,The abaca is wet from the rain.,Labo yung abaka sa uran.,Labo ang abaka sa ulan.
+s0675,The coconut trees are swaying in the wind.,Gayugyog yung niyog sa hangin.,Gasayaw sa hangin ang lobi.
+s0676,The pili trees are wet after the rain.,Labo yung kahoy ning pili pakatapos ning uran.,Labo ang kahoy ning pili pagkatapos ning ulan.
+s0678,The rice field is green after the rain.,Kulay green yung uma pagkatapos ning uran.,Kulay green ang uma pagkatapos ning ulan.
+s0679,The farm is flooded after the heavy rain.,Binaha yung lati pagkatapos ning uran.,Binaha ang lati pagkatapos ning makusog na ulan.
+s0680,The farmers are happy because it rained.,Naugma yung mga paratanon ta naguran na.,naumok ang paratanom ta nag ulan.
+s0682,The farmers are worried because it has not rained.,Nagamo yungm ga paratanom ta mai ga gauran.,Nagamo ang paratanom ta mai pa ga ulan.
+s0684,We will plant the rice when the rain comes.,Matanom kami ning paroy pag nag abot na yung uran.,Matanom kami ning paroy pag nag abot na ang ulan.
+s0686,We could not work in the farm because the ground is too wet.,Mai kami makatrabaho sa lati ta labo ang lupak.,Mai kami makatrabaho sa lati ta labo ang labu.
+s0687,The water in the stream is high because of the rain.,Harangkaw yung tubig sa sarog dahil sa uran.,Halangkaw ang tubig sa sapa dahil sa ulan.
+s0689,The river is clear because it has not rained.,Malinaw yung tubig sarog ta mai nag uran.,Malinaw ang tubig sa sapa ta mai nag ulan.
+s0690,The water in the well is low because it has not rained.,Kadigi yung tubig sa balon ta mai nag uran.,Kadiit ang tubig sa balon ta mai nag ulan.
+s0691,The water in the well is full after the rain.,Napuno yung tubig sa balon pagkatapos ning uran.,Napuno ang tubig sa balon pagkatpos ning ulan.
+s0692,We collected rainwater in barrels.,Nangolekta kami ning tubig uran gamit yung balde.,Nangolekta kami ning tubig ulan gamit ang timba.
+s0693,We collected rainwater for washing.,Nangolekta kami ning tubig uran pang hugas.,Nangolekta kami ning tubig ulan pang hugas.
+s0695,It is hard to dry clothes during the rainy days.,Masakit magpadugang ning bado pag mauranon.,Masakit magpa dugang ning bado pag maulanon.
+s0696,I hung the clothes outside because the sun is out.,Sinabray ko yung mga bado sa luwas ta nakaluwas yung ardaw.,Sinablay ko ang mga bado sa luwas ta nakaluwas ang aldaw.
+s0698,The clothes dried quickly because of the wind and the sun.,Madaring nadugang yung mga bado dahil sa hangin bida init.,Apuradong nadugang ang mga bado dahil sa hangin buda init.
+s0700,The clothes are not dry because it rained again.,Bukong dugang yung mga bado ta nag uuran nanaman.,Bokong dugang ang mga bado ta nag-ulan nanaman.
+s0702,I will wash the clothes tomorrow if the sun is out.,Malaba ako saaga pag mainit yung ardaw.,Malaba ako sa aga pag mainit ang aldaw.
+s0703,I will wash the clothes today because the sun is out.,Malaba ako ngonyan ta mainit yung ardaw.,Malaba ako ngunyan ta maiinit ang aldaw.
+s0704,I wore my raincoat to work.,Su'rot ko yung kapote ko papuntang trabaho.,Sul'ot ko ang kapote ko papuntang trabaho.
+s0705,I wore a hat to protect me from the sun.,Nag su'rot ako ning karo para protektahan yung sadiri so sa ardaw.,Nag sul'ot ako ning kalo para protektahan ang sadili ko sa aldaw.
+s0706,I wore light clothes because it is hot.,Nag su'rot ako ning manipis na nado ta mainit.,Nag sul'ot ako ning manipis na bado ta mainit.
+s0708,I carry an umbrella everywhere.,Pirme akong ga dara ning payong.,Pirmi akong ga dala ning payong.
+s0710,I brought a small towel to wipe off the sweat.,Nag dara ako ning saday na panyo pamunas sing'ot.,Nag dala ako ning saday na panyo pamunas sing'ot.
+s0711,I brought my raincoat because the sky looks dark.,Dinala ko yung kapote ko ta madurom yung langit.,Dinala ko ang kapote ko ta madulom ang langit.
+s0713,I forgot my umbrella at home.,Nahubon ko yung payong ko sa baray.,Nahubon ko ang payong ko sa balay.
+s0714,I forgot my raincoat at home.,Nahubon ko yung kapote ko sa baray.,Nahubon ko ang kapote ko sa balay.
+s0715,I forgot to bring in the clothes.,Nalingawan ko kong iloog yung mga bado.,Nalingawan kong iloog ang mga bado.
+s0716,I forgot to close the windows.,Nalingawan ko ng saraduhon yung bintana.,Nalingawan kong saraduhon ang bintana.
+s0717,I forgot to cover the rice.,Nalingawan kong takpuran yung humay.,Nalingawan kong takpulan ang maluto.
+s0718,I lent my umbrella to my neighbor.,Pinasobre ko ning payong yung kapit-bahay ko.,Pinasobre ko ning payong ang kapit-bahay ko.
+s0720,Please bring an umbrella tomorrow.,Pakidala yung payong sa aga.,Pakidala ang payong sa aga.
+s0722,Please wear a hat when you go out.,Mag su'rot ka ning karo pag luwas mo.,Mag sul'ot ka ning kalo pag luwas mo.
+s0723,Please wear light clothes in this heat.,Mag su'rot ka ning manipis na bado sa init na to.,Mag sul'ot ning manipis na bado sa init na to.
+s0725,Please close the window when it rains.,Pakisarado yung bintan pag mag uran.,Pakisarado ang bintana pag mag-ulan.
+s0726,Please take in the clothes if it rains.,Pakiloog yung mga bado pag mag uran.,Pakiloog ang mga bado pag mag-ulan.
+s0727,Please cover the rice so it won't get wet.,Pakitakpuran yung baras para mai malabo.,Pakitakpulan ang bagas para mai malabo.
+s0728,Please cover the fish so the flies won't land on it.,pakitakpuran yung sila para mai tupuan ning mga langaw.,Pakitakpulan ang sila para mai tugpuan ning mga langaw.
+s0731,Please stay inside until the thunder stops.,Mag pirme sana sa loog hanggang matapos ang lilinti.,Mag pirmi sana sa loog hanggang matapos ang lilinti.
+s0733,Please be careful because the ground is slippery.,Mag ingat ta mahanlas yung labu.,Mag-ingat ta mahalnas ang labo.
+s0734,Please be careful on the road because it is slippery.,mag ingat ta mahanlas yun kalsada.,Mag-ingat ta mahalnas ang tinampo.
+s0735,Please be careful in the strong wind.,Mag ingat sa kusog ning hangin.,Mag-ingat sa kusog ning hangin.
+s0736,Please keep the children indoors when it is windy.,Pa pirmihon sana yung mga bata pag mahanginon.,Pa pirmihon sana ang mga bata pag mahanginon.
+s0738,Please keep the baby out of the sun.,Paki hari sa init ning ardaw yung obo.,Paki hari sa init ning aldaw ang obo.
+s0739,"My mother said it would rain, and she was right.","sabi ni mama mauran daa, tapos nag uran man talaga.","Sabi ni mama maulan daa, tapos nag-ulan man talaga."
+s0741,My mother covered the rice before the rain came.,Tinakpuran na ni mama yung bagas bago mag uran.,Tinakpulan na ni mama ang bagas bago mag-ulan.
+s0742,My mother is cooking inside because of the rain.,Sa loog galuto si mama ta gauran.,Sa loog galuto si mama ta gaulan.
+s0743,My mother does not like the heat.,Mai uyon ni mama yung init.,Mai uyon ni mama ang init.
+s0744,My mother likes rainy days.,Gusto ni mama yung mauran na panahon.,Gusto ni mama ang maulan na panahon.
+s0747,My father went to the farm despite the rain.,Nagpunta pa syempre si papa sa lati maski mauran.,Nagpunta pa syempre si papa sa farm maski maulan.
+s0749,My father did not go fishing because of the strong wind.,Mai namanwit si papa ta makusog ang hangin.,Mai namanwit si papa ta makusog ang hangin.
+s0750,My father is fixing the roof before the rain comes.,Ya ayos ni papa ang atop bago mag abot yung uran.,Ya ayos ni papa ang atop bago mag abot ang ulan.
+s0753,My father says the wind is a sign of a coming storm.,Taramon ni papa sinyales daa ning paabot na bagyo yung makusog na hangin.,Sabi ni papa sinyales daa ning paabot na bagyo ang makusog na hangin.
+s0754,My grandmother said it would be hot today.,Taramon ni lola mainit na ngonyan na ardaw.,Sabi ni lola ma init na ngunyan na aldaw.
+s0755,My grandmother is sitting outside to enjoy the breeze.,Asa luwas gatukaw si lola para lasapon yung hangin.,Asa luwas gatukaw si lola para lasapon ang hangin.
+s0756,My grandmother is afraid of strong winds.,Takot si lola sa makusog na hangin.,Takot si lola sa makusog na hangin.
+s0757,My grandmother says the rain brings good luck.,Taramon ni lola swerte daa ang uran.,Sabi ni lola swerte daa ang ulan.
+s0758,My grandmother always takes in the laundry before it rains.,Pirmeng ya loog ni lola ang sinabray bago mag uran.,Pirming ya loog ni lola ang sinablay bago mag-ulan.
+s0759,My grandfather can feel the rain coming.,Namamati ni lolo ang paabot na uran.,Namamati ni lolo ang paabot na ulan.
+s0760,My grandfather is looking at the clouds.,Nakita ni lolo yun mga ulap.,Ya tan'aw ni lolo ang mga ulap.
+s0762,My grandfather sat under the tree to rest.,Nagtukaw si lolo sa ilarom ning kahoy para magpahingaro.,Nagtukaw si lolo sa ilalom ning kahoy para magpahingalo.
+s0764,My sister is drying her hair after the rain.,Yapadugang ning tugang ko yung kiyang buhok pagkatapos ning uran.,Yapadugang ning tugang ko ang kiyang buhok pagkatapos ning ulan.
+s0765,My sister does not like the humid weather.,Dili ning tugang ko yung maaringahot na panahon.,Habo ning tugang ko ang maaringahot na panahon.
+s0766,My sister loves the cool breeze in the evening.,Uyon ning tugang ko ang malipot na hangin pag ga'bi.,Uyon ning tugang ko ang malipot na hangin pag banggi.
+s0767,My brother is playing outside despite the heat.,Asa luwas gakarwag yung tugang ko maski mainiton.,Asa luwas gakawat ang tugang ko maski mainiton.
+s0768,My brother is fishing in the rain.,Namanwit ssa uran yung tugang ko.,Namanwit sa ulan ang tugang ko.
+s0771,My brother is afraid of lightning.,Takot yung kuya ko sa kilat.,Takot ang kuya ko sa kilat.
+s0772,Our neighbor is hanging his laundry in the sun.,Tig sabray ning kapitbahay namo yung nilabhan sa init.,Tig sablay ning kapitbahay namo ang nilbhan sa init.
+s0773,Our neighbor brought in the clothes before the rain.,"Tigloog ning kapitbahay namo yung mga bado bago mag uran,",Tigloog ning kapitbahay namo ang mga bado bago mag ulan.
+s0774,Our neighbor said it will be hot all week.,"Taramon ning Kapitbahay namo, magiging mainit daa buong semana.",Sabi ning kapitbahay namo magiging mainit daa buong semana.
+s0775,Our neighbor said the sea was rough this morning.,"Taramon ning kapitbahay namo, makusog daa yung dagat suba'gong aga.",Sabi ning kapitbahay namo makusog daa ang dagat subagong aga.
+s0776,Our neighbor is fixing the fence after the strong wind.,Yung Kapitbahay namo yaayos yung kudar pagkatapos ning makusog na hangin,Yung kapitbahay namo yaayos ang kudal pagkatapos ning makusog na hangin.
+s0777,Our neighbor shared his umbrella with me.,Tigpasakob ako ning kapitbahay namo sakiyang payong.,Tigpasakob ako ning kapitbahay namo sakiyang payong.
+s0778,The teacher said to bring umbrellas tomorrow.,Taramon ning maestra magdala ning payong saaga.,Sabi ning maestra magdala ning payong saaga.
+s0779,The teacher walked home in the rain.,Nag panaw paparibod yung maestra sa uran.,Nag lakaw paparibod ang maestra sa ulan.
+s0784,The vendor covered her goods with plastic.,Tinakpuran ning paratinda ning plastik yung sakiyang paninda.,Tinakpulan ning palatinda ning plastik ang sakiyang paninda.
+s0785,The vendor put up an umbrella over her stall.,Nagbukrad ning payong yung palatinda sakiyang pwesto.,Nagbuklad ning payong ang palatinda sakiyang pwesto.
+s0787,The old man is resting under the shade.,Gapahingaro yung gurang sa ilarom ning limpoy.,Ga pahingalo ang gurang sa ilalom ning limpoy.
+s0789,The children are playing in the shade.,Gakarwag yung mga bata sa limpoy.,Gakawat ang mga bata sa limpoy.
+s0790,The children are playing with the puddles.,Gakarwag yung mga bata sa lupak,Gakawat an mga bata sa lapok.
+s0791,The children are happy because the rain stopped.,Naugma yung mga bata ta naghuraw na yun uran.,Naumok ang mga bata ta naghulaw na ang ulan.
+s0792,The children are tired from the heat.,Pagar yung mga bata sa init.,Pagal ang mga bata sa init.
+s0794,The baby is crying because of the heat.,Gaiyak yung obo dahil sa init.,Gahibi ang obo dahil sa init.
+s0795,The dog is sleeping in the shade.,Gakaturog yung ayam sa limpoy.,Gakatulog ang ayam sa limpoy.
+s0796,The cat is sleeping under the table because it is hot.,Gakaturog yung kuting sa ilarom ning lamesa ta mainit.,Gakatulog ang kuting sa ilalom ning lamesa ta mainit.
+s0797,The chickens are under the house because of the rain.,Asa ilarom ning baray yung mga manok dahil sa uran.,Asa ilalom ning balay ang mga manok dahil sa ulan.
+s0798,The carabao is cooling off in the mud.,Gaparipot yung karbaw sa lupak.,Gapalipot ang karbaw sa lapok.
+s0799,The ducks are happy in the puddles.,Naugma yung mga pato sa lupak.,Naumok ang mga pato sa lapok.
+s0800,The birds are quiet because the weather is changing.,Tahimik yong mga gamgam ta gabag-o ang panahon.,Tahimik ang mga gamgam ta gabag-o ang panahon.
+s0801,The birds are flying low because it will rain.,Hababa yong layog ning gamgam ta mauran,Hababa ang layog ning gamgam ta ma ulan.
+s0802,The butterflies are everywhere after the rain.,Maski sain na gabagal-bagal yong mga karibangbang pagkatapos ning uran.,Maski sain na gabagal-bagal ang mga karibangbang pagkatapos ning ulan.
+s0803,The frogs are loud after the rain.,Maribok yong mga palaka pagkatapos ning uraan.,Malilibok ang mga palaka pagkatapos ning ulan.
+s0805,There are many mushrooms after the rain.,Dakor ning tubo pagkatapos uran.,Dakol ning tubo pagkatapos ulan.
+s0806,There are many snails after the rain.,Kadinakol ning mga koor maski sain.,Kadinakol ning mga kool maski sain.
+s0807,The flowers are blooming after the rain.,Namurak yong mga burak pagkatpos ning uran.,Namurak ang mga burak pagkatpos ning ulan.
+s0808,The plants look fresh after the rain.,Hilingon na sariwa yong tinanom pagkatapos ning uran.,Hilingon na sariwa ang tinanom pagkatapos ning ulan.
+s0809,The garden needs water because it is so hot.,Kaipo ning tanoman ang tubig ta mainit.,Kaipo ning tanoman ang tubig ta mainit.
+s0810,The garden is wet from the rain.,Labo yong tanoman dahil sa uran.,Labo ang tanoman dahil sa ulan.
+s0811,I watered the plants even though it rained a little.,Tig baribhi ko man syempre yung tinanom maski nag uran ning kadigi.,Tig baribhi ko man syempre yung tinanom maski nag ulan ning diit.
+s0812,I did not water the plants because it rained.,Mai ko na tig baribhi yung tinanom ta nag uran man.,Mai ko na tig baribhi yung tinanom ta nag ulan man.
+s0813,It rained a little this morning.,Nag uran ning diit kaba'gong aga.,Nag ulan ning diit subagong aga.
+s0814,It rained for an hour.,Sarong oras na nag uran.,Sarong oras na nag ulan.
+s0816,It rained for the whole afternoon.,Nag uran buong maghapon.,Nag ulan buong maghapon.
+s0817,It rained for the whole day.,Nag uran buong ardaw.,Nag ulan buong aldaw.
+s0818,It rained all morning.,Nag uran buong aga.,Nag ulan buong aga.
+s0819,It rained since dawn.,Nag uran poon pagkaaga.,Nag ulan poon pagkaaga.
+s0820,It rained until midnight.,Nag uran hanggang matangang ga'bi.,Nag ulan hanggang matangang banggi.
+s0824,It has not rained for a few days.,Pilang ardaw nang mai ga uran.,Pilang aldaw nang mai ga ulan.
+s0825,It has not rained since last week.,Mai pa nag uran poon pa kaso nakaaging semana.,Mai pa nag ulan poon pa kaso nakaaging semana.
+s0827,It has been raining on and off since yesterday.,Pawara-wara ang uran poon pa kaso hapon.,Pawala-wala ang ulan poon pa kaso hapon.
+s0828,It has been raining since last night.,Gauuran pa poon kaso banggi.,Gauulan pa poon kaso banggi.
+s0830,It has been cloudy since morning.,Maulap kaba'gong aga.,Maulap subago pang aga.
+s0832,It has been windy all day.,Mahanginon buong ardaw.,Mahanginon buong aldaw.
+s0833,It has been humid all week.,Maaringahoton buong semana.,Maaringahoton ang buong semana.
+s0834,It has been very hot these past few days.,Pagka ininit nintong mga naka aging ardaw.,Mainiton nintong mga nakaaging aldaw.
+s0835,It has been very rainy these past few days.,Pagka inuran nintong mga nakaaging ardaw.,Maulanon nintong mga nakaaging aldaw.
+s0836,It has been windy these past few days.,Mahanginon nintong mga nakaaging ardaw.,Mahanginon nintong mga nakaaging aldaw.
+s0839,"It has been a long, hot day.",Harawig na mainit na ardaw.,Halawig na mainit na aldaw.
+s0840,It is around thirty degrees today.,Mga trente na grado ngonyan.,Mga trente na grado ngonyan.
+s0841,It is about thirty-two degrees at noon.,Mga trenta-idos na grado pag udto.,Mga trenta-idos na grado pag udto.
+s0842,It is about twenty-eight degrees right now.,Mga baynte-otso na grado ngonyan.,Mga baynte-otso na grado ngonyan.
+s0843,It is about twenty-six degrees in the morning.,Mga baynte-isais na grado pag aga.,Mga baynte-isais na grado pag aga.
+s0844,It is thirty-four degrees in the afternoon.,Trenta-ikwatro ang grado ning init pag hapon.,Trenta-ikwatro ang grado ning init pag hapon.
+s0845,It is hotter at noon than in the morning.,Mas mainit pagka udto kaysa pagka aga.,Mas mainit pag udto kaysa aga.
+s0847,It is cooler in the evening than in the afternoon.,Mas maripot sa ga'bi kaysa sa hapon.,Mas malipot pag banggi kaysa pag hapon.
+s0850,It is cooler under the trees.,Mas maripot sa ilarom ning puno.,Mas malipot sa ilalom ning kahoy.
+s0851,It is cooler inside the church.,Mas maripot sa loog ning simabahan.,Mas malipot sa loog ning simbahan.
+s0852,It is cooler at night.,Mas maripot sa ga'bi.,mas malipot pag banggi.
+s0853,It is warm even at night.,Mainit init maski ga'bi.,Mainit maski banggi na.
+s0854,It is hot and sticky.,Mainit tapos malagkit.,Mainit buda malagkit.
+s0855,It is hot and the air is still.,Mainit buda maing hangin.,Mainit buda mai ning hangin.
+s0856,It is hot and there is no wind.,Mainit buda maski ang hangin.,Mainit buda maing hangin.
+s0857,It is hot and cloudy.,Mainit buda maulap.,Mainit buda ma ulap.
+s0858,It is hot and humid today.,Mainit buda maaringahot ninto.,Mainit buda maaringahot ngonyan.
+s0859,It is hot and sunny today.,Mainit buda maardaw ninto.,Mainit buda maaldaw ngonyan na aldaw.
+s0860,It is hot and dry today.,Maulap buda dugang ninto.,Mainit buda dugag ngonyan.
+s0861,It is cloudy and humid.,Maulap buda maaringahot.,Ma ulap buda maaringahot.
+s0862,It is cloudy and cool.,Maulat buda malipot.,Ma ulap buda malipot.
+s0865,It is cloudy and windy.,Maulap buda mahangin.,Ma ulap buda mahangin.
+s0866,It is sunny and windy.,Mainit buda mahangin.,Mainit buda mahangin.
+s0867,It is sunny but windy.,Mainit pero mahangin.,Mainit pero mahangin.
+s0868,It is sunny with a few clouds.,Mainit na ikan kadigi na ulap.,Mainit na ikan diit na ulap.
+s0873,It is raining but the sun is out.,Gauuran pero naka luwas yung ardaw.,Gaulan pero ga init.
+s0874,It is drizzling and cool.,Gatagisti buda malipot.,Ga tagisti buda malipot.
+s0875,It is windy and cloudy.,Mahangin buda maulap.,Mahangin tapos ma ulap.
+s0876,It is gloomy and wet.,Marumrom buda labo.,Malumlom tapos lupa.
+s0877,It is dark and cloudy.,Madurom buda maulap.,Madulom buda maulap.
+s0878,It is dark and rainy.,Madurom buda mauranon.,Madulom buda ga ulan.
+s0879,It is muddy and wet.,Malupak buda labo.,Malapok buda labo.
+s0881,"It was sunny in the morning, then it became cloudy.",Mainit pagkaaga tapos naging maulap.,"Mainit subagong aga, tapos naging maulap."
+s0883,"It was hot in the morning, then it rained in the afternoon.",Mainit pagkaaga tapos nag uran pagka hapon.,"Mainit subagong aga, tapos nag ulan naman ning hapon."
+s0884,It was raining when I left the house.,Gauuran pagahari ko sa baray.,Ga ulan ning magahari ako sa balay.
+s0886,It was already raining when we got home.,Ga uran na pagparibod mi sa baray.,Nag ulan na ning makaparibod kami.
+s0888,It started to rain when I was hanging the clothes.,Nag sugna yung uran habang ga sabray ako ning mga bado.,Nagpoon mag ulan habang gasablay ako ning mga bado.
+s0889,It started to drizzle while we were walking.,Nag sugna yung tagisti habang ga panaw kami.,Nagpoon magtagisti habang galakaw kami.
+s0890,It suddenly became cloudy.,Biglang naging maulap.,Biglang naging maulap.
+s0891,It suddenly became dark.,Biglang naging madurom.,Biglang nagdulom.
+s0892,It suddenly became windy.,Biglang naging mahangin.,Biglang kuminusog ang hangin.
+s0893,It suddenly poured.,Biglang nagburos.,Biglang nagbuhos ang ulan.
+s0894,It will probably rain later.,Malamang mauran aban-aban.,Malamang maulan yan aban-aban.
+s0897,It will probably be cloudy tomorrow.,Malamang maulap saaga.,Malamang maulap yan saaga.
+s0898,It will probably rain tomorrow night.,Malamang mauran sa agang ga'bi.,Malamang maulan yan sa agang banggi.
+s0899,It will probably be windy tonight.,Malamang mahanginon nintong ga'bi.,Malamang mahangin yan aban-aban na banggi.
+s0900,It might clear up by afternoon.,Baad mag gayon ang panahon pagkahapon.,Baad mag gayon ang panahon pag abot ning hapon.
+s0901,It might get cloudy later.,Baad maulap aban-aban.,Baad maulap aban-aban.
+s0902,It might get windy later.,Baad mahangin aban-aban.,Baad mahangain aban-aban.
+s0904,It might rain tonight.,Baad mag uran nintong ga'bi.,Baad mag ulan aban-aban na banggi.
+s0905,It may rain on and off tomorrow.,Baad mag taga uran-uran saaga.,Baad magtaga ulan-ulan saaga.
+s0906,It looks like it will be a hot day.,Baga magiging mainit ninto.,Baging magiging mainit ang aldaw nato.
+s0907,It looks like the sun will come out.,Baga maluwas ninto ang ardaw.,Baging maluwas na ang aldaw.
+s0908,It looks like the rain is going away.,Baga maharayo yung ulan.,Baging paharayo na ang alan.
+s0909,It looks like it will be cloudy all day.,Baga magiging maulapon buong ardaw.,Baging madudulom buong aldaw.
+s0911,It looks like a storm is forming.,Baga nabubuo na yung bagyo.,Baging ikan ning gabuong bagyo.
+s0912,It feels like it will rain soon.,Baga madari nang mag uran.,Baging maulan na.
+s0915,It feels like rain.,Baga uran.,Baging ulan.
+s0916,It feels humid today.,Baga maaringahoton nintong ardaw.,Baging ma aringahot ngonyan.
+s0917,It smells like rain.,Baga hangop uran.,Baging hangop ulan.
+s0918,It smells like the rain is coming.,Maabot na yung uran.,Hangop ma ulan na.
+s0919,It sounds like thunder.,Baga tunog linti.,Baging linti.
+s0920,It sounds like the wind is getting stronger.,Baga makusog na ning grabe yung hangin.,Baging ang hangin makusog ning grabe.
+s0921,I can smell the rain.,Nahahangop ko yung uran.,Nahahangop ko ang ulan.
+s0922,I can feel the rain coming.,"Namamati ko, mauran na.",Namamati ko ang pahalaning ulanon.
+s0923,I can feel the wind getting stronger.,"Namamati ko, gakusog na yung hangin.",Namamati ko ang hangin na gakusog.
+s0924,I can see dark clouds over the sea.,Nakikita ko yung madurom na ulap sa itaas ning dagat.,Nahihihling ko ang madulom na ulap sa ibabaw ning dagat.
+s0927,I can hear thunder in the distance.,Nadudungog ko yung linti maski harayo.,Naiinyog ko ang linti maski sa halayo.
+s0928,I can hear the rain on the roof.,Nadudungog ko yung uran sa bubong.,Naiinyog ko ang ulan sa atop.
+s0929,I can hear the waves from here.,Nadudungog ko yung alon hari dito.,Naiinyog ko ang lungso dito.
+s0930,I can see the sun through the clouds.,Nakikita ko yung ardaw sa mga ulap.,Nahihiling ko ang aldaw salikod ning mga ulap.
+s0932,I saw a rainbow this afternoon.,Nakakita ako ning rainbow nintong hapon.,Nahiling ko ang kilat sa itaas ning dagat.
+s0933,I saw lightning over the sea.,Nakakita ako ning kilat sa ibabaw ning dagat.,Nahiling kong nag kidlat sa ibabaw ning dagat.
+s0934,I saw dark clouds this morning.,Nakakita ako ning madurom na ulap nintong aga.,Nahiling kong nang dudulom ang ulap subag-ong aga.
+s0937,I heard the thunder last night.,Nadungong ko yung linti kaso nakaaging ga'bi.,Nainyog ko ang linti kaso sarong banggi.
+s0939,I heard on the radio that it will rain tomorrow.,Nadungong ko sa radyo na mauran saaga.,Nainyog ko sa radyo na mulan saaga.
+s0940,I heard that it will be hot this week.,Nadungong ko na magiging mainit nintong semana.,Nainyog ko na magiging mainit ngonyan na semana.
+s0941,I heard that the sea is rough today.,Nadungong kong maalon ang dagat nintong ardaw.,Nainyog ko na malungso ang dagat ngonyan.
+s0942,I heard that it rained hard in the next barangay.,Nadungong kong nag uran ning kusog sa kaibong na barangay.,Nadungog ko na makusog ang ulan sa kaibong na barangay.
+s0944,I woke up early because of the heat.,Nagimata akong agap dahil sa init.,Nagmata akong agap dahil sa init.
+s0948,I went home early because of the rain.,Nagparibod akong agap ta ga uran.,Nagparibod akong agap ta ga ulan.
+s0950,I stayed home because of the rain.,Nagtunong muna ako sa baray ta mauran.,Nag tunong muna ako sa balay ta maulan.
+s0951,I stayed home because it was too hot.,Nagtunong muna ako sa baray ta kaininit.,Nagtunong muna ako sa balay ta pagka ininit.
+s0952,I stayed indoors the whole day.,Nagtunong ako sa loog ning baray buong ardaw.,Nagtunong ako sa loog ning balay buong aldaw.
+s0955,I walked home in the rain.,Nagpanaw ako paparibod na ga uran.,Naglakaw ako paparibod na ga ulan.
+s0956,I ran to get out of the rain.,Nagbuag para mai mauranan.,Nag buag para mai maulanan.
+s0957,I got caught in the rain on my way home.,Naabutan ako ning uran paparibod.,Naabutan ako ning ulan paparibod.
+s0958,I got wet because I forgot my umbrella.,Nalabo ako ta nalimutan ko yung akong payong.,Nalabo ako ta nalingawan ko ang akong payong.
+s0959,I got dizzy from the heat.,Naribong ako sa init.,Nalibong ako sa init.
+s0960,I got tired from walking in the sun.,Napagar ako ning panaw sa ardaw.,Napagal ako ning lakaw sa aldaw.
+s0961,I got a headache from the heat.,Nagka ikan ako ning hapdos uro sa init.,Nagka ikan ako ning kulog payo sa init.
+s0962,I got a cold from the rain.,Nagka ikan ako ning si'pon sa uran.,Nagka ikan ako ning sip-on sa ulan.
+s0964,I like the sound of the rain at night.,Gusto ko yung tunog ning uran pag ga'bi.,Gustto ko ang tuong ning ulan pag banggi.
+s0966,I like sunny days because the clothes dry fast.,Gusto ko yung maardawon ta naka dugang dagos ning bado.,Gusto ko ang mainiton ta naka dugang dagos ning bado.
+s0967,I like the breeze in the afternoon.,Gusto ko yung hangin pag hapon.,Gusto ko ang hangin pag hapon.
+s0968,I don't like the humid weather.,Dili ko ning maaringahot na panahon.,Habo ko ang maaringahot na panahon.
+s0969,I don't like it when it rains all day.,Dili kong arog nintong ga uran mag hapon.,Habo kong alog nintong ga ulan mag hapon.
+s0971,I can't stand the heat today.,Mai ko kaya ang init nintong ardaw.,Mai ko kaya ang init ngonyan.
+s0972,I can't go out because of the heat.,Mai ako naka luwas dahil sa init.,Mai ako naka luwas dahil sa init.
+s0973,I can't hang the clothes because of the rain.,Mai ako nakasabray ning mga bado dahil sa uran.,Mai ko nasasablay and mga bado dahil sa ulan.
+s0974,I can't dry the fish because of the clouds.,Mai ko napapadugang yung isda ta maulap.,Mai ko napapadugang ang sila ta maulap.
+s0976,I need to take in the clothes.,Kaipo kong iloog yung nga bado.,Kaipo kong iloog ang mga bado.
+s0977,I need to cover the rice.,Kaipo kong takpuran yung humay.,Kaipo kong tagpulan and maluto.
+s0978,I need to close the windows.,Kaipo kong isardo yung mga bintana.,Kaipo komg isarado ang mga bintana.
+s0979,I need to wash the clothes before the rain comes.,Kaipo kong labahan yung mga bado mag uran.,Kaipo kong labahan ang mga bado bago mag ulan.
+s0981,I need a hat for the sun.,Kaipo ko ning karo para sa ardaw.,Kaipo ko ning kalo para sa aldaw.
+s0982,I need to rest from the heat.,Kaipo kong magpahingaro hari sa init.,Kaipo kong magpahingalo sa init.
+s0984,"I want to go out, but it is raining.",Gusto kong magluwas kaso ga uuran.,Gusto kong mag luwas kaso gauulan.
+s0985,I want to stay home because it is cool.,Gusto kong dito sana sa baray ta malipot.,Gusto ko dito sana sa balay ta malipot.
+s0986,I want to sleep because of the rain.,Gusto kong magkaturog dahil sa uran.,Gusto kong magkatulog dahil sa ulan
+s0987,I want to go swimming because it is so hot.,Gusto kong mag langoy dahil kaininit.,Gusto kong mag langoy ta kaininit.
+s0988,I want the rain to stop.,Gusto kong magtunong na ang uran.,Gusto ko mag tunong na ang ulan.
+s0989,I want the sun to come out.,gusto kong magluwas na ang ardaw.,Gusto kong mag luwas ang aldaw.
+s0990,I wish it would rain.,Sana mag uran.,Sana mag ulan.
+s0991,I wish it were cooler.,Sana mas maripot.,Sana mas malipot.
+s0993,I hope the weather is good on our day off.,Sana magayon yung panahon sa ardaw ning atong pahingaro.,Sana magayon ang panahon sa aldaw ning atong pahingalo.
+s0994,I hope the sun comes out this afternoon.,Sana magluwas yung ardaw nintong hapon.,Sana mag luwas ang aldaw ngonyan na hapon.
+s0995,I hope it won't be too hot tomorrow.,Sana bukong pagka ininit saaga.,Sana bukong pagkaininit saaga.
+s0996,I hope it won't be windy tonight.,Sana bukong mahangin nintong ga'bi.,Sana bukong ma hangin nintong banggi.
+s0997,I hope the rain stops before dark.,Sana maghuraw na bago mag durom.,Sana mag hulaw na bago mag dulom.
+s0998,We are waiting for the rain to stop.,Mahurat kita na magtunong yung uran.,Mahulat kita na mag tunong ang ulan.
+s0999,We are sitting outside because of the breeze.,Maurontad kita sa luwas ta mahangin.,Ma tulukaw kita sa luwas ta mahangin.
+s1000,We are staying inside because of the heat.,Uya sana kita sa loog ta mainit.,Uya sana kita sa loog ta mainit.
+s1004,The typhoon hit our island last night.,Tinamaan ning bagyo yung isla namo kaga'bi.,Tinamaan ning bagyo ang isla namo kaso banggi.
+s1005,We are under signal number two.,Signal number two kami ngonyan.,Signal number two kami ngonyan.
+s1006,The signal was raised to number three.,Tinaas na sa signal number three.,Tinaas na sa signal number three.
+s1008,The typhoon changed direction.,Nagba'go ning direksyon yung bagyo.,Nagbag-o ning direksyon ang bagyo.
+s1009,The typhoon is expected to make landfall tonight.,Yaasahang maabot yung bagyo sa lupa nintong ga'bi.,Yaasahan na maabot ang bagyo sa lupa ngonyan na banggi.
+s1010,The eye of the typhoon is passing over us.,Maagi yong mata ning bagyo sa ibabaw nato.,Maagi ang mata ning bagyo sa ibabaw nato.
+s1011,The typhoon is stronger than the last one.,Mas makusog yung bagyo ngonyan kaysa kaso nakaaging bagyo.,Mas makusog ang bagyo ngoyan kaysa kaso nakaaging bagyo.
+s1012,This typhoon is weaker than we expected.,Mas maluya yung bagyo kaysa sa yaasahan ta.,Mas maluya ang bagyo kaysa sa yaasahan ta.
+s1013,The storm surge is dangerous.,Delikado yung pagtaas ning dagat.,Delikado ang pagtaas ning dagat.
+s1014,"Move away from the shore, the waves are high.","Maghalayo ka sa baybayon, harangkaw yong lungso.","Maghalayo ka sa baybayon, halangkaw ang lungso."
+s1015,We prepared food and water for the typhoon.,Nag andam kami ning pagkaon buda tubig para sa bagyo.,Nag andam kami ning pagkaon buda tubig para sa bagyo.
+s1016,We tied the roof down with rope.,Tinalian namo ning lubid yung bubong.,Tinalian namo ning lubid ang atop.
+s1018,We nailed boards over the windows.,Pinakuan namo ning tabla yung mga bintana.,Pinakuan namo ning tabla ang mga bintana.
+s1019,We charged our phones before the storm.,Tig charge namo yung mga cellphone namo bago mag bagyo.,Tig charge namo ang mga cellphone namo bago mag bagyo.
+s1020,We bought candles and flashlights.,Nagbakar kami ning kandila buda flashlight.,Nagbakal kami ning kandila buda flashlight.
+s1021,We bought canned goods and noodles.,Nagbakar kami ning de-lata buda pansit.,Nagbakal kami ning de-lata buda pansit.
+s1022,The store ran out of candles.,Naubos yung kandila sa tindahan.,Naubos ang kandila sa tindahan.
+s1023,The power went out because of the wind.,Napartok yung kuryente dahil sa hangin.,Napaltok ang kuryente dahil sa hangin.
+s1024,The power is out again.,Maing kuryente utro.,Maing kuryente utro.
+s1025,The electricity came back.,Nagbalik na yung kuryente.,Nagbalik na ang kuryente.
+s1026,There has been no electricity for two days.,Duwang ardaw nang maing kuryente.,Duwang aldaw nang maing kuryente.
+s1027,We used candles last night.,Naggamit kami ning kandila kaga'bi.,Naggamit kami ning kandila kaso banggi.
+s1028,It is dark because there is no electricity.,Madurom ta maing kuryente.,Madulom ta maing kuryente.
+s1030,I can't charge my phone because there is no power.,Mai ko nacha-charge yung cellphone ko ta maing kuryente.,Mai ko nacha-charge ang cellphone ko ta maing kuryente.
+s1031,The trees fell on the road.,Nagtumba yung mga kahoy sa tinampo.,Nagtumba ang mga kahoy sa tinampo.
+s1033,The wind blew the roof off.,Tinarbo ning hangin yung bubong.,Tinalbo ning hangin ang atop.
+s1034,Our house was not damaged.,Mai nauyag yung baray namo.,Mai nauyag ang balay namo.
+s1035,Our house was damaged by the typhoon.,Nauyag yung baray namo ning bagyo.,Nauyag ang balay namo ning bagyo.
+s1037,The bridge was washed out by the flood.,Nauyag ning baha yung tulay.,Naauyag ning baha ang tulay.
+s1038,The road is blocked by fallen trees.,Natakpuran ning natumbang kahoy yung tinampo.,Natakpan ning natumbang kahoy ang tinampo.
+s1039,The road is closed because of a landslide.,Sarado yung tinampo dahil sa tilis.,Sarado ang tinampo dahil sa tilis.
+s1040,A landslide happened in the mountain.,Nagka tilis sa bakurod.,Nagka tilis sa bakulod.
+s1044,Many people are in the evacuation center.,Dakor na tawo yung asa evacuation center.,Dakol na tawo ang asa evacuation center.
+s1045,The evacuation center is crowded.,Kadinakor ning tawo sa evacuation center.,Kadinakol ning tawo sa evacuation center.
+s1048,The rescue team arrived at noon.,Nag abot yung rescue team pag udto.,Nag abot ang rescue team pag udto.
+s1049,They brought relief goods.,Nagdara sinda ning relief goods.,Nagdala sinda ning relief goods.
+s1051,Thank you for the help after the typhoon.,Salamat sa tabang pagkatapos ning bagyo.,Salamat sa tabang pagkatapos ning bagyo.
+s1052,We are cleaning up after the typhoon.,Gaglimplya kami pagkatapos ning bagyo.,Galimpya kami pagkatapos ning bagyo.
+s1053,We are fixing the roof after the storm.,Yaayos namo yung bubong pagkatapos ning bagyo.,Yaayos namo ang atop pagkatapos ning bagyo.
+s1054,The mud is thick after the flood.,Mahi'bog yung lupak pagkatapos ning baha.,Dakol ang lapok pagkatapos ning baha.
+s1055,The flood left a lot of mud in the house.,Dakor ning binayaang lupak sa baray yung baha.,Dakol ninghinubonna lapok sa balay ang baha.
+s1056,Our rice and abaca were destroyed by the typhoon.,Nauyag ning bagyo yung palay buda abaka namo.,Nauyag ning bagyo ang bagas buda abaka namo.
+s1057,The typhoon destroyed our crops.,Nauyag ning bagyo yung tinanom namo.,Nauyag ning bagyo ang tinanom namo.
+s1058,The typhoon knocked down the abaca.,Natumba ning bagyo yung mga abaka.,Natumba ning bagyo ang mga abaka.
+s1060,Our boat was damaged by the waves.,Nauyag ning alon yung bangka namo.,Nauyag ning lungso ang bangka namo.
+s1061,"Thank God, nobody was hurt.","Salamat sa Diyos, maing nakurgan.","Salamat sa Diyos, maing nasaktan."
+s1062,"Thank God, we are all safe.","Salamat sa Diyos, ligtas kita gabos.","Salamat sa Diyos, ligtas kita gabos."
+s1063,The storm was scary last night.,Katatakot yung bagyo kaga'bi.,Katatakot ang bagyo kaso banggi.
+s1064,We could not sleep during the storm.,Mai kami nangangaturog habang gabagyo.,Mai kami nakakatulog habang gabagyo.
+s1065,We stayed together in one room during the storm.,Nagtipon kami sa sarong kwarto habang gabagyo.,Nagtipon kami sa sarong kwarto habang gabagyo.
+s1067,The storm passed quickly.,Madaring nakaagi yung bagyo.,Apuradong nakaagi ang bagyo.
+s1068,The storm lasted for two days.,Duwang ardaw nag bagyo.,Duwang aldaw nag bagyo.
+s1069,The storm is over.,Tapos na yung bagyo.,Tapos na ang bagyo.
+s1070,The sky is clear after the typhoon.,Mariwanag yung langit pagkatapos ning bagyo.,Maliwanag ang langit pagkatapos ning bagyo.
+s1071,It is the rainy season now.,Panahon na ning uran ngonyan.,Panahon na ning ulan ngonyan.
+s1072,It is the dry season now.,Panahon na ning tag-init ngonyan.,Panahon na ning tag-init ngonyan.
+s1073,The dry season is coming.,Maabot na yung tag-init.,Maabot na ang tag-init.
+s1074,The rainy season will start soon.,Mapoon na yung tag-uran.,Mapoon na aban-aban ang tag-ulan.
+s1075,The cold wind of December has arrived.,Nag abot na yung maripot na hangin ning Disyembre.,Nag abot na ang malipot na hangin ning Disyembre.
+s1076,It is cold in the morning because Christmas is near.,Malipot pag aga ta harani na yung Pasko.,Malipot pag aga ta halani na ang Pasko.
+s1078,It rained on Christmas Eve.,Nag uran ning Noche Buena.,Nag ulan ning Noche Buena.
+s1079,It is very hot in April and May.,Mainiton pag Abril buda Mayo.,Mainiton pag Abril buda Mayo.
+s1080,The hottest months are April and May.,Yung pinaka mainit na bulan Abril buda Mayo.,Ang pinaka mainit na bulan Abril buda Mayo.
+s1081,The typhoon season starts in June.,Mapoon yung panahon ning bagyo pag Hunyo.,Gapoon ang panahon ning bagyo pag Hunyo.
+s1082,There are many typhoons in October and November.,Kadinakor ning bagyo pag Oktubre buda Nobyembre.,Kadinakol ning bagyo pag Oktubre buda Nobyembre.
+s1083,It rains a lot from September to December.,Kadinakor ning uran pag Setyembre hanggang Disyembre.,Kadinakol ning ulan pag Setyembre hanggang Disyembre.
+s1084,The northeast wind brings cold air.,Yung amihan gadara ning malipot na hangin.,Ang amihan yadala ning malipot na hangin.
+s1085,The amihan season has started.,Nagpoon na yung panahon ning amihan.,Nagpoon na ang panahon ning amihan.
+s1086,The summer is longer this year.,Mas harawig yung tag-init nintong taon.,Mas halawig ang tag-init ngonyan na taon.
+s1088,The seasons are changing.,Gaba'go na yung mga panahon.,Gabag-o na ang mga panahon.
+s1089,"The climate is changing, my grandfather says.","Gaba'go na yung klima, taramon ni lolo.","Gabag-o na ang klima, sabi ni Lolo."
+s1091,January is cold and rainy.,Malipot buda mauranon pag Enero.,Malipot buda maulanon pag Enero.
+s1092,February is usually cool.,Madalas malipot pag Pebrero.,Madalas malipot pag Pebrero.
+s1095,The school year starts in the rainy season.,Mapoon yung klase pag tag-uran.,Gapoon ang klase pag tag-ulan.
+s1096,Let's make hot ginger tea.,Maluto kita ning mainit na salabat.,Maluto kita ning mainit na salabat.
+s1098,Let's cook hot rice porridge.,Maluto kita ning mainit na lugaw.,Maluto kita ning mainit na lugaw.
+s1099,Rice porridge is good in the rain.,Mad-ayad yung lugaw pag gauuran.,Maayad ang lugaw pag gaulan.
+s1101,"The rice is cold, let's heat it up.","Maripot na yung humay, initon ta.","Malipot na ang maluto, initon ta."
+s1102,Let's cook fish soup because it is cold.,Maluto kita ning sinabawan na sira ta maripot.,Mgluto kita ning sinabawan na sila ta malipot.
+s1103,We ate dried fish because it rained.,Nagkaon kami ning tuyo ta nag uran.,Nagkaon kami ning tuyo ta nag ulan.
+s1104,Let's make a hot cup of chocolate.,Maluto kita ning mainit na tsokolate.,Magluto kita ning mainit na tsokolate.
+s1107,Let's have snacks while waiting for the rain to stop.,Mameryenda kita habang gahurat na magtunong yung uran.,Mameryenda kita habang gahulat na maghulaw ang ulan.
+s1109,We ate boiled camote because the rain did not stop.,Nagkaon kami ning linuto na camote ta mai gatunong yung uran.,Nagkaon kami ning linuto na camote ta mai naghulaw ang ulan.
+s1112,Laing is perfect for a rainy day.,Perpekto yung laing sa mauran na ardaw.,Perpekto ang laing sa maulan na aldaw.
+s1113,Spicy food is not good when it is hot.,Bukong masiram yung maharat na pagkaon pag mainit.,Bukong maayad ang maanghang na pagkaon pag mainit.
+s1115,The water is cold because of the ice.,Maripot yung tubig ta ikan yelo.,Malipot ang tubig ta ikan yelo.
+s1116,The soup got cold because of the wind.,Nagripot yung sabaw dahil sa hangin.,Naglipot ang sabaw dahil sa hangin.
+s1118,Don't eat the food left outside in the heat.,Mai mgkamaon ning pagkaon na nabayaan sa init.,Mai magkaon ning pagkaon na nabayaan sa init.
+s1120,The bread is soft because of the humidity.,Malumoy yung tinapay dahil sa kainaringahot.,Malumoy ang tinapay dahil sa kainaringahot.
+s1121,The matches are wet and won't light.,Labo yung mga posporo kaya mai gasindi.,Labo ang mga posporo kaya mai gasindi.
+s1122,I have a cough and a cold.,Ikan akong ubo buda si'pon.,Ikan akong ubo buda sip-on.
+s1124,My nose is running because of the cold.,Gatuluro yung si'pon ko dahil sa ripot.,Gatulo ang sipon ko dahil sa lipot.
+s1125,My head hurts because of the sun.,Gakurog yung uro ko dahil sa ardaw.,Gakulog ang payo ko dahil sa aldaw.
+s1126,My body aches because of the rain.,Gakurog yung ginhawa ko dahil sa uran.,Gakulog ang ginhawa ko dahil sa ulan.
+s1127,My whole body is cold.,Maripot yung bilog na ginhawa ko.,Malipot ang buong ginhawa ko.
+s1128,I am shivering from the cold.,Natarakigan ako sa ripot.,Yatalakigan ako sa lipot.
+s1129,I took medicine for my fever.,Nag inom ako ning bulong sa lagnat.,Nag inom ako ning bulong sa lagnat.
+s1130,You should rest because you have a fever.,Magpahingaro ka ta ikan kang lagnat.,Magpahingalo ka ta ikan kang lagnat.
+s1131,The doctor said to stay out of the rain.,Taramon ning doktor na mai magpa uran.,Sabi ning doktor na mai magpa ulan.
+s1133,Don't go out if you have a cold.,Mai magluwas pag ikan kang si'pon.,Mai magluwas pag ikan kang sip-on.
+s1135,Many children are sick because of the weather.,Dakor na mga bata yung hinagnaw dahil sa panahon.,Dakol na mga bata ang nagkahilang dahil sa panahon.
+s1136,I got dehydrated in the heat.,Nadehydrate ako sa init.,Nadehydrate ako sa init.
+s1138,My eyes hurt from the bright sun.,Gakurog yung mata ko sa liwanag ning ardaw.,Gakulog ang mata ko sa liwanag ning aldaw.
+s1139,"I need sunglasses, the sun is too bright.",Kaipo ko ning sunglasses ta kaniliwanag ning ardaw.,Kaipo ko ning sunglasses ta kaniliwanag ning aldaw.
+s1143,My hair is still wet.,Labo pa yung buhok ko.,Labo pa ang buhok ko.
+s1144,My shoes are soaked.,Labo yung sapatos ko.,Labo ang sapatos ko.
+s1146,I slipped on the wet floor.,Nadahinlas ako sa labong sarog.,Nadahimlas ako sa labong salog.
+s1148,The yard is full of fallen leaves.,Puno ning nataka na dahon yung surungan.,Puno ning natakang dahon ang sulongan.
+s1149,Please sweep the water out of the house.,Sighidan yung tubig sa luwas ning baray.,Pakisighidan ang tubig sa luwas ning balay.
+s1150,"Mop the floor, it is wet.","Punasan mo yung sarog, labo.","Punasan mo ang salog, labo."
+s1151,Clean the gutter before the rain comes.,Limpyahan yung kanal bago mag uran.,Limpyahan ang kari bago mag ulan.
+s1152,The gutter is clogged.,Barado yung kanal.,Barado ang kari.
+s1154,Fix the hole in the roof.,Ayuson yung butas sa bubong.,Ayusin ang buho sa atop.
+s1155,The roof needs to be fixed before the typhoon.,Kaipong ayuson yung bubong bago mag bagyo.,Kaipong ayuson ang atop bago mag bagyo.
+s1157,The walls are damp.,Labo yung dingding.,Labo ang dingding.
+s1159,The door is stuck because the wood is wet.,Na-stuck yung purtahan dahil labo yung kahoy.,Na-stuck ang purtahan dahil labo ang kahoy.
+s1161,The wooden bench is damp from the night air.,Labo yung kahoy na bangko sa hangin ning ga'bi.,Labo ang kahoy na bangko sa hangin ning banggi.
+s1162,The mirror is foggy because of the humidity.,Ikan ning singaw yung salamin dahil sa aringahot.,Ikan ning singaw ang salming dahil sa kainaringahot.
+s1163,The house smells damp.,Hangop kulob yung baray.,Hangop kulob ang balay.
+s1165,Put the chairs inside before the rain.,Iloog yung mga tukawan bago mag uran.,Iloog ang mga tukawan bago mag ulan.
+s1167,We have enough rainwater.,Igo na yung tubig uran namo.,Igo na ang tubig ulan namo.
+s1169,There is no water in the faucet.,Maing tubig yung gripo.,Maing tubig sa gripo.
+s1170,We fetched water from the well.,Nagkuha kami ning tubig sa balon.,Nagkuha kami ning tubig sa balon.
+s1171,We use a generator because there is no electricity.,Naggamit kami ning generator ta maing kuryente.,Naggamit kami ning generator ta maing kuryente.
+s1172,The generator is noisy.,Maribok yung generator.,Malibok ang generator.
+s1174,The refrigerator is not cold because there is no electricity.,Bukong malipot yung ref ta maing kuryente.,Mai malipot ang ref ta maing kuryente.
+s1175,The lamp went out because of the wind.,Naparong yung lampara dahil sa hangin.,Napalong ang lampara dahil sa hangin.
+s1179,The mayor suspended classes.,Isinuspende ning mayor yung klase.,Isinuspende ning mayor ang klase.
+s1180,Is there school tomorrow?,Ikan bang klase saaga?,Ikan bang klase saaga?
+s1181,There is no school tomorrow.,Maing klase saaga.,Maing klase saaga.
+s1182,The students will study at home.,Sa baray maadar yung mga estudyante.,Sa balay maadal ang mga estudyante.
+s1184,The teacher was late because of the flood.,Late yung maestra dahil sa baha.,Late ang maestra dahil sa baha.
+s1186,The bridge is closed because the water is high.,Sarado yung tulay ta halangkaw yung tubig.,Sarado ang tulay ta halangkaw ang tubig.
+s1188,The boat to Tabaco was cancelled.,Kinansel yung bangka pa Tabaco.,Kinansel ang bangka pa Tabaco.
+s1191,The passengers are waiting at the port.,Gahurat yung mga pasahero sa pier.,Gahulat ang mga pasahero sa pier.
+s1192,The port is closed because of the strong waves.,Sarado yung pier dahil sa makusog na alon.,Sarado ang pier dahil sa makusog na lungso.
+s1194,The jeepney is full because of the rain.,Puno yung jeep dahil sa uran.,Puno ang jeep dahil sa ulan.
+s1195,The trip took longer because of the flood.,Mas awat yung biyahe dahil sa baha.,Mas awat ang biyahe dahil sa baha.
+s1196,"The road is slippery, so the driver is careful.",Mahanlas yung tinampo kaya gaingat yung drayber.,Mahanlas ang tinampo kaya gaingat ang drayber.
+s1197,The motorcycle slipped on the wet road.,Nadahinlas yung motor sa labong tinampo.,Nadahinlas ang motor sa labong tinampo.
+s1198,I wear a raincoat when riding a motorcycle.,Nagsu'rot ako ning kapote pag gasakay ning motor.,Nagsul-ot ako ning kapote pag gasakay ning motor.
+s1199,I am late for work because of the rain.,Late ako sa trabaho dahil sa uran.,Late ako sa trabaho dahil sa ulan.
+s1200,We couldn't work today because of the typhoon.,Mai kami nakatrabaho ngonyan dahil sa bagyo.,Mai kami nakatrabaho ngonyan dahil sa bagyo.
+s1203,Working under the sun is tiring.,Mapagar yung magtrabaho sa ardaw.,Mapagal ang magtrabaho sa aldaw.
+s1205,The workers are soaked from the rain.,Labo yung mga trabahador sa uran.,Labo ang mga trabahador sa ulan.
+s1206,I will go to work even if it rains.,Mapunta ako sa trabaho maski mag uran.,Mapunta ako sa trabaho maski mag ulan.
+s1207,I will not go to work because the road is flooded.,Mai ako mapunta sa trabaho ta yabaha yung tinampo.,Mai ako mapunta sa trabaho ta yabaha ang tinampo.
+s1208,I am wearing a jacket because the office is cold.,Nagsu'rot ako ning jacket ta malipot sa opisina.,Nagsul-ot ako ning jacket ta malipot sa opisina.
+s1209,The aircon is too cold.,Kaniripot ning aircon.,Kalipot ning aircon.
+s1210,"Turn off the aircon, it is already cool.",Parungon yung aircon ta malipot na.,Palungon ang aircon ta malipot na.
+s1214,The waves are crashing on the rocks.,Gadagubdob yung alon sa mga bato.,Gatapok ang lungso sa mga bato.
+s1217,The water is very clear this morning.,Pagka linaw ning tubig nintong aga.,Kanilinaw ning tubig ngonyan na aga.
+s1218,The fishermen are mending their nets.,Yaayos ning mga paradagat yung lambat.,Yaayos ning mga parasila ang sakilang hikot.
+s1219,The fishermen caught a lot of fish today.,Kadinakor yung nahuli ning mga paradagat ngonyan.,Kadinakol ang nahuli ning mga parasila ngonyan.
+s1220,The fishermen caught nothing because of the wind.,Maing nahuli yung mga paradagat dahil sa hangin.,Maing nahuli ang mga parasila dahil sa hangin.
+s1221,The fishermen came home wet and tired.,Nagparibod yung mga paradagat na labo buda pagar.,Nagparibod ang mga parasila na labo buda pagal.
+s1222,The boat was tossed by the waves.,Yayugyog ning alon yung bangka.,Yayugyog ning lungso ang bangka.
+s1223,The boat rocked all night.,Gayugyog yung bangka buong ga'bi.,Gayugyog ang bangka buong banggi.
+s1224,The small boats cannot go out in this weather.,Mai makaluwas yung mga saday na bangka sa alog nintong panahon.,Mai makaluwas ang mga saday na bangka sa alog tong panahon.
+s1226,The fishermen look at the stars to know the weather.,Gahiling sa bituon yung mga paradagat para maaraman yung panahon.,Gahiling sa bituon ang mga parasila para maaraman ang panahon.
+s1229,There are no fish because the water is muddy.,Maing sira ta malabog yung tubig.,Maing sila ta malabog ang tubig.
+s1230,The crabs come out after the heavy rain.,Galuwas yung mga kinis pagkatapos ning makusog na uran.,Galuwas ang mga bungkang pagkatapos ning makusog na ulan.
+s1231,Squid fishing is good when there is no moon.,Maayad yung mangisda ning pusit pag maing buran.,Maayad ang magbuso ning pusit pag maing bulan.
+s1232,The fishermen go out at night when the moon is bright.,Maluwas yung mga paradagat ning ga'bi pag maliwanag yung buran.,Maluwas ang mga parasila ning banggi pag maliwanag ang bulan.
+s1234,The coast guard said not to sail today.,Taramon ning coast guard na mai magbiyahe ngonyan.,Sabi ning coast guard na mai magbiyahe ngonyan.
+s1237,The boat's engine is wet.,Labo yung makina ning bangka.,Labo ang makina ning bangka.
+s1240,The children are swimming in the cool water.,Galangoy yung mga bata sa malipot na tubig.,Galangoy ang mga bata sa malipot na tubig.
+s1241,The abaca plants are tall after the rain.,Halagrangkaw na yung abaka pagkatapos ning uran.,Halangkaw na ang abaka pagkatapos ning ulan.
+s1242,We will harvest the abaca tomorrow if it does not rain.,Ma ani kami ning abaka saaga pag mai nag uran.,Nag ani kami ning abaka saaga pag mai nag ulan.
+s1244,The abaca farm was destroyed by the typhoon.,Nauyag ning bagyo yung abakahan.,Nauyag ning bagyo ang abakahan.
+s1245,The pili nuts fell because of the strong wind.,Nalagpak yung bunga ning pili dahil sa makusog na hangin.,Nataka ang bunga ning pili dahil sa makusog na hangin.
+s1246,We gathered the pili nuts after the storm.,Nag-ipon kami ning pili pagkatapos ning bagyo.,Nagtipon kami ning pili pagkatapos ning bagyo.
+s1247,The coconuts fell because of the wind.,Nalagpak yung mga niyog dahil sa hangin.,Nataka ang mga lobi dahil sa hangin.
+s1248,We will make copra if the sun is hot tomorrow.,Ma-kopra kami pag mainit yung ardaw saaga.,Makopra kami pag mainit ang aldaw saaga.
+s1251,The rice is ready to harvest.,Pwede na maani yung paroy.,Pwede na maani ang paroy.
+s1252,The rice fields are flooded.,Yabaha yung mga uma.,Yabaha ang mga uma.
+s1253,We need to drain the water from the field.,Kaipo ta paagihon yung tubig hari sa uma.,Kaipo ta paagihon ang tubig hari sa uma.
+s1256,The corn is dying because of the drought.,Garadan yung mais dahil sa tagtuyot.,Galadan ang mais dahil sa tagtuyot.
+s1257,The drought is hurting the farmers.,Gapasakit sa mga paratanom yung tagtuyot.,Gapasakit sa mga paratanom ang tagtuyot.
+s1258,We planted camote before the rain.,Nagtanom kami ning kamonte bago mag uran.,Nagtanom kami ning camote bago mag ulan.
+s1259,The camote rotted because of too much rain.,Nalupa yung kamonte dahil sa dakor na uran.,Nalupa ang camote dahil sa husay na ulan.
+s1261,The bananas ripened because of the heat.,Hinog na yung batag dahil sa init.,Hinog na ang batag dahil sa init.
+s1262,The mangoes are ripe in the hot season.,Hinog yung mangga pag tag-init.,Hinog ang mangga pag tag-init.
+s1263,The fruits fell because of the strong wind.,Natakdag yung mga bunga dahil sa makusog na hangin.,Nataka ang mga bunga dahil sa makusog na hangin.
+s1265,We water the plants every morning.,Gabaribhi kami ning tinanom kada aga.,Gabaribhi kami ning tinanom kada aga.
+s1266,The farmer is checking his field after the storm.,Tig hiling ning paratanom yung kiyang uma pagkatapos ning bagyo.,Hiniling ning paratanom ang kiyang uma pagkatapos ning bagyo.
+s1267,The farmer is planting in the light rain.,Gatanom yung paratanom sa maluyang uran.,Gatanom ang paratanom sa maluyang ulan.
+s1268,The carabao is pulling the plow in the mud.,Gaguyod yung karbaw ning arado sa lupak.,Gaguyod ang karbaw ning arado sa lapok.
+s1269,The farmers rest during the hottest part of the day.,Gapahingaro yung mga paratanom pag pinaka mainit na oras.,Gapahingalo ang mga paratanom pag pinaka mainit na oras.
+s1272,We are drying the rice grains along the road.,Gaburad kami ning paroy sa higad ning tinampo.,Gapadugang kami ning paroy sa higad ning tinampo.
+s1274,The hens are not laying eggs because of the cold.,Mai gasugok yung mga manok dahil sa ripot.,Mai gasugok ang mga manok dahil sa lipot.
+s1275,The pigs are sick because of the weather.,Hinagnaw yung mga orig dahil sa panahon.,Nagkahilang ang mga orig dahil sa panahon.
+s1276,The dog barks when the wind is strong.,Galayat yung ayam pag makusog yung hangin.,Galayat ang ayam pag makusog ang hangin.
+s1277,The dog is wet and muddy.,Labo buda malupak yung ayam.,Labo buda malapok ang ayam.
+s1278,The cat is hiding from the rain.,Gapatago yung kuting sa uran.,Gapatago ang kuting sa ulan.
+s1281,The fireflies are out tonight.,Nagluwas yung mga alitaptap nintong ga'bi.,Nagluwas ang mga tumtum-balagum ngonyan na banggi.
+s1282,The ants are coming into the house because of the rain.,Galoog yung mga tanga sa baray dahil sa uran.,Galoog ang mga tanga sa balay dahil sa ulan.
+s1283,The cockroaches are coming out because of the rain.,Galuwas yung mga ipis dahil sa uran.,Galuwas ang mga ipis dahil sa ulan.
+s1284,The snakes are coming out because of the flood.,Galuwas yung mga haras dahil sa baha.,Galuwas ang mga halas dahil sa baha.
+s1285,The hills are covered in fog.,Natakpuran ning arupuop yung mga bakurod.,Natakpulan ning alupoop ang mga bakulod.
+s1286,The mountain is green and beautiful.,Berde buda magayon yung bakurod.,Berde buda magayon ang bakulod.
+s1288,The river is overflowing.,Gaapaw yung sarog.,Gaapaw ang sapa.
+s1289,The river water is cold.,Malipot yung tubig ning sarog.,Malipot ang tubig ning sapa.
+s1290,"How was your night, did the rain wake you up?","Inano yung ga'bi mo, nagimata ka sa uran?","Inano ang banggi mo, nagimata ka sa ulan?"
+s1291,How is the weather over there?,Inano yung panahon diyan?,Inano ang panahon diyan?
+s1293,Is it hot in Manila?,Mainit daw sa Manila?,Mainit daw sa Manila?
+s1296,Is the sea calm in Baras today?,Kalmado yung dagat sa Baras ngonyan?,Kalmado ang dagat sa Baras ngonyan?
+s1297,Is it flooded in Viga?,Yabaha daw sa Viga?,Yabaha daw sa Viga?
+s1298,What time will the rain stop?,Anong oras nagtunong yung uran?,Anong oras naghulaw ang ulan?
+s1299,What time will it clear up?,Anong oras maliwanag?,Anong oras maliwanag?
+s1301,When will the rain stop?,Kaso arin nagtunong yung uran?,Kaso arin naghulaw ang ulan?
+s1303,How strong is the wind?,Inano kakusog ning hangin?,Inano kakusog ning hangin?
+s1304,How hot is it today?,inano kainit ninto?,Kaininit ngonyan?
+s1305,How many days will the rain last?,Pilang ardaw matagar ang uran?,Pilang aldaw matagal ang ulan?
+s1306,Why is it so hot today?,Ngata ta kaininit ngonyan?,Ngata ta kaininit ngonyan?
+s1309,Who has an umbrella?,Sisay yung ikan ning payong?,Sino ang ikan ning payong?
+s1310,Whose raincoat is this?,Kisay ining kapote?,Kino tong kapote?
+s1311,Do you have a flashlight?,Ikan ka ning flashlight?,Ikan ka ning flashlight?
+s1312,Do you have candles at home?,Ikan kang kandila sa baray?,Ikan kang kandila sa balay?
+s1313,Do you have enough food for the typhoon?,Igo na yung pagkaon mo para sa bagyo?,Igo na ang pagkaon mo para sa bagyo?
+s1314,Do you need help with the roof?,Kaipo mo ning tabang sa bubong?,Kaipo mo ning tabang sa atop?
+s1318,Where are you? Are you safe?,Sain ka? Ligtas ka?,Sain ka? Ligtas ka?
+s1320,Have you eaten? It is cold.,Nakaon ka na? Malipot.,Nakaon ka na? Malipot.
+s1321,Did you sleep well last night?,Nakakaturog ka ning maayad kaga'bi?,Nakakatulog ka ning maayos kaso banggi?
+s1325,Is there anything you need?,Ikan ka pang kaipo?,Ikan ka pang kaipo?
+s1326,"I'm okay, thank you for asking.","Ayos ako, salamat sa pagkumusta.","Ayos ako, salamat sa pagkumusta."
+s1327,"We're okay here, just wet.","Ayos kami uya, labo sana.","Ayos kami uya, labo sana."
+s1328,"Take care, the weather is bad.","Mag ingat ka, kalain yung panahon.","Mag ingat ka, kalain ang panahon."
+s1331,I feel happy when it rains.,Naugma ako pag gauuran.,Naumok ako pag gaulan.
+s1332,I feel calm when I hear the rain.,Mahinahon yung pagmati ko pag nadudungog ko yung uran.,Mahinahon ang pagmati ko pag nadudungog ko ang ulan.
+s1333,I feel sad when it rains too long.,Malungkot ako pag awat na gauuran.,Namundo ako pag awat na gaulan.
+s1335,I feel safe at home.,Ligtas ako sa baray.,Ligtas ako sa balay.
+s1336,I feel uneasy because of the dark clouds.,Mai ako mapalagay dahil sa madurom na ulap.,Mai ako mapalagay dahil sa madulom na ulap.
+s1338,I am bored because it is raining.,Na-boring ako ta gauuran.,Nabagot ako ta gaulan.
+s1339,I am annoyed because my clothes won't dry.,Nauyam ako ta mai nadudugang yung bado ko.,Nauyam ako ta mai nadugang ang bado ko.
+s1342,I am afraid the roof will fly off.,Natakot ako na maglarayog yung bubong.,Takot ako na maglayog ang atop.
+s1343,I am afraid the river will overflow.,Natakot ako na mag apaw yung sarog.,Takot ako na mag apaw ang sapa.
+s1344,I am afraid to go out to sea in this weather.,Natakot ako magpadagat sa alog nintong panahon.,Takot ako magbuso sa alog tong panahon.
+s1345,I think the weather will be fine.,Sa hiling ko magayon yung panahon.,Sa hiling ko magayon ang panahon.
+s1347,I think it is cooler than yesterday.,Sa hiling ko mas malipot ngonyan kaysa kaso hapon.,Sa hiling ko mas malipot ngonyan kaysa kaso hapon.
+s1348,I believe the weather will be good on the fiesta.,Naniwara akong magayon ang panahon sa fiesta.,Naniwala akong magayon ang panahon sa fiesta.
+s1350,"For me, the cold is better than the heat.",Para saako mas maayad yung ripot kaysa init.,Para saako mas maayos ang lipot kaysa init.
+s1351,Rain is better than a drought.,Mas maayad yung uran kaysa tagtuyot.,Mas maayos ang ulan kaysa tagtuyot.
+s1353,It is better to leave early to avoid the rain.,Mas maayad maghari ning agap para maiwasan yung uran.,Mas maayos maghari ning agap para maiwasan ang ulan.
+s1354,It is better to bring an umbrella than to get wet.,Mas maayad magdara ning payong kaysa malabo.,Mas magayon magdala ning payong kaysa malabo.
+s1355,My mother says the rain will stop soon.,Taramon ni mama matunong na aban-aban yung uran.,Sabi ni mama mahulaw na aban-aban ang ulan.
+s1359,My father tied the boat to the post.,Ginakod ni papa yung bangka sa poste.,Ginakod ni papa ang bangka sa poste.
+s1362,My grandmother lit a candle during the storm.,Nagsindi si lola ning kandila habang gabagyo.,Nagsindi si lola ning kandila habang gabagyo.
+s1363,My grandmother is praying for the rain to stop.,Gadasar si lola na magtunong yung uran.,Gadasal si lola na maghulaw ang ulan.
+s1364,My grandfather's knees hurt because of the cold.,Gakurog yung tuhod ni lolo dahil sa ripot.,Gakulog ang tuhod ni lolo dahil sa lipot.
+s1366,My sister is afraid of the dark during the blackout.,Takot yung tugang ko sa durom pag brownout.,Takot ang tugang ko sa dulom pag brownout.
+s1367,My brother helped me carry the water.,Tinuwangan ako ning kuya ko magbuhat ning tubig.,Tinuwangan ako ning kuya ko magbuhat ning tubig.
+s1369,My aunt called to ask if we are safe.,Nag apod yung tiya ko para maghapot kung ligtas kami.,Nag apod ang tiya ko para maghapot kun ligtas kami.
+s1370,My uncle said the road is passable now.,Taramon ning tiyo ko naagihan na yung tinampo.,Sabi ning tiyo ko naaagihan na ang tinampo.
+s1371,My cousin got stuck in the flood.,Na-stuck yung pinsan ko sa baha.,Naa-stuck ang pinsan ko sa baha.
+s1372,My cousins are coming over because of the typhoon.,Nagpunta yung mga pinsan ko dito dahil sa bagyo.,Gapunta ang mga pinsan ko dito dahil sa bagyo.
+s1374,Our neighbor's roof flew away.,Naglarayog yung bubong ning kapitbahay namo.,Nilayog ang atop ning kapitbahay namo.
+s1375,Our neighbors helped us clean up.,Tinuwangan kami ning mga kapitbahay namo maglimpya.,Tinuwangan kami ning mga kapitbahay namo maglimpya
+s1376,Our neighbors shared their food with us.,Tigsakob kami ning pagkaon ning mga kapitbahay namo.,Tigsakob kami ning pagkaon ning mga kapitbahay namo.
+s1378,The barangay captain is checking every house.,Yahiling ning kapitan yung kada baray.,Yahiling ning kapitan ang kada balay.
+s1380,The weather bureau issued a storm warning.,Nag tao ning babala sa bagyo yung PAGASA.,Nag tao ning babala ning bagyo ang PAGASA.
+s1381,PAGASA said the typhoon will reach us tomorrow.,Taramon ning PAGASA maabot yung bagyo saaga.,Sabi ning PAGASA maabot ang bagyo saaga.
+s1382,PAGASA said the rain will continue.,Taramon ning PAGASA mapadagos yung uran.,Sabi ning PAGASA mapadagos ang ulan.
+s1383,The forecast for tomorrow is partly cloudy.,Ang forecast saaga medyo maulap.,Ang forecast saaga medyo maulap.
+s1384,The forecast for this weekend is sunny.,Ang forecast nintong katapusan ning semana mainit.,Ang forecast ngonyan na katapusan ning semana mainit.
+s1385,The forecast says the typhoon will weaken.,Taramon sa forecast maluya yung bagyo.,Sabi sa forecast maluya ang bagyo.
+s1387,The rainfall was one hundred millimeters.,Sandaang milimetro yung uran.,Sandaang milimetro ang ulan.
+s1388,The temperature dropped to twenty-two degrees.,Nagbaba sa baynte-idos na grado yung temperatura.,Nagbaba sa baynte-dos na grado ang temperatura.
+s1389,The temperature will reach thirty-five degrees.,Nagabot sa trenta-sinko na grado yung temperatura.,Nagabot sa trenta-sinko na grado ang temperatura.
+s1391,The heat index reached forty-two degrees.,Nag-abot ning kwarenta-idos na grado yung heat index.,Nag-abot ning kwarenta-dos na grado ang heat index.
+s1393,The rain stopped at ten o'clock.,Nagtunong yung uran ning alas diyes.,Naghulaw ang ulan ning alas diyes.
+s1394,The storm will arrive around midnight.,Maabot yung bagyo bandang hating ga'bi.,Maabot ang bagyo bandang matangang banggi.
+s1396,It will be hot until four in the afternoon.,Mainit hanggang alas kwatro ning hapon.,Mainit hanggang alas kwatro ning hapon.
+s1397,It usually gets cloudy around two o'clock.,Madalas maulap bandang alas dos.,Madalas maulap bandang alas dos.
+s1398,It will clear up by evening.,Maliwanag pag abot ning ga'bi.,Maliwanag pag abot ning banggi.
+s1400,It rained for the third day in a row.,Ikatulong ardaw na nag uran.,Ikatulong aldaw na ning ulan.
+s1401,It is the second day without rain.,Ikaduwang ardaw na maing uran.,Ikaduwang aldaw na maing ulan.
+s1402,It has been a month since the last rain.,Sarong bulan na poon ning murhing uran.,Sarong bulan na poon nag ulan.
+s1403,The next typhoon may arrive next week.,Baad magabot yung sunod na bagyo sa masunod na semana.,Baad maabot ang sunod na bagyo sa sunod na semana.
+s1404,There were three typhoons this year.,Tulong bagyo yung nag abot nintong taon.,Tulong bagyo ang nag abot ngonyan na taon.
+s1407,The procession continued despite the rain.,Nagdagos yung prusisyon maski gauuran.,Nagdagos ang prusisyon maski gaulan.
+s1408,The wedding was held in the rain.,Ginanap yung kasal sa uran.,Ginanap ang kasal sa ulan.
+s1409,"Rain on a wedding day is good luck, they say.",Swerte daa pag nag uran sa kasal.,Swerte daa pag nag ulan sa kasal.
+s1410,The burial was held in the rain.,Galubong habang ga uran.,Ginanap ang libing sa ulan.
+s1411,The basketball game was cancelled because of the rain.,Kinansel yung basketball dahil sa uran.,Kinansel ang basketball dahil sa ulan.
+s1412,The game was moved to tomorrow because of the weather.,Tig-move yung panyaw saaga dahil sa panahon.,Tig-move ang laro saaga dahil sa panahon.
+s1413,The players are muddy.,Malupak yung mga gapanyaw.,Malapok ang mga gakalawat.
+s1414,The audience is wet but still cheering.,Labo yung mga nanuod pero gakagsing pa man.,Labo ang mga nnanuod pero gakulahaw pa man.
+s1415,The concert was cancelled because of the typhoon.,Kinansel yung concert dahil sa bagyo.,Kinansel ang konsyerto dahil sa bagyo.
+s1417,The birthday party was moved indoors because of the rain.,Tig-lipat sa loog yung birthday party dahil sa uran.,Tig lipat sa loog ang birthday party dahil sa ulan.
+s1418,The picnic was cancelled because of the clouds.,Kinansel yung picnic dahil maulap.,Kinansel ang picnic dahil sa ulap.
+s1419,We had a bonfire on the cool night.,Nag bonfire kami sa malipot ga'bi.,Nag bonfire kami pag malipot ang banggi.
+s1421,We played cards while it was raining.,Nagbaraha kami habang gauuran.,Nagbaraha kami habang gaulan.
+s1422,We told stories during the blackout.,Nag-istoryahan kami habang brownout.,Nag-istoryahan kami habang brownout.
+s1423,We watched the rain from the porch.,Gahiling kami ning uran hari sa balkon.,Naghiling kami ning ulan hari sa balkon.
+s1424,We watched the sunset at the beach.,Naghiling kami ning pag lubog ning ardaw sa baybayon.,Naghiling kami ning pag lubog ning aldaw sa baybayon.
+s1425,We watched the waves from the shore.,Naghiling kami ning alon hari sa baybayon.,Naghiling kami ning lungso hari sa baybayon.
+s1426,We went to the plaza to enjoy the cool evening.,Nagpunta kami sa plasa para lasapon yung malipot na ga'bi.,Nagpunta kami sa plasa para lasapon ang malipot na banggi.
+s1427,The plaza is empty because of the heat.,Maing tawo sa plasa dahil sa init.,Maing tawo sa plasa dahil sa init.
+s1428,The plaza is flooded.,Yabaha yung plasa.,Yabaha ang plasa.
+s1429,The people are waiting in line under their umbrellas.,Gahurat sa pila yung mga tawo sa ilarom ning payong.,Gahulat sa pila ang mga tawo sa ilalom ning payong.
+s1430,Do not cross the river when the water is high.,Mai magbartas sa sarog pag halangkaw yung tubig.,Mai magtabok sa sapa pag halangkaw ang tubig.
+s1431,Do not stand under a tree during lightning.,Mai magtukaw sa ilarom ning kahoy pag gakilat.,Mai magtukaw sa ilalom ning kahoy pag gakikilat.
+s1432,Do not use the phone during a thunderstorm.,Mai maggsmit ning cellphone pag gakilat buda galinti.,Mai gumamit ning cellphone pag gakikilat buda galilinti.
+s1433,Unplug the appliances before the storm.,Tanggaron mo sa saksakan yung mga gamit na de-kuryente bago mag bagyo.,Tanggalon mo sa saksakan ang mga gamit na de-kuryente bago mag bagyo.
+s1434,Turn off the lights if the wind is strong.,Parungon yung ilaw pag makusog yung hangin.,Patayon ang ilaw pag makusog ang hangin.
+s1437,Keep important papers in a plastic bag.,Ilaag yung importante na papel sa plastik.,Ilaag ang importante na papel sa plastik.
+s1439,Boil the water before drinking it after the flood.,Pkuloan yung tubig bago inomon pagkatapos ning baha.,Lutuon ang tubig bago inomon pagkatapos ning baha.
+s1440,Don't drink the floodwater.,Mai inomon yung tubig ning baha.,Mai inomon ang tubig ning baha.
+s1441,"Don't walk in the floodwater, it is dirty.","Mai maglakaw sa baha, maati.","Mai maglakaw sa baha, marumi."
+s1442,Don't swim when the sea is rough.,Mai maglangoy pag maalon yung dagat.,Mai maglangoy pag malungso ang dagat.
+s1444,Don't leave the children alone in the rain.,Mai pabayaan yung mga bata sa uran na sinda sana.,Mai pabayaan ang mga bata sa ulan na sinda sana.
+s1445,Don't forget to bring a jacket tonight.,Mai lingawan na magdara ning jacket nintong ga'bi.,Mai malingaw magdala ning jacket ngonyan na banggi.
+s1447,Don't stay too long in the sun.,Mai mag-awat sa ardaw.,Mai magtagal sa aldaw.
+s1448,Don't go out without a hat.,Mai magluwas na maing karo.,Mai magluwas na maing kalo.
+s1450,Stay away from the electric posts.,Magharayo ka sa mga poste ning kuryente.,Maghalayo ka sa mga poste ning kuryente.
+s1451,Stay away from fallen wires.,Magharayo ka sa mga natumbang kable.,Maghalayo ka sa mga natumbang kable.
+s1453,"Stay safe, everyone.",Mag ingat kamo gabos.,Mag ingat kamo gabos.
+s1454,Listen to the radio for updates.,Magdungog ka sa radyo para sa update.,Mainyog ka sa radyo para sa update.
+s1455,Follow what the barangay says.,Sundon yung taramon ning barangay.,Sundon ang sabi ning barangay.
+s1459,Let's help our neighbors clean their yard.,Tabangan ta yung kapitbahay na maglimpya ning surungan.,Tabangan ta ang kapitbahay ta maglimpya ning sulongan.
+s1460,"If it rains tomorrow, we will not go to the farm.","Pag mag uran saaga, mai kita mapunta sa lati.","Pag mag ulan saaga, mai kita mapunta sa lati."
+s1461,"If the sun is hot, we will dry the abaca.","Pag mainit yung ardaw, mapadugang kita ning abaka.","Pag mainit ang aldaw, mapadugang kita ning abaka."
+s1465,"If you are hot, sit by the window.","Pag nainitan ka, magtukaw ka sa harani sa bintana.","Pag nainitan ka, magtukaw ka sa halani ning bintana."
+s1466,"When the rain stops, we will go out.","Pag nagtunong yung uran, maluwas kita.","Pag naghulaw ang ulan, maluwas kita."
+s1468,"When the wind picks up, bring in the laundry.","Pag nag kusog yung hangin, iloog yung nilabhan.","Pag gakusog ang hangin, iloog ang nilabhan."
+s1470,"Unless it rains, we will have the party outside.","Kung mai mag uran, sa luwas kita mag party.","Kun mai mag ulan, sa luwas kita mag party."
+s1471,"Even if it is hot, we will go to church.","Maski mainit, mapunta kita sa simbahan.","Maski mainit, mapunta kita sa simbahan."
+s1474,"Because of the rain, the road is slippery.","Dahil sa uran, mahanlas yung tinampo.","Dahil sa ulan, mahanlas ang tinampo."
+s1475,"Because of the heat, the vegetables wilted.","Dahil sa init, galanta yung mga gulay.","Dahil sa init, kuluyos ang mga gulay."
+s1476,"Because of the wind, the leaves are everywhere.","Dahil sa hangin, maski sain napupunta yung mga dahon.","Dahil sa hangin, maski sain ang mga dahon."
+s1477,"After the storm, the sky was beautiful.","Pagkatapos ning bagyo, magayon yung langit.","Pagkatapos ning bagyo, magayon ang langit."
+s1480,"The more it rains, the colder it gets.","Mas mauran, mas malipot.","Mas maulan, mas malipot."
+s1481,"The hotter it is, the more water we drink.","Mas mainit, mas dakor yung tubig na yainom ta.","Mas mainit, mas dakol ang tubig na iniinom ta."
+s1482,It is as cold as ice.,Malipot arog ning yelo.,Malipot alog ning yelo.
+s1484,The water is as warm as tea.,Maligamgam yung tubig arog ning tsaa.,Maligamgam ang tubig alog ning tsaa.
+s1486,"It is too late to go out, it is dark and rainy.","Murhi na magluwas, madurom buda gauuran.","Murhi na magluwas, madulom buda gaulan."
+s1489,It is very peaceful when it rains.,Mapayapa pag gauuran.,Mapayapa pag gaulan.
+s1490,It is a long night with the wind howling.,Harawig na ga'bi na gaurugong yung hangin.,Halawig na banggi na gaulugong ang hangin.
+s1492,It is a beautiful morning after the rain.,Magayon na aga pagkatapos ning uran.,Magayon na aga pagkatapos ning ulan.
+s1495,It was a stormy night.,Gababagyo na ga'bi.,Mabagyo na banggi.
+s1497,We are lucky the weather is good today.,Swerte kita ta magayon yung panahon ngonyan.,Swerte kita ta magayon ang panahon ngonyan.
+s1498,We are thankful for the cool breeze and the shade.,Magpasalamat kita ta malipot na hangin buda sa limpoy.,Magpasalamat kita sa malipot na hangin buda sa limpoy.
+s1500,It is a good day to fly a kite because of the wind.,Magayon na ardaw para magpalayog ning saranggola ta mahangin.,Magayon na aldaw magpalayog ning saranggola ta mahangin.

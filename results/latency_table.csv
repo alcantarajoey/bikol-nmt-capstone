@@ -1,0 +1,4 @@
+input_tokens,n,mean_ms,p50_ms,p95_ms,ms_per_output_token,under_300ms
+9-12,20,155.2,154.9,221.4,16.3,True
+13-16,20,180.2,182.7,269.5,16.9,True
+17-24,20,210.0,211.0,260.7,14.5,True

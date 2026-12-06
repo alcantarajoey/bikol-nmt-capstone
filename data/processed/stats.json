@@ -1,0 +1,138 @@
+{
+  "log": {
+    "raw_rows": 2682,
+    "sentence_rows": 1500,
+    "lexicon_rows": 1182,
+    "clean_sentences": 1500,
+    "sentences_missing_final_punct": 15,
+    "identical_viga_southern": 106,
+    "dropped_incomplete_lexicon": 3,
+    "clean_lexicon": 1179
+  },
+  "split_sizes": {
+    "train": 1050,
+    "validation": 225,
+    "test": 225
+  },
+  "leakage_audit": {
+    "validation_exact_overlap_with_train": 0,
+    "validation_max_english_similarity_to_train": 0.923,
+    "validation_pct_english_similarity_ge_0.9": 1.78,
+    "test_exact_overlap_with_train": 0,
+    "test_max_english_similarity_to_train": 0.939,
+    "test_pct_english_similarity_ge_0.9": 0.89
+  },
+  "overlap": {
+    "viga_vs_southern_type_jaccard": 0.4558,
+    "pct_viga_types_in_southern": 60.8,
+    "pct_southern_types_in_viga": 64.6,
+    "pct_viga_tokens_in_southern_vocab": 82.1,
+    "pct_viga_types_shared_with_english": 4.7,
+    "pct_southern_types_shared_with_english": 4.9,
+    "sentence_pairs_identical_viga_southern_pct": 7.1
+  },
+  "top_viga_only": [
+    "uran",
+    "ga'bi",
+    "maripot",
+    "baray",
+    "taramon",
+    "ninto",
+    "mauran",
+    "gauuran",
+    "bubong",
+    "baga",
+    "madurom",
+    "ilarom",
+    "sarog",
+    "yong",
+    "paradagat",
+    "arog",
+    "gauran",
+    "ba'go",
+    "naugma",
+    "bakurod",
+    "bakaran",
+    "dakor",
+    "uuran",
+    "kadinakor",
+    "su'rot"
+  ],
+  "top_southern_only": [
+    "aldaw",
+    "balay",
+    "maulan",
+    "gaulan",
+    "ilalom",
+    "madulom",
+    "uulan",
+    "bakulod",
+    "naghulaw",
+    "naumok",
+    "saod",
+    "subagong",
+    "maghulaw",
+    "hulaw",
+    "dakol",
+    "sapa",
+    "maayos",
+    "lapok",
+    "malapok",
+    "kalo",
+    "habo",
+    "malumlom",
+    "gakawat",
+    "lobi",
+    "apuradong"
+  ],
+  "stats": {
+    "english": {
+      "language": "English",
+      "tokens": 10353,
+      "types": 1140,
+      "type_token_ratio": 0.1101,
+      "hapax_pct_of_types": 40.4,
+      "len_mean": 6.9,
+      "len_median": 7.0,
+      "len_sd": 1.88,
+      "len_min": 3,
+      "len_max": 14,
+      "oov_rate_vs_train_pct": {
+        "validation": 5.0,
+        "test": 6.74
+      }
+    },
+    "viga": {
+      "language": "Viga (N. Bikol)",
+      "tokens": 9186,
+      "types": 1502,
+      "type_token_ratio": 0.1635,
+      "hapax_pct_of_types": 54.9,
+      "len_mean": 6.12,
+      "len_median": 6.0,
+      "len_sd": 1.96,
+      "len_min": 1,
+      "len_max": 13,
+      "oov_rate_vs_train_pct": {
+        "validation": 10.75,
+        "test": 11.95
+      }
+    },
+    "southern": {
+      "language": "Southern Bikol",
+      "tokens": 9360,
+      "types": 1414,
+      "type_token_ratio": 0.1511,
+      "hapax_pct_of_types": 52.8,
+      "len_mean": 6.24,
+      "len_median": 6.0,
+      "len_sd": 2.02,
+      "len_min": 1,
+      "len_max": 15,
+      "oov_rate_vs_train_pct": {
+        "validation": 8.89,
+        "test": 9.46
+      }
+    }
+  }
+}
