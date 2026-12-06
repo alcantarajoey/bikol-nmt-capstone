@@ -7,13 +7,15 @@ Fine-tunes `facebook/nllb-200-distilled-600M` with LoRA on a 1,500-sentence weat
 | Phase | Code | Run / verified |
 |---|---|---|
 | 1. Corpus (clean, split, vocab analysis) | `prepare_corpus.py` | Done. Outputs in `data/processed/`, report in `results/phase1_corpus_report.md`. |
-| 2. LoRA fine-tuning | `train.py`, `export_model.py` | Completed through 20 epochs on a Colab Tesla T4; best validation checkpoint was epoch 18 (loss 1.0925). Adapter is in `outputs/run1/adapter/`. |
+| 2. LoRA fine-tuning | `train.py`, `export_model.py` | Completed through 20 epochs on a Colab Tesla T4; best validation checkpoint was epoch 18 (loss 1.0925). Adapter weights are not included in this repository or the supplied ZIP. A fresh checkout needs a trained or separately provided adapter for real-model inference. |
 | 3. API + web UI | `main.py`, `static/index.html`, `bikol_nmt/db.py` | Real-model API request and UI copy/feedback flows were tested. One local CPU request took 8.378 s; this is separate from the Colab benchmark. |
 | 4. Evaluation | `evaluate.py`, `latency_benchmark.py`, `error_analysis.py` | Completed for English→Viga and English→Southern only (225 test examples each). A reviewed file now supplies categories and notes for all 40 error examples; speaker-check status is marked for 18 and unmarked for 22. |
 
 The evaluation reports BLEU, chrF++, and TER in `results/benchmark_table.md`. Colab GPU latency means were 155.2–210.0 ms across the measured input-length buckets (20 samples per bucket). These results are specific to the recorded weather-domain test set and hardware.
 
 The project team reports that English sentences were generated with Claude, Viga translations were contributed by two Viga residents, and Southern translations were produced by team members. Permission to reuse and share contributor translations is not documented in this repository; confirm it before redistribution.
+
+The reported real-model runs used adapter weights that are not part of this public snapshot. The training notebook and scripts can generate `outputs/run1/adapter/`; commands that serve or evaluate the real model require that directory (or `ADAPTER_DIR` to point to another valid adapter).
 
 ## Quick start
 ```bash
@@ -40,7 +42,7 @@ python evaluate.py --adapter_dir outputs/run1/adapter --bootstrap 200   # result
 python latency_benchmark.py --adapter_dir outputs/run1/adapter           # results/latency_table.md
 python error_analysis.py --predictions results/predictions_lora.csv --n 40   # results/error_analysis.csv
 
-# Phase 3: serve the trained model
+# Phase 3: serve the trained model (requires adapter weights; not included in this repository)
 ADAPTER_DIR=outputs/run1/adapter uvicorn main:app --port 8000
 ```
 
