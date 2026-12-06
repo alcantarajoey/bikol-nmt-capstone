@@ -1,0 +1,20 @@
+{
+  "base_model": "facebook/nllb-200-distilled-600M",
+  "max_len": 64,
+  "use_tag": true,
+  "directions": [
+    "eng_Latn:bcl_North",
+    "eng_Latn:bcl_South",
+    "bcl_North:eng_Latn",
+    "bcl_North:bcl_South",
+    "bcl_South:eng_Latn",
+    "bcl_South:bcl_North"
+  ],
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "lr": 0.0003,
+    "epochs": 20
+  }
+}
